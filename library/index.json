@@ -1,0 +1,445 @@
+{
+  "items": [
+    {
+      "id": "backdrops/future",
+      "type": "backdrops",
+      "file": "library/backdrops/future.svg",
+      "tags": [
+        "future",
+        "clean",
+        "background",
+        "imagined"
+      ],
+      "description": "Sfondo neutro del futuro: cerchio chiaro, pavimento lucido.",
+      "license": "disegno originale del progetto",
+      "source": "otto-art"
+    },
+    {
+      "id": "backdrops/past",
+      "type": "backdrops",
+      "file": "library/backdrops/past.svg",
+      "tags": [
+        "past",
+        "warm",
+        "background",
+        "neutral"
+      ],
+      "description": "Sfondo neutro caldo per le epoche passate.",
+      "license": "disegno originale del progetto",
+      "source": "otto-art"
+    },
+    {
+      "id": "backdrops/present",
+      "type": "backdrops",
+      "file": "library/backdrops/present.svg",
+      "tags": [
+        "present",
+        "today",
+        "background",
+        "neutral"
+      ],
+      "description": "Sfondo neutro grigio-verde per oggi.",
+      "license": "disegno originale del progetto",
+      "source": "otto-art"
+    },
+    {
+      "id": "characters/sleeper",
+      "type": "characters",
+      "file": "library/characters/sleeper.svg",
+      "tags": [
+        "person",
+        "lying",
+        "sleep",
+        "body",
+        "tunic"
+      ],
+      "description": "Persona sdraiata sulla schiena con tunica, di profilo.",
+      "license": "disegno originale del progetto",
+      "source": "otto-art"
+    },
+    {
+      "id": "characters/sleeper-covered",
+      "type": "characters",
+      "file": "library/characters/sleeper-covered.svg",
+      "tags": [
+        "person",
+        "lying",
+        "sleep",
+        "blanket",
+        "pillow",
+        "bed"
+      ],
+      "description": "Persona sdraiata sotto una coperta, testa sul cuscino a sinistra.",
+      "license": "disegno originale del progetto",
+      "source": "otto-art"
+    },
+    {
+      "id": "characters/stranger",
+      "type": "characters",
+      "file": "library/characters/stranger.svg",
+      "tags": [
+        "person",
+        "stranger",
+        "intruder",
+        "threat",
+        "blue"
+      ],
+      "description": "Estraneo tutto blu, di profilo: rappresenta una minaccia.",
+      "license": "disegno originale del progetto",
+      "source": "otto-art"
+    },
+    {
+      "id": "characters/walker",
+      "type": "characters",
+      "file": "library/characters/walker.svg",
+      "tags": [
+        "person",
+        "standing",
+        "walk",
+        "profile",
+        "you"
+      ],
+      "description": "Persona in piedi di profilo, verso destra, alta 550. Origine fra i piedi.",
+      "license": "disegno originale del progetto",
+      "source": "otto-art"
+    },
+    {
+      "id": "characters/walker-carry",
+      "type": "characters",
+      "file": "library/characters/walker-carry.svg",
+      "tags": [
+        "person",
+        "standing",
+        "carry",
+        "arms",
+        "profile"
+      ],
+      "description": "Persona in piedi con le braccia avanti: disegna sopra ciò che porta.",
+      "license": "disegno originale del progetto",
+      "source": "otto-art"
+    },
+    {
+      "id": "museum/stage",
+      "type": "museum",
+      "file": "library/museum/stage.svg",
+      "tags": [
+        "museum",
+        "hook",
+        "closing"
+      ],
+      "description": "Il museo, con spazi per Otto e per l'oggetto",
+      "license": "disegno originale del progetto",
+      "source": "otto-art"
+    },
+    {
+      "id": "places/bedroom",
+      "type": "places",
+      "file": "library/places/bedroom.svg",
+      "tags": [
+        "bedroom",
+        "present",
+        "window",
+        "lamp",
+        "interior"
+      ],
+      "description": "Camera da letto di oggi con finestra e comodino a destra.",
+      "license": "disegno originale del progetto",
+      "source": "otto-art"
+    },
+    {
+      "id": "places/cabin",
+      "type": "places",
+      "file": "library/places/cabin.svg",
+      "tags": [
+        "cabin",
+        "wood",
+        "window",
+        "past",
+        "interior"
+      ],
+      "description": "Stanza di assi di legno con finestra a quadri.",
+      "license": "disegno originale del progetto",
+      "source": "otto-art"
+    },
+    {
+      "id": "places/cave",
+      "type": "places",
+      "file": "library/places/cave.svg",
+      "tags": [
+        "cave",
+        "stone",
+        "prehistory",
+        "past",
+        "shelter"
+      ],
+      "description": "Grotta con apertura luminosa ad arco.",
+      "license": "disegno originale del progetto",
+      "source": "otto-art"
+    },
+    {
+      "id": "places/entrance",
+      "type": "places",
+      "file": "library/places/entrance.svg",
+      "tags": [
+        "entrance",
+        "building",
+        "present",
+        "modern",
+        "plant"
+      ],
+      "description": "Ingresso di un edificio di oggi, con una pianta a destra.",
+      "license": "disegno originale del progetto",
+      "source": "otto-art"
+    },
+    {
+      "id": "places/lobby",
+      "type": "places",
+      "file": "library/places/lobby.svg",
+      "tags": [
+        "lobby",
+        "hall",
+        "hotel",
+        "past",
+        "1800s",
+        "columns",
+        "interior"
+      ],
+      "description": "Atrio elegante di fine Ottocento con due colonne ai lati.",
+      "license": "disegno originale del progetto",
+      "source": "otto-art"
+    },
+    {
+      "id": "places/longhouse",
+      "type": "places",
+      "file": "library/places/longhouse.svg",
+      "tags": [
+        "house",
+        "wood",
+        "thatch",
+        "past",
+        "neolithic",
+        "interior"
+      ],
+      "description": "Interno di casa di legno con tetto di paglia, parete libera.",
+      "license": "disegno originale del progetto",
+      "source": "otto-art"
+    },
+    {
+      "id": "places/midcentury",
+      "type": "places",
+      "file": "library/places/midcentury.svg",
+      "tags": [
+        "room",
+        "1960s",
+        "clock",
+        "midcentury",
+        "interior"
+      ],
+      "description": "Stanza anni Sessanta con orologio a raggi.",
+      "license": "disegno originale del progetto",
+      "source": "otto-art"
+    },
+    {
+      "id": "places/mudwall",
+      "type": "places",
+      "file": "library/places/mudwall.svg",
+      "tags": [
+        "wall",
+        "mud",
+        "brick",
+        "past",
+        "ancient",
+        "interior"
+      ],
+      "description": "Parete di mattoni di fango, piena: ci si apre sopra una porta o una finestra.",
+      "license": "disegno originale del progetto",
+      "source": "otto-art"
+    },
+    {
+      "id": "places/nile",
+      "type": "places",
+      "file": "library/places/nile.svg",
+      "tags": [
+        "egypt",
+        "nile",
+        "pyramid",
+        "columns",
+        "ancient",
+        "past"
+      ],
+      "description": "Terrazza dell'antico Egitto con colonne e piramidi sullo sfondo.",
+      "license": "disegno originale del progetto",
+      "source": "otto-art"
+    },
+    {
+      "id": "places/parlor",
+      "type": "places",
+      "file": "library/places/parlor.svg",
+      "tags": [
+        "parlor",
+        "1800s",
+        "wallpaper",
+        "lamp",
+        "interior"
+      ],
+      "description": "Salotto dell'Ottocento con carta da parati a righe e lampada.",
+      "license": "disegno originale del progetto",
+      "source": "otto-art"
+    },
+    {
+      "id": "places/shopfront",
+      "type": "places",
+      "file": "library/places/shopfront.svg",
+      "tags": [
+        "shop",
+        "awning",
+        "present",
+        "1960s",
+        "street",
+        "interior"
+      ],
+      "description": "Facciata di negozio anni Sessanta con tenda a righe in alto.",
+      "license": "disegno originale del progetto",
+      "source": "otto-art"
+    },
+    {
+      "id": "sfx/chime",
+      "type": "sfx",
+      "file": "library/sfx/chime.mp3",
+      "tags": [
+        "sfx",
+        "chime"
+      ],
+      "description": "Soft melodic chime — gentle positive beat: success/confirmation or a lighthearted transition. Sync to the visual moment.",
+      "license": "Pixabay Content License",
+      "source": "HyperFrames media-use, libreria inclusa"
+    },
+    {
+      "id": "sfx/click-soft",
+      "type": "sfx",
+      "file": "library/sfx/click-soft.mp3",
+      "tags": [
+        "sfx",
+        "click",
+        "soft"
+      ],
+      "description": "Quiet short click — low-key UI tap / soft selection. Short accent, sync exactly to the on-screen action.",
+      "license": "Pixabay Content License",
+      "source": "HyperFrames media-use, libreria inclusa"
+    },
+    {
+      "id": "sfx/impact-bass-1",
+      "type": "sfx",
+      "file": "library/sfx/impact-bass-1.mp3",
+      "tags": [
+        "sfx",
+        "impact",
+        "bass",
+        "1"
+      ],
+      "description": "Bass impact hit — logo/hero snap, headline slam. Trigger on the visual landing; decay carries into the next shot (J-cut).",
+      "license": "Pixabay Content License",
+      "source": "HyperFrames media-use, libreria inclusa"
+    },
+    {
+      "id": "sfx/impact-bass-2",
+      "type": "sfx",
+      "file": "library/sfx/impact-bass-2.mp3",
+      "tags": [
+        "sfx",
+        "impact",
+        "bass",
+        "2"
+      ],
+      "description": "Bass impact with a short swell — brief anticipation then a deep hit. Place so the peak lands on the reveal.",
+      "license": "Pixabay Content License",
+      "source": "HyperFrames media-use, libreria inclusa"
+    },
+    {
+      "id": "sfx/ping",
+      "type": "sfx",
+      "file": "library/sfx/ping.mp3",
+      "tags": [
+        "sfx",
+        "ping"
+      ],
+      "description": "Sharp electronic ping — punchy accent on a key reveal or data point. Sync to the beat.",
+      "license": "Pixabay Content License",
+      "source": "HyperFrames media-use, libreria inclusa"
+    },
+    {
+      "id": "sfx/pop",
+      "type": "sfx",
+      "file": "library/sfx/pop.mp3",
+      "tags": [
+        "sfx",
+        "pop"
+      ],
+      "description": "Quick pop — element appear/spawn, chip/tag/badge in. Small precise accent, sync to the pop-in.",
+      "license": "Pixabay Content License",
+      "source": "HyperFrames media-use, libreria inclusa"
+    },
+    {
+      "id": "sfx/riser",
+      "type": "sfx",
+      "file": "library/sfx/riser.mp3",
+      "tags": [
+        "sfx",
+        "riser"
+      ],
+      "description": "Long cinematic riser (~10s build, peak at the end). Trigger at (climax_time − 10.03s) so it crests exactly on the reveal.",
+      "license": "Pixabay Content License",
+      "source": "HyperFrames media-use, libreria inclusa"
+    },
+    {
+      "id": "sfx/sparkle",
+      "type": "sfx",
+      "file": "library/sfx/sparkle.mp3",
+      "tags": [
+        "sfx",
+        "sparkle"
+      ],
+      "description": "Bright sparkle / shimmer — magical reveal or 'shine' highlight on a hero element. Sync to the highlight.",
+      "license": "Pixabay Content License",
+      "source": "HyperFrames media-use, libreria inclusa"
+    },
+    {
+      "id": "sfx/whoosh",
+      "type": "sfx",
+      "file": "library/sfx/whoosh.mp3",
+      "tags": [
+        "sfx",
+        "whoosh"
+      ],
+      "description": "Punchy whoosh/impact — fast reveal or hard transition accent. Sync to the motion.",
+      "license": "Pixabay Content License",
+      "source": "HyperFrames media-use, libreria inclusa"
+    },
+    {
+      "id": "sfx/whoosh-cinematic",
+      "type": "sfx",
+      "file": "library/sfx/whoosh-cinematic.mp3",
+      "tags": [
+        "sfx",
+        "whoosh",
+        "cinematic"
+      ],
+      "description": "Cinematic whoosh build (~5.5s) — sweeping scene transition. Align so the swell peaks on the cut.",
+      "license": "Pixabay Content License",
+      "source": "HyperFrames media-use, libreria inclusa"
+    },
+    {
+      "id": "sfx/whoosh-short",
+      "type": "sfx",
+      "file": "library/sfx/whoosh-short.mp3",
+      "tags": [
+        "sfx",
+        "whoosh",
+        "short"
+      ],
+      "description": "Short whoosh — quick swipe/slide accent, fast element move, snappy transition. Sync to the motion.",
+      "license": "Pixabay Content License",
+      "source": "HyperFrames media-use, libreria inclusa"
+    }
+  ]
+}

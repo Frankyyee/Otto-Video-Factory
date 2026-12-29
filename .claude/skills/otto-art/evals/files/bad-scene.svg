@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 1920" data-template="problem-hit">
+  <g id="obj"><rect x="300" y="900" width="480" height="300" fill="#ff00aa" class="o"/></g>
+  <g id="danger"><circle cx="540" cy="700" r="90" fill="var(--blu)" class="o"/></g>
+  <text x="540" y="400">BED</text>
+</svg>

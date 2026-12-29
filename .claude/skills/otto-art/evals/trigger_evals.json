@@ -1,0 +1,42 @@
+[
+  {
+    "query": "Disegna l'oggetto del 2050 per l'episodio door",
+    "should_trigger": true
+  },
+  {
+    "query": "La branda nella scena 6 non si capisce, correggila",
+    "should_trigger": true
+  },
+  {
+    "query": "Serve uno sfondo da fucina medievale per Otto",
+    "should_trigger": true
+  },
+  {
+    "query": "Quali personaggi abbiamo già in libreria?",
+    "should_trigger": true
+  },
+  {
+    "query": "Crea gli SVG delle scene di umbrella",
+    "should_trigger": true
+  },
+  {
+    "query": "Fammi un logo per la mia pizzeria",
+    "should_trigger": false
+  },
+  {
+    "query": "Anima la scena 6",
+    "should_trigger": false
+  },
+  {
+    "query": "Scrivi la descrizione visiva delle scene",
+    "should_trigger": false
+  },
+  {
+    "query": "Cambia l'inquadratura dell'apertura",
+    "should_trigger": false
+  },
+  {
+    "query": "Genera una foto realistica di una porta",
+    "should_trigger": false
+  }
+]

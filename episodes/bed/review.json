@@ -1,0 +1,33 @@
+{
+  "giro": 1,
+  "voti": {
+    "apertura": {
+      "voto": 5,
+      "perche": "Otto intero in alto e il corpo sospeso sotto di lui, senza alcun contatto: l'immagine conferma la frase dal primo fotogramma"
+    },
+    "chiarezza della catena": {
+      "voto": 5,
+      "perche": "freddo, legno duro, corde che cedono, molle che spingono: ogni problema è blu e nasce dalla soluzione prima"
+    },
+    "tensione": {
+      "voto": 4,
+      "perche": "ogni but ha un colpo sulla parola; i colpi si somigliano, tinta e onda sono uguali"
+    },
+    "bellezza": {
+      "voto": 4,
+      "perche": "tratto e colori puliti, composizione stabile; il terzo basso resta vuoto per lasciare spazio ai pulsanti delle app"
+    },
+    "coerenza di stile": {
+      "voto": 5,
+      "perche": "stessa griglia, stesso tratto e stessa palette dal primo all'ultimo fotogramma"
+    },
+    "sincronizzazione": {
+      "voto": 4,
+      "perche": "azioni entro 0,1 s dalla parola, misurate sull'audio e viste sui fotogrammi; suono non ascoltato da un orecchio umano"
+    }
+  },
+  "da_correggere": [
+    "il personaggio è identico in ogni epoca: solo l'arredo dice in che secolo siamo",
+    "la chiusura dura quasi 10 secondi con la stessa inquadratura"
+  ]
+}

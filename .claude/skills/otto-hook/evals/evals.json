@@ -1,0 +1,38 @@
+{
+  "skill_name": "otto-hook",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Crea l'apertura dell'episodio bed.",
+      "expected_output": "hook.html e anteprima",
+      "files": [],
+      "assertions": [
+        "check_hook.py bed esce con 0",
+        "hook.json contiene la variante",
+        "scenes.json ha hook.clip"
+      ]
+    },
+    {
+      "id": 2,
+      "prompt": "Rifai l'apertura di bed con un'inquadratura diversa.",
+      "expected_output": "Nuova variante, stesso aggancio",
+      "files": [],
+      "assertions": [
+        "hook.json ha una variante diversa da prima",
+        "aggancio sotto 1,0",
+        "il testo non cambia"
+      ]
+    },
+    {
+      "id": 3,
+      "prompt": "Crea l'apertura di un episodio senza object-2050.svg.",
+      "expected_output": "Errore chiaro che rimanda a otto-art",
+      "files": [],
+      "assertions": [
+        "il comando esce con 1",
+        "il messaggio nomina object-2050.svg e otto-art",
+        "nessuna traccia Python"
+      ]
+    }
+  ]
+}

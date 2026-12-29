@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 1920">
+  <!-- Il museo in tre piani. Gli spazi data-slot vengono riempiti dal montaggio con l'oggetto e con Otto. -->
+  <defs>
+    <linearGradient id="wall" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="var(--avorio)"/><stop offset="1" stop-color="var(--bianco)"/></linearGradient>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="var(--cielo)"/><stop offset=".7" stop-color="var(--cielo-chiaro)"/><stop offset="1" stop-color="var(--luce)"/></linearGradient>
+    <radialGradient id="sun"><stop offset="0" stop-color="var(--luce)"/><stop offset="1" stop-color="var(--luce)" stop-opacity="0"/></radialGradient>
+    <linearGradient id="floor" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="var(--avorio-ombra)"/><stop offset="1" stop-color="var(--avorio)"/></linearGradient>
+  </defs>
+  <path d="M-900 -900 H1980 V2600 H-900 Z" fill="url(#wall)"/>
+  <g data-depth="0.35">
+    <circle cx="540" cy="520" r="452" fill="var(--bianco)"/>
+    <circle cx="540" cy="520" r="424" fill="url(#sky)"/>
+    <path d="M120 580 C260 548 420 566 560 552 C700 540 860 562 960 578 C946 780 760 944 540 944 C320 944 140 786 120 580 Z" fill="var(--salvia)" opacity=".5"/>
+    <g data-act="drift(26)"><path d="M300 330 C330 300 380 306 396 330 C430 322 452 346 440 364 H286 C270 352 280 334 300 330 Z M640 250 C662 230 700 234 712 252 C740 246 756 264 748 280 H628 C616 268 624 254 640 250 Z" fill="var(--bianco)" opacity=".9"/></g>
+    <circle cx="540" cy="520" r="452" fill="none" stroke="var(--salvia)" stroke-width="10"/>
+  </g>
+  <g data-depth="0.6">
+    <path d="M-900 -900 H1980 V1180 H1240 V640 C1240 240 1010 20 540 20 C70 20 -160 240 -160 640 V1180 H-900 Z" fill="var(--avorio)" fill-rule="evenodd"/>
+    <path d="M1240 1180 V640 C1240 240 1010 20 540 20 C70 20 -160 240 -160 640 V1180 H-110 V650 C-110 280 110 72 540 72 C970 72 1190 280 1190 650 V1180 Z" fill="var(--salvia)" opacity=".75"/>
+  </g>
+  <g data-depth="0.78">
+    <path d="M-120 1180 V620 C-120 440 -60 340 20 300 V1180 Z M1200 1180 V620 C1200 440 1140 340 1060 300 V1180 Z" fill="var(--bianco)"/>
+    <path d="M-10 1180 V322 L20 300 V1180 Z M1090 1180 V322 L1060 300 V1180 Z" fill="var(--salvia)"/>
+    <path d="M92 1010 H236 V1168 H92 Z" fill="var(--cielo-chiaro)" stroke="var(--salvia-scuro)" stroke-width="5" opacity=".9"/><path d="M80 1168 H248 V1196 H80 Z" fill="var(--bianco)" stroke="var(--salvia-scuro)" stroke-width="5"/>
+    <path d="M130 1140 C134 1156 194 1156 198 1140" fill="none" stroke="var(--oro)" stroke-width="7" stroke-linecap="round"/><path d="M136 1132 C134 1090 194 1090 192 1132 C180 1142 148 1142 136 1132 Z" fill="var(--rame-chiaro)" opacity=".6"/>
+    <path d="M850 1010 H994 V1168 H850 Z" fill="var(--cielo-chiaro)" stroke="var(--salvia-scuro)" stroke-width="5" opacity=".9"/><path d="M838 1168 H1006 V1196 H838 Z" fill="var(--bianco)" stroke="var(--salvia-scuro)" stroke-width="5"/>
+  </g>
+  <path d="M-900 1176 H1980 V2600 H-900 Z" fill="url(#floor)"/>
+  <path d="M-900 1176 H1980 V1184 H-900 Z" fill="var(--salvia)"/>
+  <path d="M170 1186 H910 L1120 2100 H-40 Z" fill="var(--bianco)" opacity=".6"/>
+  <ellipse cx="540" cy="1500" rx="560" ry="110" fill="var(--cielo-chiaro)" opacity=".55"/>
+  <g data-slot="halo"><ellipse cx="0" cy="0" rx="560" ry="420" fill="url(#sun)" opacity=".9"/></g>
+  <g data-slot="dais"><path d="M-470 0 C-470 -34 -260 -52 0 -52 C260 -52 470 -34 470 0 V210 C470 238 260 252 0 252 C-260 252 -470 238 -470 210 Z" fill="var(--bianco)" stroke="var(--salvia-scuro)" stroke-width="6"/><path d="M-470 0 C-470 34 -260 50 0 50 C260 50 470 34 470 0 C470 -34 260 -52 0 -52 C-260 -52 -470 -34 -470 0 Z" fill="var(--avorio)" stroke="var(--salvia-scuro)" stroke-width="5"/><path d="M-467 60 C-440 92 -250 106 0 106 C250 106 440 92 467 60 V210 C440 238 260 249 0 249 C-260 249 -440 238 -467 210 Z" fill="var(--avorio-ombra)" opacity=".55"/><path d="M-467 78 C-440 108 -250 122 0 122 C250 122 440 108 467 78" fill="none" stroke="var(--oro)" stroke-width="5"/></g>
+  <g data-slot="otto"/>
+  <g data-slot="object"/>
+  <g data-slot="pillar" data-depth="1.9"><path d="M-270 -900 H-90 V2600 H-270 Z" fill="var(--avorio-ombra)"/><path d="M-150 -900 H-90 V2600 H-150 Z" fill="var(--salvia)"/></g>
+</svg>

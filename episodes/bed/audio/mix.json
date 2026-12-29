@@ -1,0 +1,59 @@
+{
+  "lufs": -14.2,
+  "true_peak_db": -2.0,
+  "seconds": 62.667,
+  "sfx": [
+    {
+      "scene": "hook",
+      "sfx": "whoosh-cinematic",
+      "at": 4.45
+    },
+    {
+      "scene": "s02",
+      "sfx": "whoosh-cinematic",
+      "at": 8.256
+    },
+    {
+      "scene": "s03",
+      "sfx": "impact-bass-1",
+      "at": 10.97
+    },
+    {
+      "scene": "s04",
+      "sfx": "impact-bass-2",
+      "at": 13.692
+    },
+    {
+      "scene": "s05",
+      "sfx": "pop",
+      "at": 15.136
+    },
+    {
+      "scene": "s06",
+      "sfx": "whoosh",
+      "at": 19.026
+    },
+    {
+      "scene": "s07",
+      "sfx": "ping",
+      "at": 22.311
+    },
+    {
+      "scene": "s09",
+      "sfx": "whoosh-short",
+      "at": 28.913
+    },
+    {
+      "scene": "s12",
+      "sfx": "sparkle",
+      "at": 43.191
+    },
+    {
+      "scene": "s14",
+      "sfx": "riser",
+      "at": 51.806
+    }
+  ],
+  "music": "generata da mix_audio.py, nessuna licenza di terzi",
+  "seed": 3305448754
+}

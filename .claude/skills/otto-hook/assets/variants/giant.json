@@ -1,0 +1,41 @@
+{
+ "name": "giant",
+ "description": "Otto enorme in primo piano, tagliato dal bordo; l'oggetto è piccolo davanti a lui.",
+ "otto": {
+  "x": 770,
+  "y": 1500,
+  "s": 1.16
+ },
+ "object": {
+  "x": 340,
+  "y": 1262,
+  "s": 0.68
+ },
+ "front": "object",
+ "cam": [
+  [
+   0,
+   1.12,
+   440,
+   960
+  ],
+  [
+   3.0,
+   1.0,
+   570,
+   870
+  ]
+ ],
+ "hero": [
+  0.96,
+  570,
+  880
+ ],
+ "tall": {
+  "object": {
+   "x": 300,
+   "y": 1280,
+   "s": 0.6
+  }
+ }
+}

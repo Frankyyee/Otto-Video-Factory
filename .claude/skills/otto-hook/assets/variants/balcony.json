@@ -1,0 +1,47 @@
+{
+ "name": "balcony",
+ "description": "Frontale, Otto in alto su due gradini: nessun tentacolo tocca l'oggetto. Per oggetti bassi o sospesi.",
+ "otto": {
+  "x": 540,
+  "y": 788,
+  "s": 0.59
+ },
+ "object": {
+  "x": 540,
+  "y": 1262,
+  "s": 0.92
+ },
+ "front": "object",
+ "cam": [
+  [
+   0,
+   1.0,
+   540,
+   800
+  ],
+  [
+   3.0,
+   1.09,
+   540,
+   830
+  ]
+ ],
+ "hero": [
+  1.0,
+  540,
+  820
+ ],
+ "dais": 1,
+ "tall": {
+  "object": {
+   "x": 540,
+   "y": 1232,
+   "s": 0.55
+  },
+  "otto": {
+   "x": 540,
+   "y": 975,
+   "s": 0.7
+  }
+ }
+}

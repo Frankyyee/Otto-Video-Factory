@@ -1,0 +1,75 @@
+{
+  "provider": "kokoro",
+  "voice": "am_onyx",
+  "lang": "en",
+  "speed": 0.8,
+  "lines": [
+    {
+      "id": "hook",
+      "text": "This bed has no legs. No mattress. Nothing is holding you."
+    },
+    {
+      "id": "s01",
+      "text": "You sleep on the ground."
+    },
+    {
+      "id": "s02",
+      "text": "But the cold climbs into your bones."
+    },
+    {
+      "id": "s03",
+      "text": "So you raise it on legs."
+    },
+    {
+      "id": "s04",
+      "text": "But wood is hard."
+    },
+    {
+      "id": "s05",
+      "text": "So you stretch ropes, and lay straw on top."
+    },
+    {
+      "id": "s06",
+      "text": "But ropes sag, and by morning you wake in a pit."
+    },
+    {
+      "id": "s07",
+      "text": "So you coil steel into springs."
+    },
+    {
+      "id": "s08",
+      "text": "But springs push back, always in the same places."
+    },
+    {
+      "id": "s09",
+      "text": "So you pour foam that takes your shape."
+    },
+    {
+      "id": "s10",
+      "text": "That is your bed. This is where your story ends, and mine begins."
+    },
+    {
+      "id": "s11",
+      "text": "The foam knows your body, but not your night. So the bed learns to listen."
+    },
+    {
+      "id": "s12",
+      "text": "Your breath. Your pulse. The dream you never mention."
+    },
+    {
+      "id": "s13",
+      "text": "But listening changes nothing."
+    },
+    {
+      "id": "s14",
+      "text": "So it moves with you, until nothing touches you at all. Only air."
+    },
+    {
+      "id": "closing",
+      "text": "For thousands of years, the bed climbed away from the ground. In twenty fifty, it finally let go. It never let go of you."
+    }
+  ],
+  "bgm": {
+    "mode": "none"
+  }
+}

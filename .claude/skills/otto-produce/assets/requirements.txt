@@ -1,0 +1,5 @@
+jsonschema==4.26.0
+numpy==2.5.3
+pillow==13.0.0.post1
+soundfile==0.14.0
+kokoro-onnx==0.7.0

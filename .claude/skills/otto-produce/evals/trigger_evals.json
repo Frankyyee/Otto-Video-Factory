@@ -1,0 +1,42 @@
+[
+  {
+    "query": "Fammi il video di Otto sulla porta",
+    "should_trigger": true
+  },
+  {
+    "query": "/otto-produce batch 3",
+    "should_trigger": true
+  },
+  {
+    "query": "Riprendi la produzione di bed che si era interrotta",
+    "should_trigger": true
+  },
+  {
+    "query": "Produci i prossimi due episodi della lista",
+    "should_trigger": true
+  },
+  {
+    "query": "A che punto è l'episodio door?",
+    "should_trigger": true
+  },
+  {
+    "query": "Fammi un video di compleanno per mia sorella",
+    "should_trigger": false
+  },
+  {
+    "query": "Scrivi solo lo script su money",
+    "should_trigger": false
+  },
+  {
+    "query": "Rifai solo la voce di bed",
+    "should_trigger": false
+  },
+  {
+    "query": "Disegna Otto più severo",
+    "should_trigger": false
+  },
+  {
+    "query": "Quanto costa un abbonamento a Kling?",
+    "should_trigger": false
+  }
+]

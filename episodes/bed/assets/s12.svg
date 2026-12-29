@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 1920">
+<ellipse cx="540" cy="1216" rx="400" ry="20" fill="var(--contorno)" opacity=".14"/><g data-act="bob(6,3.6)"><g id="inside"><path d="M150 916 C150 904 160 900 176 900 C230 900 250 890 330 948 C400 966 470 962 540 958 C600 956 660 944 740 936 C800 890 850 902 864 900 C880 900 890 904 890 916 V1112 C890 1126 880 1130 864 1130 H176 C160 1130 150 1126 150 1112 Z" fill="var(--bianco)" class="o"/>
+<g data-act="draw@word:breath+0.2~0.6; bob(8,2.2)"><path d="M150 1010 C190 950 230 950 270 1010 C310 1070 350 1070 390 1010 C430 950 470 950 510 1010 C550 1070 590 1070 630 1010 C670 950 710 950 750 1010 C790 1070 850 1070 888 1010" class="l" stroke="var(--oro)" stroke-width="16"/></g>
+<g data-act="draw@word:pulse+0.2~0.5; pulse(0.5,1,0.7)@word:pulse+0.4"><path d="M150 1066 H330 L360 1066 L384 1020 L416 1110 L440 1066 H560 L590 1066 L614 1010 L646 1112 L670 1066 H888" class="l" stroke="var(--rame)" stroke-width="13"/></g>
+<path d="M152 1104 C300 1140 780 1140 888 1104" class="l" stroke="var(--oro)" stroke-width="18"/></g>
+<g id="sleeper" ><g data-act="breathe(0.035,3.8)" data-pivot="560,958"><g data-include="library/characters/sleeper-covered.svg" transform="translate(220 958)"/></g></g></g>
+<g id="callout-1" data-act="pop@key+0.05~0.4; bob(10,3)"><circle cx="330" cy="776" r="14" fill="var(--bianco)" class="o2"/><circle cx="356" cy="730" r="24" fill="var(--bianco)" class="o2"/>
+<path d="M330 640 C270 640 256 560 316 540 C316 470 420 440 462 492 C510 436 620 456 626 530 C700 540 696 640 626 644 C560 676 400 676 330 640 Z" fill="var(--bianco)" class="o"/>
+<g data-act="sway(5,2.6)" data-pivot="476,570"><path d="M476 490 L494 546 L552 548 L506 582 L522 638 L476 604 L430 638 L446 582 L400 548 L458 546 Z" fill="var(--oro)" class="o2"/></g></g>
+</svg>

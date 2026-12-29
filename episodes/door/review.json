@@ -1,0 +1,33 @@
+{
+  "giro": 2,
+  "voti": {
+    "apertura": {
+      "voto": 4,
+      "perche": "Otto dorme, si solleva e apre l'occhio dietro un telaio vuoto con la soglia che scorre; la porta è piccola rispetto a lui"
+    },
+    "chiarezza della catena": {
+      "voto": 5,
+      "perche": "buco, stuoia, assi, serratura, porta girevole, vetro: ogni passaggio si capisce senza audio"
+    },
+    "tensione": {
+      "voto": 4,
+      "perche": "l'estraneo blu torna più volte, diventa folla e alla fine cammina senza arrivare"
+    },
+    "bellezza": {
+      "voto": 4,
+      "perche": "scene ordinate e mai tagliate; la serratura del 1861 è il disegno più ricco"
+    },
+    "coerenza di stile": {
+      "voto": 5,
+      "perche": "stesso vano porta in ogni epoca, stessa palette"
+    },
+    "sincronizzazione": {
+      "voto": 4,
+      "perche": "azioni entro 0,1 s dalla parola, misurate; suono non ascoltato da un orecchio umano"
+    }
+  },
+  "da_correggere": [
+    "la persona sta quasi sempre ferma a sinistra: potrebbe usare di più la porta",
+    "in s07 l'etichetta 1861 copre due delle quattro frecce"
+  ]
+}

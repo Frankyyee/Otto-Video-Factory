@@ -1,0 +1,57 @@
+/* Palette di Otto. I dodici colori di base vengono da brand/stile_otto.md, sezione 7.
+   I derivati sono mescole di quei dodici (indicate accanto): servono a ombre, luci e materiali.
+   Gli SVG usano SOLO queste variabili: cambiare un colore qui lo cambia in tutti i video. */
+:root {
+  /* base */
+  --avorio: #F6F1E7;
+  --salvia: #C9D4CC;
+  --cielo: #CFE1E8;
+  --rame: #B8431F;
+  --rame-chiaro: #E8773F;
+  --rame-scuro: #7A3220;
+  --grafite: #2B323A;
+  --contorno: #2A1A17;
+  --oro: #D9A94E;
+  --luce: #FFF3D0;
+  --blu: #3FB4F5;
+  --ventose: #F1D3BF;
+
+  /* derivati: ambiente */
+  --bianco: #FFFCF6;          /* avorio + luce, per ceramica illuminata */
+  --avorio-ombra: #E6DFD1;    /* avorio + salvia + contorno 5% */
+  --avorio-scuro: #D3CABA;    /* avorio + contorno 15% */
+  --salvia-scuro: #A3B3AA;    /* salvia + grafite 20% */
+  --cielo-chiaro: #E4EFF2;    /* cielo + bianco */
+  --caldo: #F3E3CC;           /* avorio + oro 15%: fondo del passato */
+  --caldo-ombra: #E3CDAE;     /* caldo + oro + contorno */
+  --neutro: #ECEBE4;          /* avorio + salvia: fondo del presente */
+  --neutro-ombra: #D6D9D2;
+
+  /* derivati: materiali */
+  --legno: #A9683F;           /* rame + oro */
+  --legno-chiaro: #C98A57;
+  --legno-scuro: #74432B;
+  --paglia: #E3BE6E;          /* oro + luce */
+  --paglia-scura: #B98A3C;
+  --corda: #D2B183;           /* ventose + oro */
+  --corda-scura: #A07E50;
+  --pietra: #B9B2A5;          /* avorio + grafite */
+  --pietra-scura: #8F887D;
+  --metallo: #8C97A0;         /* grafite + cielo */
+  --metallo-chiaro: #C4CED4;
+  --metallo-scuro: #56616B;
+  --grafite-chiara: #4B5661;
+  --grafite-scura: #1C2127;
+  --blu-scuro: #1E7DB8;       /* blu + grafite */
+  --blu-chiaro: #A9DDF9;
+  --oro-scuro: #A87A2C;
+  --pelle: #E2A57E;           /* persone: ventose + rame chiaro */
+  --pelle-ombra: #C27E58;
+  --stoffa: #C9D4CC;          /* abiti: salvia */
+  --stoffa-ombra: #A3B3AA;
+}
+
+/* Tratto: tre spessori soltanto, come chiede la guida (più forte sulla sagoma, sottile dentro). */
+.o  { stroke: var(--contorno); stroke-width: 10px; stroke-linejoin: round; stroke-linecap: round; }
+.o2 { stroke: var(--contorno); stroke-width: 6px; stroke-linejoin: round; stroke-linecap: round; }
+.l  { fill: none; stroke-linejoin: round; stroke-linecap: round; }

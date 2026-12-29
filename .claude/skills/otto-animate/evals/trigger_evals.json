@@ -1,0 +1,42 @@
+[
+  {
+    "query": "Monta l'episodio door",
+    "should_trigger": true
+  },
+  {
+    "query": "I sottotitoli vanno troppo veloci",
+    "should_trigger": true
+  },
+  {
+    "query": "La transizione tra scena 5 e 6 salta",
+    "should_trigger": true
+  },
+  {
+    "query": "Rifai solo la scena 9 del video di Otto",
+    "should_trigger": true
+  },
+  {
+    "query": "Il movimento della camera è troppo brusco",
+    "should_trigger": true
+  },
+  {
+    "query": "Scrivi lo script su elevator",
+    "should_trigger": false
+  },
+  {
+    "query": "Rifai la voce",
+    "should_trigger": false
+  },
+  {
+    "query": "Fammi un'animazione CSS per il mio sito",
+    "should_trigger": false
+  },
+  {
+    "query": "Disegna di nuovo il letto",
+    "should_trigger": false
+  },
+  {
+    "query": "Pubblica il video su TikTok",
+    "should_trigger": false
+  }
+]

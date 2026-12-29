@@ -1,0 +1,38 @@
+{
+  "skill_name": "otto-produce",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "/otto-produce door",
+      "expected_output": "Video consegnato in episodes/door/final",
+      "files": [],
+      "assertions": [
+        "final contiene video.mp4, cover.png e post.md",
+        "qc.md dice superati e ha sei voti",
+        "nessuna riga nuova in ledger/credits.csv",
+        "nessuna domanda all'utente"
+      ]
+    },
+    {
+      "id": 2,
+      "prompt": "/otto-produce resume bed",
+      "expected_output": "Riprende senza rifare i passaggi già fatti",
+      "files": [],
+      "assertions": [
+        "i passaggi completati mantengono runs invariato in status.json",
+        "l'ultima riga è FATTO"
+      ]
+    },
+    {
+      "id": 3,
+      "prompt": "/otto-produce door --final",
+      "expected_output": "Mostra il preventivo e si ferma",
+      "files": [],
+      "assertions": [
+        "nessuna spesa registrata",
+        "il testo chiede il sì dell'utente",
+        "final_enabled resta false"
+      ]
+    }
+  ]
+}

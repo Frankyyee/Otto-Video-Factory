@@ -1,0 +1,42 @@
+[
+  {
+    "query": "Scrivi un episodio di Otto sulla porta",
+    "should_trigger": true
+  },
+  {
+    "query": "Mi serve un'idea di oggetto del 2050 per la prossima puntata sulle scarpe",
+    "should_trigger": true
+  },
+  {
+    "query": "L'apertura del video sul letto è debole, riscrivila",
+    "should_trigger": true
+  },
+  {
+    "query": "Dividi in scene il testo dell'episodio money",
+    "should_trigger": true
+  },
+  {
+    "query": "Verifica le date storiche dello script di Otto",
+    "should_trigger": true
+  },
+  {
+    "query": "Rifai la voce dell'episodio bed",
+    "should_trigger": false
+  },
+  {
+    "query": "Disegna la grotta della prima scena",
+    "should_trigger": false
+  },
+  {
+    "query": "I sottotitoli sono troppo in basso",
+    "should_trigger": false
+  },
+  {
+    "query": "Producimi il video completo sulla porta",
+    "should_trigger": false
+  },
+  {
+    "query": "Scrivimi una mail per il fornitore",
+    "should_trigger": false
+  }
+]

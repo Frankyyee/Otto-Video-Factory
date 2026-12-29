@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 1920">
+<rect x="-300" y="-300" width="1680" height="2520" fill="var(--neutro)"/>
+<g data-depth="0.35"><circle cx="540" cy="760" r="500" fill="var(--bianco)" opacity=".8"/></g>
+<rect x="-300" y="1206" width="1680" height="1014" fill="var(--neutro-ombra)"/>
+<path d="M-300 1330 H1380 V2220 H-300 Z" fill="var(--neutro)" opacity=".75"/>
+<path d="M-300 1640 H1380 V2220 H-300 Z" fill="var(--neutro-ombra)" opacity=".5"/>
+</svg>

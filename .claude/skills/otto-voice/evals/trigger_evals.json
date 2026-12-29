@@ -1,0 +1,42 @@
+[
+  {
+    "query": "Genera la voce dell'episodio door",
+    "should_trigger": true
+  },
+  {
+    "query": "L'audio non è sincronizzato con le parole",
+    "should_trigger": true
+  },
+  {
+    "query": "La narrazione corre troppo, rallenta il ritmo",
+    "should_trigger": true
+  },
+  {
+    "query": "Aggiungi musica ed effetti al video di Otto",
+    "should_trigger": true
+  },
+  {
+    "query": "Rifai la voce della scena 4",
+    "should_trigger": true
+  },
+  {
+    "query": "Riscrivi la frase di chiusura",
+    "should_trigger": false
+  },
+  {
+    "query": "Cambia il colore dei sottotitoli",
+    "should_trigger": false
+  },
+  {
+    "query": "Disegna una serratura egizia",
+    "should_trigger": false
+  },
+  {
+    "query": "Trascrivi questa riunione",
+    "should_trigger": false
+  },
+  {
+    "query": "Fai un nuovo video sulle scarpe",
+    "should_trigger": false
+  }
+]

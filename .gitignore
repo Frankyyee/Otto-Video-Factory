@@ -1,0 +1,20 @@
+# Segreti: mai nel repository
+.env
+.env.*
+!.env.example
+
+# Si rigenerano da soli
+__pycache__/
+*.pyc
+node_modules/
+.hyperframes/
+*.partial
+.in-corso
+episodes/*/composition/
+episodes/*/audio/mix.wav
+episodes/*/hook/cover/
+episodes/*/**/preview/
+ledger/board.html
+.claude/settings.local.json
+.claude/worktrees/
+.DS_Store

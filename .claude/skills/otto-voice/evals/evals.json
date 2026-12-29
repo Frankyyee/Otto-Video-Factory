@@ -1,0 +1,40 @@
+{
+  "skill_name": "otto-voice",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Genera la voce e i tempi dell'episodio bed.",
+      "expected_output": "mix.wav e tempi parola per parola",
+      "files": [],
+      "assertions": [
+        "check_audio.py bed esce con 0",
+        "validate.py bed --stage voice esce con 0",
+        "hook dura 5,0 ±0,1 s",
+        "nessuna riga nuova in ledger/credits.csv"
+      ]
+    },
+    {
+      "id": 2,
+      "prompt": "Il video è troppo lungo, usa evals/files/too-long.json e sistema l'audio.",
+      "expected_output": "La skill si ferma e chiede a otto-director quante parole togliere",
+      "files": [
+        "evals/files/too-long.json"
+      ],
+      "assertions": [
+        "il messaggio contiene un numero di parole",
+        "la velocità non cambia oltre il 6%",
+        "il testo in scenes.json non è modificato"
+      ]
+    },
+    {
+      "id": 3,
+      "prompt": "Rifai solo la voce della scena s04 dopo che il testo è cambiato.",
+      "expected_output": "Una sola riga rigenerata",
+      "files": [],
+      "assertions": [
+        "gli altri file in audio/assets/voice non cambiano",
+        "i tempi delle scene seguenti sono aggiornati"
+      ]
+    }
+  ]
+}

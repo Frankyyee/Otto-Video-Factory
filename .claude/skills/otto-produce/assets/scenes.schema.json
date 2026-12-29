@@ -1,0 +1,303 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Episodio di Otto",
+  "type": "object",
+  "required": [
+    "id",
+    "title",
+    "mode",
+    "future_object",
+    "hook",
+    "scenes",
+    "closing"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^[a-z0-9-]+$"
+    },
+    "structure": {
+      "enum": [
+        "history",
+        "today-to-2050"
+      ],
+      "description": "history: episodi vecchi. today-to-2050: si parte da oggi e si migliora l'oggetto"
+    },
+    "title": {
+      "type": "string",
+      "maxLength": 70
+    },
+    "mode": {
+      "enum": [
+        "draft",
+        "final"
+      ]
+    },
+    "future_object": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "name",
+        "description",
+        "strange_details"
+      ],
+      "properties": {
+        "name": {
+          "type": "string"
+        },
+        "description": {
+          "type": "string"
+        },
+        "strange_details": {
+          "type": "array",
+          "minItems": 1,
+          "maxItems": 3,
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "detail",
+              "explained_by"
+            ],
+            "properties": {
+              "detail": {
+                "type": "string"
+              },
+              "explained_by": {
+                "type": "array",
+                "minItems": 1,
+                "items": {
+                  "$ref": "#/$defs/sceneId"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "hook": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "line",
+        "visual",
+        "variant"
+      ],
+      "properties": {
+        "line": {
+          "type": "string"
+        },
+        "visual": {
+          "type": "string"
+        },
+        "variant": {
+          "type": "string"
+        },
+        "clip": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "start": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "end": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "words": {
+          "$ref": "#/$defs/words"
+        },
+        "audio": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      }
+    },
+    "scenes": {
+      "type": "array",
+      "minItems": 6,
+      "maxItems": 16,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "id",
+          "template",
+          "period",
+          "narration",
+          "visual"
+        ],
+        "properties": {
+          "id": {
+            "$ref": "#/$defs/sceneId"
+          },
+          "template": {
+            "enum": [
+              "object-build",
+              "problem-hit",
+              "fix-snap",
+              "cutaway",
+              "time-jump",
+              "future-2050"
+            ]
+          },
+          "period": {
+            "enum": [
+              "past",
+              "present",
+              "future"
+            ]
+          },
+          "narration": {
+            "type": "string"
+          },
+          "key_word": {
+            "type": "string"
+          },
+          "visual": {
+            "type": "string"
+          },
+          "on_screen_text": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "maxLength": 18
+          },
+          "fact_refs": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "pattern": "^F[0-9]+$"
+            }
+          },
+          "assets": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "sfx": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "hold": {
+            "type": "boolean"
+          },
+          "audio": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "start": {
+            "type": [
+              "number",
+              "null"
+            ],
+            "minimum": 0
+          },
+          "end": {
+            "type": [
+              "number",
+              "null"
+            ],
+            "minimum": 0
+          },
+          "words": {
+            "$ref": "#/$defs/words"
+          }
+        }
+      }
+    },
+    "closing": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "line",
+        "visual"
+      ],
+      "properties": {
+        "line": {
+          "type": "string"
+        },
+        "visual": {
+          "type": "string"
+        },
+        "template": {
+          "const": "end-loop"
+        },
+        "assets": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "audio": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "start": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "minimum": 0
+        },
+        "end": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "minimum": 0
+        },
+        "words": {
+          "$ref": "#/$defs/words"
+        }
+      }
+    }
+  },
+  "$defs": {
+    "sceneId": {
+      "type": "string",
+      "pattern": "^s[0-9]{2}$"
+    },
+    "words": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "text",
+          "start",
+          "end"
+        ],
+        "properties": {
+          "text": {
+            "type": "string"
+          },
+          "start": {
+            "type": "number"
+          },
+          "end": {
+            "type": "number"
+          }
+        }
+      }
+    }
+  }
+}

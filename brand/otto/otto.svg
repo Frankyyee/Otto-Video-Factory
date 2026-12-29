@@ -1,0 +1,105 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1300">
+  <!-- Sagoma provvisoria di Otto. Livelli e punti di rotazione: LAYERS.md. I tentacoli sono spine: il motore ne calcola lo spessore. -->
+  <defs>
+    <clipPath id="clip-head"><path d="M322 655 C262 590 232 470 268 345 C306 212 430 96 594 82 C770 68 896 176 902 330 C907 462 822 560 730 655 Z"/></clipPath>
+    <clipPath id="clip-body"><path d="M330 600 C322 720 262 830 214 940 C190 1000 172 1050 168 1100 C250 1140 330 1100 392 1132 C452 1160 520 1116 580 1136 C650 1160 730 1110 846 1106 C846 1046 826 990 806 936 C764 830 724 720 726 600 Z"/></clipPath>
+    <radialGradient id="g-glow"><stop offset="0" stop-color="var(--luce)" stop-opacity="1"/><stop offset=".35" stop-color="var(--luce)" stop-opacity=".62"/><stop offset="1" stop-color="var(--luce)" stop-opacity="0"/></radialGradient>
+    <radialGradient id="g-iris" cx=".45" cy=".35"><stop offset="0" stop-color="var(--luce)"/><stop offset=".45" stop-color="var(--oro)"/><stop offset="1" stop-color="var(--oro-scuro)"/></radialGradient>
+    <linearGradient id="g-mech" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="var(--grafite-chiara)"/><stop offset=".5" stop-color="var(--grafite)"/><stop offset="1" stop-color="var(--grafite-scura)"/></linearGradient>
+  </defs>
+
+  <g id="tentacles-back">
+    <g id="t8" data-tentacle="mech" data-w="78,14" data-side="-1" data-spine="720,1000 850,1075 960,1120 985,1200 930,1235 890,1200" data-phase="0.3"/>
+    <g id="t2" data-tentacle="skin" data-w="78,14" data-side="1" data-spine="300,1000 170,1070 45,1110 10,1185 55,1238 102,1205" data-phase="1.9"/>
+    <g id="t7" data-tentacle="mech" data-w="74,13" data-side="-1" data-spine="640,1040 740,1140 850,1190 900,1262 838,1290 800,1258" data-phase="2.6"/>
+  </g>
+
+  <g id="body" data-pivot="530,1120">
+    <g clip-path="url(#clip-body)">
+      <path id="body-skin" d="M100 580 H900 V1200 H100 Z" fill="var(--rame)"/>
+      <path d="M262 760 C300 720 372 742 360 806 C350 862 268 872 246 830 Z M206 930 C248 900 312 926 298 984 C284 1036 204 1040 184 1000 Z M398 930 C440 906 486 940 470 990 C452 1032 390 1026 382 982 Z" fill="var(--rame-chiaro)" opacity=".9"/>
+      <path d="M340 640 C420 716 560 716 700 640 L720 720 C590 800 440 800 326 716 Z" fill="var(--rame-scuro)" opacity=".55"/>
+      <path d="M352 760 C338 880 300 990 262 1120 L300 1130 C340 1000 366 890 372 764 Z M452 780 C450 900 430 1010 400 1130 L446 1140 C466 1020 476 900 472 780 Z" fill="var(--rame-scuro)" opacity=".5"/>
+      <path id="body-mech" d="M548 560 C566 700 556 840 584 960 C596 1040 588 1100 586 1180 H920 V560 Z" fill="url(#g-mech)"/>
+      <path d="M642 700 C662 830 696 960 716 1130 L762 1120 C740 960 700 830 676 700 Z" fill="var(--grafite-scura)" opacity=".75"/>
+      <path d="M548 560 C566 700 556 840 584 960 C596 1040 588 1100 586 1180" fill="none" stroke="var(--oro)" stroke-width="9"/>
+      <path d="M600 860 C670 884 746 872 800 846 M612 1010 C690 1036 780 1022 850 990" fill="none" stroke="var(--oro)" stroke-width="5"/>
+    </g>
+    <path d="M330 600 C322 720 262 830 214 940 C190 1000 172 1050 168 1100 C250 1140 330 1100 392 1132 C452 1160 520 1116 580 1136 C650 1160 730 1110 846 1106 C846 1046 826 990 806 936 C764 830 724 720 726 600" fill="none" stroke="var(--contorno)" stroke-width="12" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M316 700 C300 780 252 880 214 966" fill="none" stroke="var(--luce)" stroke-width="7" stroke-linecap="round" opacity=".75"/>
+  </g>
+
+  <g id="tentacles-front">
+    <g id="t3" data-tentacle="skin" data-w="92,15" data-side="1" data-spine="262,1040 170,1130 100,1200 125,1282 200,1286 214,1234" data-phase="0.9"/>
+    <g id="t6" data-tentacle="mech" data-w="90,15" data-side="-1" data-spine="730,1050 806,1130 800,1216 720,1268 660,1242 690,1200" data-phase="3.4"/>
+    <g id="t4" data-tentacle="skin" data-w="98,16" data-side="1" data-spine="368,1070 320,1160 330,1250 420,1292 486,1262 452,1216" data-phase="4.2"/>
+    <g id="t5" data-tentacle="skin" data-w="94,16" data-side="-1" data-spine="520,1080 560,1160 540,1230 580,1290 650,1296 640,1250" data-phase="5.1"/>
+  </g>
+
+  <g id="head" data-pivot="530,650">
+    <g id="siphon" data-pivot="318,560">
+      <path d="M330 536 C290 532 252 548 222 578 C206 596 214 624 236 630 C270 622 300 622 340 626 Z" fill="var(--rame)" stroke="var(--contorno)" stroke-width="10" stroke-linejoin="round"/>
+      <path d="M322 604 C292 602 262 606 238 620" fill="none" stroke="var(--rame-scuro)" stroke-width="9" stroke-linecap="round"/>
+      <ellipse cx="226" cy="604" rx="15" ry="27" transform="rotate(18 226 604)" fill="var(--rame-scuro)" stroke="var(--contorno)" stroke-width="8"/>
+    </g>
+    <g id="mantle" clip-path="url(#clip-head)">
+      <path id="mantle-skin" d="M200 40 H940 V700 H200 Z" fill="var(--rame)"/>
+      <path d="M300 330 C322 250 400 226 430 278 C458 330 380 402 332 392 C304 386 292 362 300 330 Z M446 178 C486 130 566 118 580 158 C590 200 500 246 462 232 C438 222 432 198 446 178 Z M452 372 C480 340 530 350 526 392 C520 430 456 436 446 408 Z" fill="var(--rame-chiaro)"/>
+      <path d="M250 560 C340 640 440 610 540 600 L560 720 H230 Z" fill="var(--rame-scuro)" opacity=".5"/>
+      <path id="mantle-mech" d="M610 40 C560 180 590 300 560 420 C540 500 552 600 548 720 H960 V40 Z" fill="url(#g-mech)"/>
+      <path d="M700 60 C850 130 890 330 800 520 C770 590 760 640 760 700 H960 V40 Z" fill="var(--grafite-scura)" opacity=".7"/>
+      <path d="M610 40 C560 180 590 300 560 420 C540 500 552 600 548 720" fill="none" stroke="var(--oro)" stroke-width="10"/>
+      <path d="M690 76 C742 190 746 330 716 440" fill="none" stroke="var(--oro)" stroke-width="5"/>
+      <path d="M640 150 C660 230 664 300 650 372" fill="none" stroke="var(--metallo)" stroke-width="12" stroke-linecap="round" opacity=".55"/>
+    </g>
+    <path id="head-line" d="M322 655 C262 590 232 470 268 345 C306 212 430 96 594 82 C770 68 896 176 902 330 C907 462 822 560 730 655" fill="none" stroke="var(--contorno)" stroke-width="13" stroke-linecap="round"/>
+    <path d="M262 470 C254 330 340 176 500 116" fill="none" stroke="var(--luce)" stroke-width="8" stroke-linecap="round" opacity=".85"/>
+
+    <g id="eye-live" data-pivot="418,516">
+      <path d="M318 520 C330 446 394 420 452 432 C508 446 532 494 524 536 C512 590 460 612 408 604 C350 596 312 566 318 520 Z" fill="var(--rame-scuro)" stroke="var(--contorno)" stroke-width="10"/>
+      <clipPath id="clip-eye"><path d="M344 524 C360 484 400 468 440 474 C478 480 502 504 502 530 C494 566 456 584 416 580 C378 576 348 558 344 524 Z"/></clipPath>
+      <g clip-path="url(#clip-eye)">
+        <rect x="330" y="456" width="190" height="140" fill="var(--luce)"/>
+        <g id="iris">
+          <circle cx="422" cy="528" r="52" fill="url(#g-iris)" stroke="var(--contorno)" stroke-width="7"/>
+          <rect id="pupil" x="384" y="517" width="76" height="22" rx="11" fill="var(--contorno)"/>
+          <circle cx="404" cy="508" r="9" fill="var(--bianco)"/>
+        </g>
+        <path id="lid-low" d="M330 600 V574 C390 598 460 598 512 566 V610 Z" fill="var(--rame)"/>
+        <path id="lid" d="M322 420 H524 V512 C470 482 400 484 330 520 Z" fill="var(--rame)" stroke="var(--contorno)" stroke-width="9"/>
+      </g>
+      <path id="brow" d="M312 498 C360 448 440 446 528 498" fill="none" stroke="var(--contorno)" stroke-width="15" stroke-linecap="round"/>
+    </g>
+
+    <g id="eye-mech" data-pivot="668,520">
+      <circle cx="668" cy="520" r="78" fill="var(--grafite-scura)" stroke="var(--contorno)" stroke-width="10"/>
+      <circle cx="668" cy="520" r="66" fill="none" stroke="var(--oro)" stroke-width="7"/>
+      <circle id="ring-glow" cx="668" cy="520" r="96" fill="url(#g-glow)" opacity=".45"/>
+      <circle cx="668" cy="520" r="46" fill="var(--grafite-scura)"/>
+      <circle id="ring" cx="668" cy="520" r="42" fill="none" stroke="var(--bianco)" stroke-width="9"/>
+      <circle cx="668" cy="520" r="17" fill="var(--contorno)"/>
+      <circle cx="652" cy="504" r="7" fill="var(--bianco)"/>
+    </g>
+  </g>
+
+  <g id="arm">
+    <g id="t1" data-tentacle="skin" data-w="84,15" data-side="-1" data-spine="300,900 176,900 92,820 70,700 120,610 176,650" data-phase="2.2" data-lift="1"/>
+  </g>
+
+  <g id="key" data-pivot="516,700">
+    <path id="chain" d="M366 676 C400 760 470 812 516 816 C568 812 640 760 668 676" fill="none" stroke="var(--contorno)" stroke-width="15" stroke-linecap="round"/>
+    <path d="M366 676 C400 760 470 812 516 816 C568 812 640 760 668 676" fill="none" stroke="var(--oro)" stroke-width="8" stroke-linecap="round" stroke-dasharray="14 7"/>
+    <circle cx="364" cy="674" r="16" fill="var(--oro)" stroke="var(--contorno)" stroke-width="7"/>
+    <circle cx="670" cy="674" r="16" fill="var(--oro)" stroke="var(--contorno)" stroke-width="7"/>
+    <circle id="key-glow" cx="516" cy="880" r="210" fill="url(#g-glow)" opacity="0"/>
+    <g id="pendant" data-pivot="516,816">
+      <path d="M502 926 H530 V1016 H552 V1034 H530 V1050 H556 V1070 H502 Z" fill="var(--oro)" stroke="var(--contorno)" stroke-width="8" stroke-linejoin="round"/>
+      <circle cx="516" cy="880" r="56" fill="var(--oro)" stroke="var(--contorno)" stroke-width="9"/>
+      <circle cx="516" cy="880" r="40" fill="var(--oro-scuro)"/>
+      <path id="crystal" d="M516 848 L542 872 L532 906 H500 L490 872 Z" fill="var(--luce)" stroke="var(--contorno)" stroke-width="6" stroke-linejoin="round"/>
+      <path d="M476 862 C482 846 494 836 508 832" fill="none" stroke="var(--luce)" stroke-width="7" stroke-linecap="round"/>
+    </g>
+  </g>
+
+  <g id="vapor" data-at="214,600"/>
+</svg>

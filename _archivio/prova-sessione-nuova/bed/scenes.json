@@ -1,0 +1,1210 @@
+{
+  "id": "bed",
+  "title": "The Bed Nobody Touches",
+  "mode": "draft",
+  "future_object": {
+    "name": "The bed of air",
+    "description": "A low white ceramic cradle with a thin gold rim. Above it, across a clear gap of air, a sleeper, a pillow and a blanket hover and breathe together.",
+    "strange_details": [
+      {
+        "detail": "no mattress: sleeper and blanket hover above the cradle",
+        "explained_by": [
+          "s14"
+        ]
+      },
+      {
+        "detail": "the gold rim glows in time with the sleeper",
+        "explained_by": [
+          "s13"
+        ]
+      }
+    ]
+  },
+  "hook": {
+    "line": "Nobody is touching this bed. Not even the person asleep in it.",
+    "visual": "The bed of air already breathing at frame one, the empty gap in the centre. Otto above and behind it, touching nothing.",
+    "variant": "balcony",
+    "clip": "episodes/bed/hook/hook.html",
+    "start": 0.0,
+    "end": 5.0,
+    "words": [
+      {
+        "text": "Nobody",
+        "start": 0.42,
+        "end": 0.99
+      },
+      {
+        "text": "is",
+        "start": 0.99,
+        "end": 1.23
+      },
+      {
+        "text": "touching",
+        "start": 1.23,
+        "end": 1.71
+      },
+      {
+        "text": "this",
+        "start": 1.71,
+        "end": 2.03
+      },
+      {
+        "text": "bed.",
+        "start": 2.03,
+        "end": 2.67
+      },
+      {
+        "text": "Not",
+        "start": 2.67,
+        "end": 2.91
+      },
+      {
+        "text": "even",
+        "start": 2.91,
+        "end": 3.15
+      },
+      {
+        "text": "the",
+        "start": 3.15,
+        "end": 3.39
+      },
+      {
+        "text": "person",
+        "start": 3.39,
+        "end": 3.71
+      },
+      {
+        "text": "asleep",
+        "start": 3.71,
+        "end": 4.35
+      },
+      {
+        "text": "in",
+        "start": 4.35,
+        "end": 4.59
+      },
+      {
+        "text": "it.",
+        "start": 4.59,
+        "end": 4.61
+      }
+    ],
+    "audio": "episodes/bed/audio/assets/voice/hook.wav"
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "template": "object-build",
+      "period": "past",
+      "narration": "You sleep on cut grass, in a cave.",
+      "key_word": "grass",
+      "visual": "In a cave, armfuls of dry grass land in a low heap, then a person settles on top.",
+      "on_screen_text": "200,000 YEARS AGO",
+      "fact_refs": [
+        "F1"
+      ],
+      "assets": [
+        "episodes/bed/assets/s01.svg"
+      ],
+      "sfx": null,
+      "hold": false,
+      "audio": "episodes/bed/audio/assets/voice/s01.wav",
+      "start": 5.0,
+      "end": 8.1,
+      "words": [
+        {
+          "text": "You",
+          "start": 5.235,
+          "end": 5.315
+        },
+        {
+          "text": "sleep",
+          "start": 5.475,
+          "end": 5.795
+        },
+        {
+          "text": "on",
+          "start": 5.795,
+          "end": 6.035
+        },
+        {
+          "text": "cut",
+          "start": 6.035,
+          "end": 6.435
+        },
+        {
+          "text": "grass,",
+          "start": 6.435,
+          "end": 6.915
+        },
+        {
+          "text": "in",
+          "start": 6.915,
+          "end": 7.155
+        },
+        {
+          "text": "a",
+          "start": 7.155,
+          "end": 7.395
+        },
+        {
+          "text": "cave.",
+          "start": 7.395,
+          "end": 7.852
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "template": "problem-hit",
+      "period": "past",
+      "narration": "But something in the grass is hungry.",
+      "key_word": "hungry",
+      "visual": "Blue insects crawl out of the grass and up toward the sleeper, who trembles.",
+      "on_screen_text": null,
+      "fact_refs": [
+        "F2"
+      ],
+      "assets": [
+        "episodes/bed/assets/s02.svg"
+      ],
+      "sfx": "whoosh-cinematic",
+      "hold": false,
+      "audio": "episodes/bed/audio/assets/voice/s02.wav",
+      "start": 8.1,
+      "end": 11.2,
+      "words": [
+        {
+          "text": "But",
+          "start": 8.292,
+          "end": 8.452
+        },
+        {
+          "text": "something",
+          "start": 8.532,
+          "end": 8.932
+        },
+        {
+          "text": "in",
+          "start": 8.932,
+          "end": 9.092
+        },
+        {
+          "text": "the",
+          "start": 9.092,
+          "end": 9.252
+        },
+        {
+          "text": "grass",
+          "start": 9.252,
+          "end": 9.732
+        },
+        {
+          "text": "is",
+          "start": 9.892,
+          "end": 10.132
+        },
+        {
+          "text": "hungry.",
+          "start": 10.132,
+          "end": 10.945
+        }
+      ]
+    },
+    {
+      "id": "s03",
+      "template": "fix-snap",
+      "period": "past",
+      "narration": "So you spread ash beneath it.",
+      "key_word": "ash",
+      "visual": "A thick pale layer of ash with a gold edge spreads under the grass; the insects retreat.",
+      "on_screen_text": null,
+      "fact_refs": [
+        "F2"
+      ],
+      "assets": [
+        "episodes/bed/assets/s03.svg"
+      ],
+      "sfx": "whoosh-short",
+      "hold": false,
+      "audio": "episodes/bed/audio/assets/voice/s03.wav",
+      "start": 11.2,
+      "end": 13.8667,
+      "words": [
+        {
+          "text": "So",
+          "start": 11.379,
+          "end": 11.459
+        },
+        {
+          "text": "you",
+          "start": 11.619,
+          "end": 11.779
+        },
+        {
+          "text": "spread",
+          "start": 11.779,
+          "end": 12.179
+        },
+        {
+          "text": "ash",
+          "start": 12.179,
+          "end": 12.739
+        },
+        {
+          "text": "beneath",
+          "start": 12.739,
+          "end": 13.299
+        },
+        {
+          "text": "it.",
+          "start": 13.299,
+          "end": 13.594
+        }
+      ]
+    },
+    {
+      "id": "s04",
+      "template": "problem-hit",
+      "period": "past",
+      "narration": "But the ground still drinks your warmth.",
+      "key_word": "drinks",
+      "visual": "Blue cold reaches up out of the earth through ash and grass and into the sleeper.",
+      "on_screen_text": null,
+      "fact_refs": [
+        "F3"
+      ],
+      "assets": [
+        "episodes/bed/assets/s04.svg"
+      ],
+      "sfx": "impact-bass-1",
+      "hold": false,
+      "audio": "episodes/bed/audio/assets/voice/s04.wav",
+      "start": 13.8667,
+      "end": 16.8,
+      "words": [
+        {
+          "text": "But",
+          "start": 14.029,
+          "end": 14.109
+        },
+        {
+          "text": "the",
+          "start": 14.269,
+          "end": 14.349
+        },
+        {
+          "text": "ground",
+          "start": 14.349,
+          "end": 14.829
+        },
+        {
+          "text": "still",
+          "start": 14.829,
+          "end": 15.149
+        },
+        {
+          "text": "drinks",
+          "start": 15.149,
+          "end": 15.549
+        },
+        {
+          "text": "your",
+          "start": 15.629,
+          "end": 15.949
+        },
+        {
+          "text": "warmth.",
+          "start": 15.949,
+          "end": 16.547
+        }
+      ]
+    },
+    {
+      "id": "s05",
+      "template": "object-build",
+      "period": "past",
+      "narration": "So you raise a frame on legs, and lace it with cord.",
+      "key_word": "legs",
+      "visual": "Four carved legs, a wooden frame above them, then cords laced across it one by one.",
+      "on_screen_text": "3000 BC",
+      "fact_refs": [
+        "F4"
+      ],
+      "assets": [
+        "episodes/bed/assets/s05.svg"
+      ],
+      "sfx": "impact-bass-2",
+      "hold": false,
+      "audio": "episodes/bed/audio/assets/voice/s05.wav",
+      "start": 16.8,
+      "end": 20.6333,
+      "words": [
+        {
+          "text": "So",
+          "start": 16.977,
+          "end": 17.137
+        },
+        {
+          "text": "you",
+          "start": 17.137,
+          "end": 17.297
+        },
+        {
+          "text": "raise",
+          "start": 17.297,
+          "end": 17.617
+        },
+        {
+          "text": "a",
+          "start": 17.617,
+          "end": 17.777
+        },
+        {
+          "text": "frame",
+          "start": 17.777,
+          "end": 18.097
+        },
+        {
+          "text": "on",
+          "start": 18.097,
+          "end": 18.337
+        },
+        {
+          "text": "legs,",
+          "start": 18.337,
+          "end": 18.737
+        },
+        {
+          "text": "and",
+          "start": 18.817,
+          "end": 18.977
+        },
+        {
+          "text": "lace",
+          "start": 18.977,
+          "end": 19.377
+        },
+        {
+          "text": "it",
+          "start": 19.377,
+          "end": 19.537
+        },
+        {
+          "text": "with",
+          "start": 19.537,
+          "end": 19.777
+        },
+        {
+          "text": "cord.",
+          "start": 19.777,
+          "end": 20.357
+        }
+      ]
+    },
+    {
+      "id": "s06",
+      "template": "problem-hit",
+      "period": "past",
+      "narration": "But cord stretches. Every night, you sink a little deeper.",
+      "key_word": "sink",
+      "visual": "In a cabin the cords give way in the middle and the sleeper sinks into a deep curve, pulled by blue weight.",
+      "on_screen_text": null,
+      "fact_refs": [
+        "F5"
+      ],
+      "assets": [
+        "episodes/bed/assets/s06.svg"
+      ],
+      "sfx": "whoosh",
+      "hold": false,
+      "audio": "episodes/bed/audio/assets/voice/s06.wav",
+      "start": 20.6333,
+      "end": 24.8,
+      "words": [
+        {
+          "text": "But",
+          "start": 20.798,
+          "end": 21.038
+        },
+        {
+          "text": "cord",
+          "start": 21.038,
+          "end": 21.518
+        },
+        {
+          "text": "stretches.",
+          "start": 21.518,
+          "end": 22.078
+        },
+        {
+          "text": "Every",
+          "start": 22.318,
+          "end": 22.638
+        },
+        {
+          "text": "night,",
+          "start": 22.638,
+          "end": 23.038
+        },
+        {
+          "text": "you",
+          "start": 23.038,
+          "end": 23.278
+        },
+        {
+          "text": "sink",
+          "start": 23.278,
+          "end": 23.598
+        },
+        {
+          "text": "a",
+          "start": 23.598,
+          "end": 23.678
+        },
+        {
+          "text": "little",
+          "start": 23.758,
+          "end": 23.998
+        },
+        {
+          "text": "deeper.",
+          "start": 23.998,
+          "end": 24.543
+        }
+      ]
+    },
+    {
+      "id": "s07",
+      "template": "fix-snap",
+      "period": "past",
+      "narration": "So you stand steel coils under your back.",
+      "key_word": "coils",
+      "visual": "Steel coils rise side by side between frame and mattress and push the sagging bed flat.",
+      "on_screen_text": "1871",
+      "fact_refs": [
+        "F6"
+      ],
+      "assets": [
+        "episodes/bed/assets/s07.svg"
+      ],
+      "sfx": "ping",
+      "hold": false,
+      "audio": "episodes/bed/audio/assets/voice/s07.wav",
+      "start": 24.8,
+      "end": 28.0,
+      "words": [
+        {
+          "text": "So",
+          "start": 24.955,
+          "end": 25.115
+        },
+        {
+          "text": "you",
+          "start": 25.115,
+          "end": 25.275
+        },
+        {
+          "text": "stand",
+          "start": 25.275,
+          "end": 25.515
+        },
+        {
+          "text": "steel",
+          "start": 25.755,
+          "end": 26.155
+        },
+        {
+          "text": "coils",
+          "start": 26.155,
+          "end": 26.715
+        },
+        {
+          "text": "under",
+          "start": 26.795,
+          "end": 27.035
+        },
+        {
+          "text": "your",
+          "start": 27.035,
+          "end": 27.275
+        },
+        {
+          "text": "back.",
+          "start": 27.275,
+          "end": 27.74
+        }
+      ]
+    },
+    {
+      "id": "s08",
+      "template": "cutaway",
+      "period": "past",
+      "narration": "But steel pushes back, hardest where you are heaviest.",
+      "key_word": "hardest",
+      "visual": "Section of the mattress: under shoulder and hip the coils are crushed and blue arrows push up into the body.",
+      "on_screen_text": null,
+      "fact_refs": [
+        "F7"
+      ],
+      "assets": [
+        "episodes/bed/assets/s08.svg"
+      ],
+      "sfx": null,
+      "hold": false,
+      "audio": "episodes/bed/audio/assets/voice/s08.wav",
+      "start": 28.0,
+      "end": 31.8,
+      "words": [
+        {
+          "text": "But",
+          "start": 28.19,
+          "end": 28.35
+        },
+        {
+          "text": "steel",
+          "start": 28.35,
+          "end": 28.83
+        },
+        {
+          "text": "pushes",
+          "start": 28.83,
+          "end": 29.31
+        },
+        {
+          "text": "back,",
+          "start": 29.31,
+          "end": 29.63
+        },
+        {
+          "text": "hardest",
+          "start": 29.63,
+          "end": 30.27
+        },
+        {
+          "text": "where",
+          "start": 30.27,
+          "end": 30.51
+        },
+        {
+          "text": "you",
+          "start": 30.51,
+          "end": 30.67
+        },
+        {
+          "text": "are",
+          "start": 30.67,
+          "end": 30.83
+        },
+        {
+          "text": "heaviest.",
+          "start": 30.83,
+          "end": 31.541
+        }
+      ]
+    },
+    {
+      "id": "s09",
+      "template": "fix-snap",
+      "period": "past",
+      "narration": "So you melt into foam, first made for aircraft seats.",
+      "key_word": "foam",
+      "visual": "The coils are covered by a thick block of foam that takes the outline of the body.",
+      "on_screen_text": "1966",
+      "fact_refs": [
+        "F8"
+      ],
+      "assets": [
+        "episodes/bed/assets/s09.svg"
+      ],
+      "sfx": "whoosh-short",
+      "hold": false,
+      "audio": "episodes/bed/audio/assets/voice/s09.wav",
+      "start": 31.8,
+      "end": 35.7667,
+      "words": [
+        {
+          "text": "So",
+          "start": 31.976,
+          "end": 32.136
+        },
+        {
+          "text": "you",
+          "start": 32.136,
+          "end": 32.376
+        },
+        {
+          "text": "melt",
+          "start": 32.376,
+          "end": 32.696
+        },
+        {
+          "text": "into",
+          "start": 32.696,
+          "end": 32.936
+        },
+        {
+          "text": "foam,",
+          "start": 32.936,
+          "end": 33.336
+        },
+        {
+          "text": "first",
+          "start": 33.416,
+          "end": 33.736
+        },
+        {
+          "text": "made",
+          "start": 33.736,
+          "end": 33.976
+        },
+        {
+          "text": "for",
+          "start": 33.976,
+          "end": 34.216
+        },
+        {
+          "text": "aircraft",
+          "start": 34.216,
+          "end": 34.936
+        },
+        {
+          "text": "seats.",
+          "start": 34.936,
+          "end": 35.503
+        }
+      ]
+    },
+    {
+      "id": "s10",
+      "template": "time-jump",
+      "period": "present",
+      "narration": "That is the bed you left this morning. The next ones, only I have seen.",
+      "key_word": "next",
+      "visual": "The foam bed in a bedroom of today; the room opens into a clear empty space and only the bed remains.",
+      "on_screen_text": "TODAY",
+      "fact_refs": [
+        "F8"
+      ],
+      "assets": [
+        "episodes/bed/assets/s10.svg"
+      ],
+      "sfx": null,
+      "hold": true,
+      "audio": "episodes/bed/audio/assets/voice/s10.wav",
+      "start": 35.7667,
+      "end": 41.0667,
+      "words": [
+        {
+          "text": "That",
+          "start": 35.931,
+          "end": 36.171
+        },
+        {
+          "text": "is",
+          "start": 36.171,
+          "end": 36.331
+        },
+        {
+          "text": "the",
+          "start": 36.331,
+          "end": 36.491
+        },
+        {
+          "text": "bed",
+          "start": 36.491,
+          "end": 36.811
+        },
+        {
+          "text": "you",
+          "start": 36.811,
+          "end": 37.051
+        },
+        {
+          "text": "left",
+          "start": 37.051,
+          "end": 37.371
+        },
+        {
+          "text": "this",
+          "start": 37.371,
+          "end": 37.611
+        },
+        {
+          "text": "morning.",
+          "start": 37.611,
+          "end": 38.331
+        },
+        {
+          "text": "The",
+          "start": 38.331,
+          "end": 38.491
+        },
+        {
+          "text": "next",
+          "start": 38.491,
+          "end": 38.811
+        },
+        {
+          "text": "ones,",
+          "start": 38.811,
+          "end": 39.371
+        },
+        {
+          "text": "only",
+          "start": 39.371,
+          "end": 39.531
+        },
+        {
+          "text": "I",
+          "start": 39.691,
+          "end": 39.931
+        },
+        {
+          "text": "have",
+          "start": 39.931,
+          "end": 40.011
+        },
+        {
+          "text": "seen.",
+          "start": 40.171,
+          "end": 40.596
+        }
+      ]
+    },
+    {
+      "id": "s11",
+      "template": "future-2050",
+      "period": "future",
+      "narration": "The foam keeps your heat. So the bed opens, and breathes.",
+      "key_word": "breathes",
+      "visual": "The foam thins and splits into pale channels, warm haze leaves and streams of air rise through it.",
+      "on_screen_text": "IMAGINED",
+      "fact_refs": [
+        "F9"
+      ],
+      "assets": [
+        "episodes/bed/assets/s11.svg"
+      ],
+      "sfx": null,
+      "hold": false,
+      "audio": "episodes/bed/audio/assets/voice/s11.wav",
+      "start": 41.0667,
+      "end": 45.1667,
+      "words": [
+        {
+          "text": "The",
+          "start": 41.251,
+          "end": 41.411
+        },
+        {
+          "text": "foam",
+          "start": 41.411,
+          "end": 41.811
+        },
+        {
+          "text": "keeps",
+          "start": 41.811,
+          "end": 42.051
+        },
+        {
+          "text": "your",
+          "start": 42.051,
+          "end": 42.291
+        },
+        {
+          "text": "heat.",
+          "start": 42.291,
+          "end": 42.691
+        },
+        {
+          "text": "So",
+          "start": 42.691,
+          "end": 42.931
+        },
+        {
+          "text": "the",
+          "start": 42.931,
+          "end": 43.091
+        },
+        {
+          "text": "bed",
+          "start": 43.091,
+          "end": 43.411
+        },
+        {
+          "text": "opens,",
+          "start": 43.411,
+          "end": 43.891
+        },
+        {
+          "text": "and",
+          "start": 43.891,
+          "end": 44.131
+        },
+        {
+          "text": "breathes.",
+          "start": 44.131,
+          "end": 44.905
+        }
+      ]
+    },
+    {
+      "id": "s12",
+      "template": "problem-hit",
+      "period": "future",
+      "narration": "But air is blind. It blows where you were.",
+      "key_word": "were",
+      "visual": "The sleeper has moved aside; a blue column of air blows up into the empty place beside the body.",
+      "on_screen_text": null,
+      "fact_refs": [],
+      "assets": [
+        "episodes/bed/assets/s12.svg"
+      ],
+      "sfx": null,
+      "hold": false,
+      "audio": "episodes/bed/audio/assets/voice/s12.wav",
+      "start": 45.1667,
+      "end": 48.4,
+      "words": [
+        {
+          "text": "But",
+          "start": 45.285,
+          "end": 45.456
+        },
+        {
+          "text": "air",
+          "start": 45.456,
+          "end": 45.856
+        },
+        {
+          "text": "is",
+          "start": 45.856,
+          "end": 46.016
+        },
+        {
+          "text": "blind.",
+          "start": 46.016,
+          "end": 46.656
+        },
+        {
+          "text": "It",
+          "start": 46.656,
+          "end": 46.816
+        },
+        {
+          "text": "blows",
+          "start": 46.816,
+          "end": 47.376
+        },
+        {
+          "text": "where",
+          "start": 47.376,
+          "end": 47.616
+        },
+        {
+          "text": "you",
+          "start": 47.616,
+          "end": 47.936
+        },
+        {
+          "text": "were.",
+          "start": 47.936,
+          "end": 48.136
+        }
+      ]
+    },
+    {
+      "id": "s13",
+      "template": "cutaway",
+      "period": "future",
+      "narration": "So a gold thread listens to your pulse, your weight, your turning.",
+      "key_word": "listens",
+      "visual": "Inside the bed a gold thread wakes, a pulse line runs along it, rings of weight spread under the body.",
+      "on_screen_text": null,
+      "fact_refs": [
+        "F10"
+      ],
+      "assets": [
+        "episodes/bed/assets/s13.svg"
+      ],
+      "sfx": "sparkle",
+      "hold": false,
+      "audio": "episodes/bed/audio/assets/voice/s13.wav",
+      "start": 48.4,
+      "end": 52.7667,
+      "words": [
+        {
+          "text": "So",
+          "start": 48.516,
+          "end": 48.719
+        },
+        {
+          "text": "a",
+          "start": 48.719,
+          "end": 48.879
+        },
+        {
+          "text": "gold",
+          "start": 48.879,
+          "end": 49.199
+        },
+        {
+          "text": "thread",
+          "start": 49.199,
+          "end": 49.599
+        },
+        {
+          "text": "listens",
+          "start": 49.599,
+          "end": 50.079
+        },
+        {
+          "text": "to",
+          "start": 50.079,
+          "end": 50.239
+        },
+        {
+          "text": "your",
+          "start": 50.239,
+          "end": 50.399
+        },
+        {
+          "text": "pulse,",
+          "start": 50.399,
+          "end": 50.959
+        },
+        {
+          "text": "your",
+          "start": 50.959,
+          "end": 51.199
+        },
+        {
+          "text": "weight,",
+          "start": 51.199,
+          "end": 51.679
+        },
+        {
+          "text": "your",
+          "start": 51.679,
+          "end": 51.759
+        },
+        {
+          "text": "turning.",
+          "start": 51.919,
+          "end": 52.511
+        }
+      ]
+    },
+    {
+      "id": "s14",
+      "template": "future-2050",
+      "period": "future",
+      "narration": "Now the air follows you, and lifts. The mattress is gone.",
+      "key_word": "lifts",
+      "visual": "The mattress fades; sleeper, pillow and blanket rise and hover above a white cradle with a gold rim.",
+      "on_screen_text": "2050",
+      "fact_refs": [
+        "F11"
+      ],
+      "assets": [
+        "episodes/bed/assets/s14.svg"
+      ],
+      "sfx": "riser",
+      "hold": false,
+      "audio": "episodes/bed/audio/assets/voice/s14.wav",
+      "start": 52.7667,
+      "end": 57.4,
+      "words": [
+        {
+          "text": "Now",
+          "start": 52.891,
+          "end": 53.18
+        },
+        {
+          "text": "the",
+          "start": 53.18,
+          "end": 53.34
+        },
+        {
+          "text": "air",
+          "start": 53.34,
+          "end": 53.74
+        },
+        {
+          "text": "follows",
+          "start": 53.74,
+          "end": 54.14
+        },
+        {
+          "text": "you,",
+          "start": 54.14,
+          "end": 54.38
+        },
+        {
+          "text": "and",
+          "start": 54.38,
+          "end": 54.62
+        },
+        {
+          "text": "lifts.",
+          "start": 54.62,
+          "end": 55.26
+        },
+        {
+          "text": "The",
+          "start": 55.26,
+          "end": 55.5
+        },
+        {
+          "text": "mattress",
+          "start": 55.5,
+          "end": 56.14
+        },
+        {
+          "text": "is",
+          "start": 56.14,
+          "end": 56.38
+        },
+        {
+          "text": "gone.",
+          "start": 56.38,
+          "end": 56.905
+        }
+      ]
+    }
+  ],
+  "closing": {
+    "line": "It began with your body pressed to the earth. It ends with nothing beneath you. Sleep well. Someone has to keep the air moving.",
+    "visual": "Back in the museum: the bed of air, Otto beside it. The camera returns to the first frame.",
+    "template": "end-loop",
+    "assets": [
+      "episodes/bed/assets/object-2050.svg"
+    ],
+    "audio": "episodes/bed/audio/assets/voice/closing.wav",
+    "start": 57.4,
+    "end": 66.9333,
+    "words": [
+      {
+        "text": "It",
+        "start": 57.505,
+        "end": 57.716
+      },
+      {
+        "text": "began",
+        "start": 57.716,
+        "end": 58.116
+      },
+      {
+        "text": "with",
+        "start": 58.116,
+        "end": 58.276
+      },
+      {
+        "text": "your",
+        "start": 58.276,
+        "end": 58.436
+      },
+      {
+        "text": "body",
+        "start": 58.436,
+        "end": 58.756
+      },
+      {
+        "text": "pressed",
+        "start": 58.756,
+        "end": 59.236
+      },
+      {
+        "text": "to",
+        "start": 59.236,
+        "end": 59.396
+      },
+      {
+        "text": "the",
+        "start": 59.396,
+        "end": 59.476
+      },
+      {
+        "text": "earth.",
+        "start": 59.476,
+        "end": 60.116
+      },
+      {
+        "text": "It",
+        "start": 60.116,
+        "end": 60.276
+      },
+      {
+        "text": "ends",
+        "start": 60.276,
+        "end": 60.676
+      },
+      {
+        "text": "with",
+        "start": 60.676,
+        "end": 60.916
+      },
+      {
+        "text": "nothing",
+        "start": 60.916,
+        "end": 61.316
+      },
+      {
+        "text": "beneath",
+        "start": 61.316,
+        "end": 61.796
+      },
+      {
+        "text": "you.",
+        "start": 61.796,
+        "end": 62.196
+      },
+      {
+        "text": "Sleep",
+        "start": 62.196,
+        "end": 62.756
+      },
+      {
+        "text": "well.",
+        "start": 62.756,
+        "end": 63.236
+      },
+      {
+        "text": "Someone",
+        "start": 63.236,
+        "end": 63.716
+      },
+      {
+        "text": "has",
+        "start": 63.716,
+        "end": 63.876
+      },
+      {
+        "text": "to",
+        "start": 63.876,
+        "end": 64.036
+      },
+      {
+        "text": "keep",
+        "start": 64.036,
+        "end": 64.276
+      },
+      {
+        "text": "the",
+        "start": 64.276,
+        "end": 64.436
+      },
+      {
+        "text": "air",
+        "start": 64.436,
+        "end": 64.916
+      },
+      {
+        "text": "moving.",
+        "start": 64.916,
+        "end": 65.331
+      }
+    ]
+  }
+}

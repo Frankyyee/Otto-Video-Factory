@@ -1,0 +1,40 @@
+{
+  "skill_name": "otto-art",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Disegna le immagini dell'episodio bed.",
+      "expected_output": "Un SVG per scena più object-2050.svg",
+      "files": [],
+      "assertions": [
+        "lint_svg.py bed esce con 0",
+        "validate.py bed --stage art esce con 0",
+        "render_preview.py bed crea sheet.png e small.png",
+        "ogni file pesa meno di 300 KB"
+      ]
+    },
+    {
+      "id": 2,
+      "prompt": "Controlla questo disegno prima di usarlo.",
+      "expected_output": "Elenco degli errori con la correzione",
+      "files": [
+        "evals/files/bad-scene.svg"
+      ],
+      "assertions": [
+        "lint_svg.py esce con 1",
+        "segnala il colore fuori palette",
+        "segnala il gruppo threat mancante"
+      ]
+    },
+    {
+      "id": 3,
+      "prompt": "Mi serve un uomo che cammina per una scena sulla porta. Verifica prima se c'è già.",
+      "expected_output": "Riuso dalla libreria, oppure nuovo elemento registrato",
+      "files": [],
+      "assertions": [
+        "library.py search viene eseguito prima di disegnare",
+        "il nuovo file è in library/index.json con etichette e licenza"
+      ]
+    }
+  ]
+}

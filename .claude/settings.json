@@ -1,0 +1,15 @@
+{
+  "hooks": {
+    "PreToolUse": [
+      {
+        "matcher": "mcp__.*([Kk]ling|[Hh]iggsfield|[Ee]leven[Ll]abs|[Pp]ostiz|[Bb]uffer|[Bb]lotato|[Mm]etricool).*",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node \"$CLAUDE_PROJECT_DIR/.claude/hooks/ask_before_spend.mjs\""
+          }
+        ]
+      }
+    ]
+  }
+}

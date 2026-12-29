@@ -1,0 +1,70 @@
+{
+  "episode": "bed",
+  "created": "2026-12-28T17:05:08+00:00",
+  "steps": {
+    "director": {
+      "state": "fatto",
+      "tries": 0,
+      "started": "2026-12-28T17:05:08+00:00",
+      "input": "49e4aab9190d4594",
+      "seconds": 0.1,
+      "finished": "2026-12-28T17:05:08+00:00",
+      "runs": 1
+    },
+    "voice": {
+      "state": "fatto",
+      "tries": 0,
+      "started": "2026-12-28T17:05:08+00:00",
+      "input": "464335a5c15f04b3",
+      "seconds": 19.2,
+      "finished": "2026-12-28T17:05:27+00:00",
+      "runs": 1
+    },
+    "art": {
+      "state": "fatto",
+      "tries": 0,
+      "started": "2026-12-28T17:15:20+00:00",
+      "input": "f40bb00e20a4fe1e",
+      "seconds": 12.5,
+      "finished": "2026-12-28T17:15:32+00:00",
+      "runs": 2
+    },
+    "hook": {
+      "state": "fatto",
+      "tries": 0,
+      "started": "2026-12-28T17:46:11+00:00",
+      "input": "8b543796934f1130",
+      "seconds": 4.3,
+      "finished": "2026-12-28T17:46:15+00:00",
+      "runs": 5
+    },
+    "animate": {
+      "state": "fatto",
+      "tries": 0,
+      "started": "2026-12-28T17:46:15+00:00",
+      "input": "e28847a84f00971d",
+      "seconds": 93.1,
+      "finished": "2026-12-28T17:47:49+00:00",
+      "runs": 4
+    },
+    "qc": {
+      "state": "fatto",
+      "tries": 0,
+      "started": "2026-12-28T17:50:07+00:00",
+      "seconds": 12.4,
+      "input": "7aa3f3be70776d4a",
+      "finished": "2026-12-28T17:50:20+00:00",
+      "runs": 3
+    },
+    "delivery": {
+      "state": "fatto",
+      "tries": 0,
+      "started": "2026-12-28T17:50:20+00:00",
+      "input": "5cb93073df6574f6",
+      "seconds": 2.2,
+      "finished": "2026-12-28T17:50:22+00:00",
+      "runs": 3
+    }
+  },
+  "updated": "2026-12-28T17:50:22+00:00"
+}

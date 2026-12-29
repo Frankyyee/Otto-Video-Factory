@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-20 -160 700 180">
+  <!-- Persona sdraiata sulla schiena. Origine: (0,0) è il punto d'appoggio sotto la testa; il corpo va verso destra per 650. -->
+  <path d="M408 -88 C470 -96 540 -74 604 -62 L612 -6 C540 0 470 0 408 -2 Z" fill="var(--pelle)" class="o"/>
+  <path d="M592 -62 C594 -100 606 -128 632 -126 C654 -122 650 -84 648 -40 C648 -14 632 -4 604 -4 Z" fill="var(--pelle)" class="o"/>
+  <path d="M112 -34 C126 -38 140 -40 156 -40 L156 -84 C140 -84 124 -84 112 -88 Z" fill="var(--pelle-ombra)" class="o2"/>
+  <path d="M134 -6 C124 -50 134 -98 178 -110 C240 -128 330 -118 404 -98 C428 -90 434 -70 434 -48 L432 -4 C330 4 220 4 134 -6 Z" fill="var(--avorio)" class="o"/>
+  <path d="M138 -10 C132 -30 134 -44 138 -52 C230 -30 330 -34 430 -44 L430 -8 C330 0 220 0 138 -10 Z" fill="var(--avorio-scuro)"/>
+  <path d="M14 -48 C8 -92 40 -116 74 -114 C78 -126 90 -130 96 -112 C116 -108 128 -90 126 -62 C124 -26 98 -10 68 -10 C40 -10 18 -22 14 -48 Z" fill="var(--pelle)" class="o"/>
+  <path d="M60 -114 C30 -116 6 -92 10 -54 C14 -20 44 -4 78 -8 C62 -20 56 -34 60 -50 C46 -62 44 -92 60 -114 Z" fill="var(--legno-scuro)" class="o2"/>
+  <path d="M78 -94 C82 -88 88 -86 94 -88" class="l" stroke="var(--contorno)" stroke-width="6"/><path d="M112 -90 C114 -84 114 -82 112 -76" class="l" stroke="var(--contorno)" stroke-width="5"/>
+  <path d="M188 -88 C226 -58 276 -58 322 -98" class="l" stroke="var(--contorno)" stroke-width="46"/><path d="M188 -88 C226 -58 276 -58 322 -98" class="l" stroke="var(--pelle)" stroke-width="28"/>
+</svg>

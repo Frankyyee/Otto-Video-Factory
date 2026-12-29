@@ -1,0 +1,26 @@
+<template>
+  <!-- Sottotitoli: un gruppo alla volta, parola attiva in rame. Testo scuro con bordo avorio: si legge su ogni fondo. -->
+  <style>
+    #captions-stage { position: absolute; inset: 0; }
+    #captions-stage .g { position: absolute; left: 0; right: 0; top: {{TOP}}px; height: 110px; line-height: 110px; text-align: center; white-space: nowrap; visibility: hidden;
+      font-family: "Fraunces", serif; font-weight: 800; color: var(--contorno); -webkit-text-stroke: 20px var(--avorio); paint-order: stroke fill; }
+  </style>
+  <div id="root" data-composition-id="captions" data-width="1080" data-height="1920">
+    <div id="captions-stage" data-layout-allow-overlap>{{GROUPS}}</div>
+  </div>
+  <script>
+    (function () {
+      const G = {{DATA}}, el = [...document.querySelectorAll("#captions-stage .g")].map((g) => ({ g, w: [...g.children] }));
+      Otto.drive("captions", {{TOTAL}}, (t) => G.forEach((q, i) => {
+        const on = t >= q.start && t < q.end, e = el[i];
+        e.g.style.visibility = on ? "visible" : "hidden";
+        if (!on) return;
+        const k = Math.min(1, (t - q.start) / 0.12);
+        e.g.style.transform = `scale(${(0.9 + 0.1 * (1 - Math.pow(1 - k, 3))).toFixed(4)})`;
+        let a = 0;
+        q.at.forEach((s, j) => { if (t >= s - 0.02) a = j; });
+        e.w.forEach((w, j) => (w.style.color = j === a ? "var(--rame)" : "var(--contorno)"));
+      }));
+    })();
+  </script>
+</template>

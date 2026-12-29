@@ -1,0 +1,24 @@
+<template>
+  <!-- Apertura di 5 secondi: oggetto del 2050, chiave che si accende, Otto entra, si apre la prima scena.
+       L'inquadratura arriva da assets/variants/*.json; la prima scena è montata dentro, ferma al suo primo fotogramma. -->
+  <style>
+    #hook-stage { position: absolute; inset: 0; overflow: hidden; }
+    #hook-stage svg { position: absolute; inset: 0; width: 100%; height: 100%; }
+  </style>
+  <div id="root" data-composition-id="hook" data-width="1080" data-height="1920">
+    <div id="hook-stage" data-layout-allow-overflow data-layout-allow-overlap data-layout-allow-occlusion>
+      <svg data-stage viewBox="0 0 1080 1920" aria-hidden="true">
+        <g data-role="cam">{{MUSEUM}}</g>
+        <defs><clipPath id="hook-iris"><circle data-role="iris" cx="540" cy="860" r="0"/></clipPath></defs>
+        <g clip-path="url(#hook-iris)"><g data-role="next-world">{{NEXT}}</g></g>
+        <circle data-role="rim" cx="540" cy="860" r="0" fill="none" stroke="var(--oro)"/>
+      </svg>
+    </div>
+  </div>
+  <script>
+    (function () {
+      const cfg = {{DATA}};
+      Otto.drive("hook", cfg.total, OttoMuseum.hook(document.getElementById("hook-stage"), cfg));
+    })();
+  </script>
+</template>

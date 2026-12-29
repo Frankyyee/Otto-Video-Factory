@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-60 -170 760 190">
+  <!-- Come sleeper.svg, con cuscino e coperta. Stessa origine e stesso ingombro. -->
+  <path d="M-48 -12 C-62 -44 -40 -66 0 -62 C50 -56 110 -56 150 -60 C176 -60 180 -26 164 -8 C110 4 0 4 -48 -12 Z" fill="var(--bianco)" class="o"/>
+  <path d="M-36 -16 C0 -22 110 -20 158 -24 C160 -18 160 -12 156 -8 C100 2 10 0 -36 -16 Z" fill="var(--avorio-scuro)"/>
+  <path d="M14 -78 C8 -122 40 -146 74 -144 C78 -156 90 -160 96 -142 C116 -138 128 -120 126 -92 C124 -56 98 -40 68 -40 C40 -40 18 -52 14 -78 Z" fill="var(--pelle)" class="o"/>
+  <path d="M60 -144 C30 -146 6 -122 10 -84 C14 -50 44 -34 78 -38 C62 -50 56 -64 60 -80 C46 -92 44 -122 60 -144 Z" fill="var(--legno-scuro)" class="o2"/>
+  <path d="M78 -124 C82 -118 88 -116 94 -118" class="l" stroke="var(--contorno)" stroke-width="6"/><path d="M112 -120 C114 -114 114 -112 112 -106" class="l" stroke="var(--contorno)" stroke-width="5"/>
+  <path id="cover" d="M134 -4 C120 -50 126 -108 180 -124 C250 -140 310 -108 380 -110 C450 -112 520 -88 570 -90 C586 -118 612 -138 638 -128 C664 -114 662 -60 672 -4 C500 6 300 6 134 -4 Z" fill="var(--salvia)" class="o"/>
+  <path d="M136 -8 C130 -30 130 -44 132 -56 C260 -28 480 -30 666 -46 L670 -6 C500 2 300 2 136 -8 Z" fill="var(--salvia-scuro)"/>
+  <path d="M140 -84 C160 -64 170 -40 168 -8" class="l" stroke="var(--bianco)" stroke-width="16"/>
+</svg>

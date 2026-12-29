@@ -1,0 +1,34 @@
+<template>
+  <!-- cutaway: spaccato. shell (se c'è) svanisce, inside resta in vista, al massimo due callout.
+       build.py sostituisce i segnaposto {{…}} e salva una copia per ogni scena: qui non va mai scritto nulla di un singolo episodio. -->
+  <style>
+    #{{ID}}-stage { position: absolute; inset: 0; overflow: hidden; }
+    #{{ID}}-stage svg { position: absolute; inset: 0; width: 100%; height: 100%; }
+  </style>
+  <div id="root" data-composition-id="{{ID}}" data-width="1080" data-height="1920">
+    <div id="{{ID}}-stage" data-layout-allow-overflow data-layout-allow-overlap data-layout-allow-occlusion>
+      <svg data-stage viewBox="0 0 1080 1920" aria-hidden="true">
+        <g data-role="cam">
+        {{BACKDROP}}
+        <g data-role="art">{{ART}}</g>
+        </g>
+      </svg>
+    </div>
+  </div>
+  <script>
+    (function () {
+      const cfg = {{DATA}};
+      const host = document.getElementById("{{ID}}-stage");
+      const draw = Otto.mount(host, cfg, (c) => {
+        c.act(c.role("shell"), "out(fade)@0.6~0.4");
+        c.roles(/^callout-\d+$/).forEach((g, i) => c.act(g, `pop@key+${(i * 0.5).toFixed(2)}`));
+        const b = c.bounds(c.role("inside"));
+        // Un velo ai lati porta l'occhio dentro l'oggetto.
+        const v = c.mk(c.over, "path", { d: "M-20 -20 H1100 V1940 H-20 Z M540 130 C980 130 1060 520 1060 860 C1060 1280 860 1560 540 1560 C220 1560 20 1280 20 860 C20 520 100 130 540 130 Z", "fill-rule": "evenodd", fill: "var(--contorno)" });
+        c.add((t) => v.setAttribute("opacity", (0.1 * Math.min(1, t / 0.6)).toFixed(3)));
+        Otto.tag(c);
+      });
+      Otto.drive(cfg.id, cfg.total, draw);
+    })();
+  </script>
+</template>

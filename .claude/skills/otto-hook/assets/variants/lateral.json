@@ -1,0 +1,53 @@
+{
+ "name": "lateral",
+ "description": "La camera scorre di lato e una colonna passa in primo piano; Otto è a destra, l'oggetto a sinistra.",
+ "otto": {
+  "x": 735,
+  "y": 1130,
+  "s": 0.71
+ },
+ "object": {
+  "x": 390,
+  "y": 1270,
+  "s": 0.72
+ },
+ "front": "object",
+ "pillar": true,
+ "cam": [
+  [
+   0,
+   1.16,
+   345,
+   900
+  ],
+  [
+   2.6,
+   1.02,
+   560,
+   850
+  ],
+  [
+   3.0,
+   1.02,
+   563,
+   850
+  ]
+ ],
+ "hero": [
+  1.0,
+  560,
+  840
+ ],
+ "tall": {
+  "object": {
+   "x": 330,
+   "y": 1270,
+   "s": 0.72
+  },
+  "otto": {
+   "x": 760,
+   "y": 1130,
+   "s": 0.71
+  }
+ }
+}

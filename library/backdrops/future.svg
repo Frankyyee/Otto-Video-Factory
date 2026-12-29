@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 1920">
+<defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="var(--cielo-chiaro)"/><stop offset="1" stop-color="var(--bianco)"/></linearGradient>
+<radialGradient id="h"><stop offset="0" stop-color="var(--luce)"/><stop offset=".6" stop-color="var(--luce)" stop-opacity=".55"/><stop offset="1" stop-color="var(--luce)" stop-opacity="0"/></radialGradient></defs>
+<rect x="-300" y="-300" width="1680" height="2520" fill="url(#g)"/>
+<g data-depth="0.35"><g data-act="breathe(0.03,5)" data-pivot="540,760"><circle cx="540" cy="760" r="620" fill="url(#h)"/></g>
+<circle cx="540" cy="760" r="500" fill="none" stroke="var(--bianco)" stroke-width="16"/><circle cx="540" cy="760" r="430" fill="none" stroke="var(--oro)" stroke-width="3" opacity=".5"/></g>
+<path d="M-300 1206 H1380 V2220 H-300 Z" fill="var(--bianco)"/>
+<path d="M-300 1206 H1380 V1214 H-300 Z" fill="var(--salvia)" opacity=".7"/>
+<ellipse cx="540" cy="1300" rx="430" ry="60" fill="var(--cielo-chiaro)"/><ellipse cx="540" cy="1420" rx="330" ry="34" fill="var(--cielo-chiaro)" opacity=".6"/>
+</svg>

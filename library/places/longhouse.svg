@@ -1,0 +1,3 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 1920">
+<g data-depth="0.9"><path d="M-300 -300 H1380 V1212 H-300 Z" fill="var(--legno-chiaro)" opacity=".75"/><path d="M-260 -300 V1212 M-130 -300 V1212 M0 -300 V1212 M130 -300 V1212 M260 -300 V1212 M390 -300 V1212 M520 -300 V1212 M650 -300 V1212 M780 -300 V1212 M910 -300 V1212 M1040 -300 V1212 M1170 -300 V1212 M1300 -300 V1212" class="l" stroke="var(--legno-scuro)" stroke-width="9" opacity=".35"/><path d="M-300 250 H1380 V330 H-300 Z" fill="var(--legno)" class="o" /><path d="M-300 -300 H1380 V262 L1300 300 L1210 258 L1120 306 L1030 262 L940 304 L850 258 L760 300 L670 260 L580 306 L490 262 L400 302 L310 258 L220 304 L130 260 L40 300 L-60 258 L-160 300 L-300 262 Z" fill="var(--paglia)" class="o" /></g>
+</svg>

@@ -1,0 +1,168 @@
+<template>
+  <style>
+    #hook-stage { position: absolute; inset: 0; overflow: hidden; }
+    #hook-stage svg { position: absolute; inset: 0; width: 100%; height: 100%; }
+  </style>
+  <div id="root" data-composition-id="hook" data-width="1080" data-height="1920">
+    <div id="hook-stage" data-layout-allow-overflow data-layout-allow-overlap data-layout-allow-occlusion>
+      <svg data-stage viewBox="0 0 1080 1920" aria-hidden="true">
+        <g data-role="cam"><defs>
+    <linearGradient id="hook-m-wall" x1="0" y1="0" x2="0" y2="1" data-name="wall"><stop offset="0" stop-color="var(--avorio)" /><stop offset="1" stop-color="var(--bianco)" /></linearGradient>
+    <linearGradient id="hook-m-sky" x1="0" y1="0" x2="0" y2="1" data-name="sky"><stop offset="0" stop-color="var(--cielo)" /><stop offset=".7" stop-color="var(--cielo-chiaro)" /><stop offset="1" stop-color="var(--luce)" /></linearGradient>
+    <radialGradient id="hook-m-sun" data-name="sun"><stop offset="0" stop-color="var(--luce)" /><stop offset="1" stop-color="var(--luce)" stop-opacity="0" /></radialGradient>
+    <linearGradient id="hook-m-floor" x1="0" y1="0" x2="0" y2="1" data-name="floor"><stop offset="0" stop-color="var(--avorio-ombra)" /><stop offset="1" stop-color="var(--avorio)" /></linearGradient>
+  </defs>
+  <path d="M-900 -900 H1980 V2600 H-900 Z" fill="url(#hook-m-wall)" />
+  <g data-depth="0.35">
+    <circle cx="540" cy="520" r="452" fill="var(--bianco)" />
+    <circle cx="540" cy="520" r="424" fill="url(#hook-m-sky)" />
+    <path d="M120 580 C260 548 420 566 560 552 C700 540 860 562 960 578 C946 780 760 944 540 944 C320 944 140 786 120 580 Z" fill="var(--salvia)" opacity=".5" />
+    <g data-act="drift(26)"><path d="M300 330 C330 300 380 306 396 330 C430 322 452 346 440 364 H286 C270 352 280 334 300 330 Z M640 250 C662 230 700 234 712 252 C740 246 756 264 748 280 H628 C616 268 624 254 640 250 Z" fill="var(--bianco)" opacity=".9" /></g>
+    <circle cx="540" cy="520" r="452" fill="none" stroke="var(--salvia)" stroke-width="10" />
+  </g>
+  <g data-depth="0.6">
+    <path d="M-900 -900 H1980 V1180 H1240 V640 C1240 240 1010 20 540 20 C70 20 -160 240 -160 640 V1180 H-900 Z" fill="var(--avorio)" fill-rule="evenodd" />
+    <path d="M1240 1180 V640 C1240 240 1010 20 540 20 C70 20 -160 240 -160 640 V1180 H-110 V650 C-110 280 110 72 540 72 C970 72 1190 280 1190 650 V1180 Z" fill="var(--salvia)" opacity=".75" />
+  </g>
+  <g data-depth="0.78">
+    <path d="M-120 1180 V620 C-120 440 -60 340 20 300 V1180 Z M1200 1180 V620 C1200 440 1140 340 1060 300 V1180 Z" fill="var(--bianco)" />
+    <path d="M-10 1180 V322 L20 300 V1180 Z M1090 1180 V322 L1060 300 V1180 Z" fill="var(--salvia)" />
+    <path d="M92 1010 H236 V1168 H92 Z" fill="var(--cielo-chiaro)" stroke="var(--salvia-scuro)" stroke-width="5" opacity=".9" /><path d="M80 1168 H248 V1196 H80 Z" fill="var(--bianco)" stroke="var(--salvia-scuro)" stroke-width="5" />
+    <path d="M130 1140 C134 1156 194 1156 198 1140" fill="none" stroke="var(--oro)" stroke-width="7" stroke-linecap="round" /><path d="M136 1132 C134 1090 194 1090 192 1132 C180 1142 148 1142 136 1132 Z" fill="var(--rame-chiaro)" opacity=".6" />
+    <path d="M850 1010 H994 V1168 H850 Z" fill="var(--cielo-chiaro)" stroke="var(--salvia-scuro)" stroke-width="5" opacity=".9" /><path d="M838 1168 H1006 V1196 H838 Z" fill="var(--bianco)" stroke="var(--salvia-scuro)" stroke-width="5" />
+  </g>
+  <path d="M-900 1176 H1980 V2600 H-900 Z" fill="url(#hook-m-floor)" />
+  <path d="M-900 1176 H1980 V1184 H-900 Z" fill="var(--salvia)" />
+  <path d="M170 1186 H910 L1120 2100 H-40 Z" fill="var(--bianco)" opacity=".6" />
+  <ellipse cx="540" cy="1500" rx="560" ry="110" fill="var(--cielo-chiaro)" opacity=".55" />
+  <g data-slot="halo"><ellipse cx="0" cy="0" rx="560" ry="420" fill="url(#hook-m-sun)" opacity=".9" /></g>
+  <g data-slot="dais"><path d="M-470 0 C-470 -34 -260 -52 0 -52 C260 -52 470 -34 470 0 V210 C470 238 260 252 0 252 C-260 252 -470 238 -470 210 Z" fill="var(--bianco)" stroke="var(--salvia-scuro)" stroke-width="6" /><path d="M-470 0 C-470 34 -260 50 0 50 C260 50 470 34 470 0 C470 -34 260 -52 0 -52 C-260 -52 -470 -34 -470 0 Z" fill="var(--avorio)" stroke="var(--salvia-scuro)" stroke-width="5" /><path d="M-467 60 C-440 92 -250 106 0 106 C250 106 440 92 467 60 V210 C440 238 260 249 0 249 C-260 249 -440 238 -467 210 Z" fill="var(--avorio-ombra)" opacity=".55" /><path d="M-467 78 C-440 108 -250 122 0 122 C250 122 440 108 467 78" fill="none" stroke="var(--oro)" stroke-width="5" /></g>
+  <g data-slot="otto"><defs>
+    <clipPath id="hook-otto-clip-head" data-name="clip-head"><path d="M322 655 C262 590 232 470 268 345 C306 212 430 96 594 82 C770 68 896 176 902 330 C907 462 822 560 730 655 Z" /></clipPath>
+    <clipPath id="hook-otto-clip-body" data-name="clip-body"><path d="M330 600 C322 720 262 830 214 940 C190 1000 172 1050 168 1100 C250 1140 330 1100 392 1132 C452 1160 520 1116 580 1136 C650 1160 730 1110 846 1106 C846 1046 826 990 806 936 C764 830 724 720 726 600 Z" /></clipPath>
+    <radialGradient id="hook-otto-g-glow" data-name="g-glow"><stop offset="0" stop-color="var(--luce)" stop-opacity="1" /><stop offset=".35" stop-color="var(--luce)" stop-opacity=".62" /><stop offset="1" stop-color="var(--luce)" stop-opacity="0" /></radialGradient>
+    <radialGradient id="hook-otto-g-iris" cx=".45" cy=".35" data-name="g-iris"><stop offset="0" stop-color="var(--luce)" /><stop offset=".45" stop-color="var(--oro)" /><stop offset="1" stop-color="var(--oro-scuro)" /></radialGradient>
+    <linearGradient id="hook-otto-g-mech" x1="0" y1="0" x2="1" y2="1" data-name="g-mech"><stop offset="0" stop-color="var(--grafite-chiara)" /><stop offset=".5" stop-color="var(--grafite)" /><stop offset="1" stop-color="var(--grafite-scura)" /></linearGradient>
+  </defs>
+
+  <g id="hook-otto-tentacles-back" data-name="tentacles-back">
+    <g id="hook-otto-t8" data-tentacle="mech" data-w="78,14" data-side="-1" data-spine="720,1000 850,1075 960,1120 985,1200 930,1235 890,1200" data-phase="0.3" data-name="t8" />
+    <g id="hook-otto-t2" data-tentacle="skin" data-w="78,14" data-side="1" data-spine="300,1000 170,1070 45,1110 10,1185 55,1238 102,1205" data-phase="1.9" data-name="t2" />
+    <g id="hook-otto-t7" data-tentacle="mech" data-w="74,13" data-side="-1" data-spine="640,1040 740,1140 850,1190 900,1262 838,1290 800,1258" data-phase="2.6" data-name="t7" />
+  </g>
+
+  <g id="hook-otto-body" data-pivot="530,1120" data-name="body">
+    <g clip-path="url(#hook-otto-clip-body)">
+      <path id="hook-otto-body-skin" d="M100 580 H900 V1200 H100 Z" fill="var(--rame)" data-name="body-skin" />
+      <path d="M262 760 C300 720 372 742 360 806 C350 862 268 872 246 830 Z M206 930 C248 900 312 926 298 984 C284 1036 204 1040 184 1000 Z M398 930 C440 906 486 940 470 990 C452 1032 390 1026 382 982 Z" fill="var(--rame-chiaro)" opacity=".9" />
+      <path d="M340 640 C420 716 560 716 700 640 L720 720 C590 800 440 800 326 716 Z" fill="var(--rame-scuro)" opacity=".55" />
+      <path d="M352 760 C338 880 300 990 262 1120 L300 1130 C340 1000 366 890 372 764 Z M452 780 C450 900 430 1010 400 1130 L446 1140 C466 1020 476 900 472 780 Z" fill="var(--rame-scuro)" opacity=".5" />
+      <path id="hook-otto-body-mech" d="M548 560 C566 700 556 840 584 960 C596 1040 588 1100 586 1180 H920 V560 Z" fill="url(#hook-otto-g-mech)" data-name="body-mech" />
+      <path d="M642 700 C662 830 696 960 716 1130 L762 1120 C740 960 700 830 676 700 Z" fill="var(--grafite-scura)" opacity=".75" />
+      <path d="M548 560 C566 700 556 840 584 960 C596 1040 588 1100 586 1180" fill="none" stroke="var(--oro)" stroke-width="9" />
+      <path d="M600 860 C670 884 746 872 800 846 M612 1010 C690 1036 780 1022 850 990" fill="none" stroke="var(--oro)" stroke-width="5" />
+    </g>
+    <path d="M330 600 C322 720 262 830 214 940 C190 1000 172 1050 168 1100 C250 1140 330 1100 392 1132 C452 1160 520 1116 580 1136 C650 1160 730 1110 846 1106 C846 1046 826 990 806 936 C764 830 724 720 726 600" fill="none" stroke="var(--contorno)" stroke-width="12" stroke-linejoin="round" stroke-linecap="round" />
+    <path d="M316 700 C300 780 252 880 214 966" fill="none" stroke="var(--luce)" stroke-width="7" stroke-linecap="round" opacity=".75" />
+  </g>
+
+  <g id="hook-otto-tentacles-front" data-name="tentacles-front">
+    <g id="hook-otto-t3" data-tentacle="skin" data-w="92,15" data-side="1" data-spine="262,1040 170,1130 100,1200 125,1282 200,1286 214,1234" data-phase="0.9" data-name="t3" />
+    <g id="hook-otto-t6" data-tentacle="mech" data-w="90,15" data-side="-1" data-spine="730,1050 806,1130 800,1216 720,1268 660,1242 690,1200" data-phase="3.4" data-name="t6" />
+    <g id="hook-otto-t4" data-tentacle="skin" data-w="98,16" data-side="1" data-spine="368,1070 320,1160 330,1250 420,1292 486,1262 452,1216" data-phase="4.2" data-name="t4" />
+    <g id="hook-otto-t5" data-tentacle="skin" data-w="94,16" data-side="-1" data-spine="520,1080 560,1160 540,1230 580,1290 650,1296 640,1250" data-phase="5.1" data-name="t5" />
+  </g>
+
+  <g id="hook-otto-head" data-pivot="530,650" data-name="head">
+    <g id="hook-otto-siphon" data-pivot="318,560" data-name="siphon">
+      <path d="M330 536 C290 532 252 548 222 578 C206 596 214 624 236 630 C270 622 300 622 340 626 Z" fill="var(--rame)" stroke="var(--contorno)" stroke-width="10" stroke-linejoin="round" />
+      <path d="M322 604 C292 602 262 606 238 620" fill="none" stroke="var(--rame-scuro)" stroke-width="9" stroke-linecap="round" />
+      <ellipse cx="226" cy="604" rx="15" ry="27" transform="rotate(18 226 604)" fill="var(--rame-scuro)" stroke="var(--contorno)" stroke-width="8" />
+    </g>
+    <g id="hook-otto-mantle" clip-path="url(#hook-otto-clip-head)" data-name="mantle">
+      <path id="hook-otto-mantle-skin" d="M200 40 H940 V700 H200 Z" fill="var(--rame)" data-name="mantle-skin" />
+      <path d="M300 330 C322 250 400 226 430 278 C458 330 380 402 332 392 C304 386 292 362 300 330 Z M446 178 C486 130 566 118 580 158 C590 200 500 246 462 232 C438 222 432 198 446 178 Z M452 372 C480 340 530 350 526 392 C520 430 456 436 446 408 Z" fill="var(--rame-chiaro)" />
+      <path d="M250 560 C340 640 440 610 540 600 L560 720 H230 Z" fill="var(--rame-scuro)" opacity=".5" />
+      <path id="hook-otto-mantle-mech" d="M610 40 C560 180 590 300 560 420 C540 500 552 600 548 720 H960 V40 Z" fill="url(#hook-otto-g-mech)" data-name="mantle-mech" />
+      <path d="M700 60 C850 130 890 330 800 520 C770 590 760 640 760 700 H960 V40 Z" fill="var(--grafite-scura)" opacity=".7" />
+      <path d="M610 40 C560 180 590 300 560 420 C540 500 552 600 548 720" fill="none" stroke="var(--oro)" stroke-width="10" />
+      <path d="M690 76 C742 190 746 330 716 440" fill="none" stroke="var(--oro)" stroke-width="5" />
+      <path d="M640 150 C660 230 664 300 650 372" fill="none" stroke="var(--metallo)" stroke-width="12" stroke-linecap="round" opacity=".55" />
+    </g>
+    <path id="hook-otto-head-line" d="M322 655 C262 590 232 470 268 345 C306 212 430 96 594 82 C770 68 896 176 902 330 C907 462 822 560 730 655" fill="none" stroke="var(--contorno)" stroke-width="13" stroke-linecap="round" data-name="head-line" />
+    <path d="M262 470 C254 330 340 176 500 116" fill="none" stroke="var(--luce)" stroke-width="8" stroke-linecap="round" opacity=".85" />
+
+    <g id="hook-otto-eye-live" data-pivot="418,516" data-name="eye-live">
+      <path d="M318 520 C330 446 394 420 452 432 C508 446 532 494 524 536 C512 590 460 612 408 604 C350 596 312 566 318 520 Z" fill="var(--rame-scuro)" stroke="var(--contorno)" stroke-width="10" />
+      <clipPath id="hook-otto-clip-eye" data-name="clip-eye"><path d="M344 524 C360 484 400 468 440 474 C478 480 502 504 502 530 C494 566 456 584 416 580 C378 576 348 558 344 524 Z" /></clipPath>
+      <g clip-path="url(#hook-otto-clip-eye)">
+        <rect x="330" y="456" width="190" height="140" fill="var(--luce)" />
+        <g id="hook-otto-iris" data-name="iris">
+          <circle cx="422" cy="528" r="52" fill="url(#hook-otto-g-iris)" stroke="var(--contorno)" stroke-width="7" />
+          <rect id="hook-otto-pupil" x="384" y="517" width="76" height="22" rx="11" fill="var(--contorno)" data-name="pupil" />
+          <circle cx="404" cy="508" r="9" fill="var(--bianco)" />
+        </g>
+        <path id="hook-otto-lid-low" d="M330 600 V574 C390 598 460 598 512 566 V610 Z" fill="var(--rame)" data-name="lid-low" />
+        <path id="hook-otto-lid" d="M322 420 H524 V512 C470 482 400 484 330 520 Z" fill="var(--rame)" stroke="var(--contorno)" stroke-width="9" data-name="lid" />
+      </g>
+      <path id="hook-otto-brow" d="M312 498 C360 448 440 446 528 498" fill="none" stroke="var(--contorno)" stroke-width="15" stroke-linecap="round" data-name="brow" />
+    </g>
+
+    <g id="hook-otto-eye-mech" data-pivot="668,520" data-name="eye-mech">
+      <circle cx="668" cy="520" r="78" fill="var(--grafite-scura)" stroke="var(--contorno)" stroke-width="10" />
+      <circle cx="668" cy="520" r="66" fill="none" stroke="var(--oro)" stroke-width="7" />
+      <circle id="hook-otto-ring-glow" cx="668" cy="520" r="96" fill="url(#hook-otto-g-glow)" opacity=".45" data-name="ring-glow" />
+      <circle cx="668" cy="520" r="46" fill="var(--grafite-scura)" />
+      <circle id="hook-otto-ring" cx="668" cy="520" r="42" fill="none" stroke="var(--bianco)" stroke-width="9" data-name="ring" />
+      <circle cx="668" cy="520" r="17" fill="var(--contorno)" />
+      <circle cx="652" cy="504" r="7" fill="var(--bianco)" />
+    </g>
+  </g>
+
+  <g id="hook-otto-arm" data-name="arm">
+    <g id="hook-otto-t1" data-tentacle="skin" data-w="84,15" data-side="-1" data-spine="300,900 176,900 92,820 70,700 120,610 176,650" data-phase="2.2" data-lift="1" data-name="t1" />
+  </g>
+
+  <g id="hook-otto-key" data-pivot="516,700" data-name="key">
+    <path id="hook-otto-chain" d="M366 676 C400 760 470 812 516 816 C568 812 640 760 668 676" fill="none" stroke="var(--contorno)" stroke-width="15" stroke-linecap="round" data-name="chain" />
+    <path d="M366 676 C400 760 470 812 516 816 C568 812 640 760 668 676" fill="none" stroke="var(--oro)" stroke-width="8" stroke-linecap="round" stroke-dasharray="14 7" />
+    <circle cx="364" cy="674" r="16" fill="var(--oro)" stroke="var(--contorno)" stroke-width="7" />
+    <circle cx="670" cy="674" r="16" fill="var(--oro)" stroke="var(--contorno)" stroke-width="7" />
+    <circle id="hook-otto-key-glow" cx="516" cy="880" r="210" fill="url(#hook-otto-g-glow)" opacity="0" data-name="key-glow" />
+    <g id="hook-otto-pendant" data-pivot="516,816" data-name="pendant">
+      <path d="M502 926 H530 V1016 H552 V1034 H530 V1050 H556 V1070 H502 Z" fill="var(--oro)" stroke="var(--contorno)" stroke-width="8" stroke-linejoin="round" />
+      <circle cx="516" cy="880" r="56" fill="var(--oro)" stroke="var(--contorno)" stroke-width="9" />
+      <circle cx="516" cy="880" r="40" fill="var(--oro-scuro)" />
+      <path id="hook-otto-crystal" d="M516 848 L542 872 L532 906 H500 L490 872 Z" fill="var(--luce)" stroke="var(--contorno)" stroke-width="6" stroke-linejoin="round" data-name="crystal" />
+      <path d="M476 862 C482 846 494 836 508 832" fill="none" stroke="var(--luce)" stroke-width="7" stroke-linecap="round" />
+    </g>
+  </g>
+
+  <g id="hook-otto-vapor" data-at="214,600" data-name="vapor" />
+</g>
+  <g data-slot="object"><g id="hook-obj-obj" data-name="obj"><ellipse cx="540" cy="1252" rx="500" ry="14" fill="var(--contorno)" opacity=".26" /><path d="M364 1206 V556 C364 530 374 520 398 520 H682 C706 520 716 530 716 556 V1206 Z" fill="var(--luce)" opacity=".6" /><path d="M300 1212 V520 C300 480 326 456 364 456 H716 C754 456 780 480 780 520 V1212 H716 V556 C716 530 706 520 682 520 H398 C374 520 364 530 364 556 V1212 Z" fill="var(--bianco)" class="o" /><path d="M312 1206 V530 C312 500 326 480 350 472 C336 490 332 510 332 540 V1206 Z" fill="var(--salvia)" /><g data-act="pulse(0.6,1,3.2)"><path d="M364 1206 V556 C364 530 374 520 398 520 H682 C706 520 716 530 716 556 V1206" class="l" stroke="var(--oro)" stroke-width="13" /></g><path d="M66 1176 H1014 C1034 1176 1046 1190 1046 1212 C1046 1234 1034 1248 1014 1248 H66 C46 1248 34 1234 34 1212 C34 1190 46 1176 66 1176 Z" fill="var(--bianco)" class="o" /><path d="M84 1213 H996" class="l" stroke="var(--contorno)" stroke-width="40" /><path d="M84 1213 H996" class="l" stroke="var(--grafite)" stroke-width="26" /><g data-act="flow(-150)"><path d="M84 1213 H996" class="l" stroke="var(--oro)" stroke-width="15" stroke-dasharray="34 30" style="stroke-linecap:butt" /></g><g data-act="pulse(0.25,1,2.4,0.0)"><g transform="translate(462 1326) scale(-1.0 0.70)"><path d="M2 -48 C24 -48 32 -26 26 -4 C22 12 18 20 18 34 C18 50 12 58 0 58 C-12 58 -16 48 -15 34 C-14 18 -24 4 -24 -18 C-24 -36 -14 -48 2 -48 Z" fill="var(--oro)" /><circle cx="-13" cy="-62" r="9.5" fill="var(--oro)" /><circle cx="4" cy="-67" r="7" fill="var(--oro)" /><circle cx="18" cy="-62" r="6" fill="var(--oro)" /><circle cx="29" cy="-52" r="5.5" fill="var(--oro)" /></g></g><g data-act="pulse(0.25,1,2.4,0.2)"><g transform="translate(612 1308) scale(0.92 0.64)"><path d="M2 -48 C24 -48 32 -26 26 -4 C22 12 18 20 18 34 C18 50 12 58 0 58 C-12 58 -16 48 -15 34 C-14 18 -24 4 -24 -18 C-24 -36 -14 -48 2 -48 Z" fill="var(--oro)" /><circle cx="-13" cy="-62" r="9.5" fill="var(--oro)" /><circle cx="4" cy="-67" r="7" fill="var(--oro)" /><circle cx="18" cy="-62" r="6" fill="var(--oro)" /><circle cx="29" cy="-52" r="5.5" fill="var(--oro)" /></g></g><g data-act="pulse(0.25,1,2.4,0.4)"><g transform="translate(484 1290) scale(-0.84 0.59)"><path d="M2 -48 C24 -48 32 -26 26 -4 C22 12 18 20 18 34 C18 50 12 58 0 58 C-12 58 -16 48 -15 34 C-14 18 -24 4 -24 -18 C-24 -36 -14 -48 2 -48 Z" fill="var(--oro)" /><circle cx="-13" cy="-62" r="9.5" fill="var(--oro)" /><circle cx="4" cy="-67" r="7" fill="var(--oro)" /><circle cx="18" cy="-62" r="6" fill="var(--oro)" /><circle cx="29" cy="-52" r="5.5" fill="var(--oro)" /></g></g><g data-act="pulse(0.25,1,2.4,0.6)"><g transform="translate(592 1276) scale(0.76 0.53)"><path d="M2 -48 C24 -48 32 -26 26 -4 C22 12 18 20 18 34 C18 50 12 58 0 58 C-12 58 -16 48 -15 34 C-14 18 -24 4 -24 -18 C-24 -36 -14 -48 2 -48 Z" fill="var(--oro)" /><circle cx="-13" cy="-62" r="9.5" fill="var(--oro)" /><circle cx="4" cy="-67" r="7" fill="var(--oro)" /><circle cx="18" cy="-62" r="6" fill="var(--oro)" /><circle cx="29" cy="-52" r="5.5" fill="var(--oro)" /></g></g></g>
+</g>
+  <g data-slot="pillar" data-depth="1.9"><path d="M-270 -900 H-90 V2600 H-270 Z" fill="var(--avorio-ombra)" /><path d="M-150 -900 H-90 V2600 H-150 Z" fill="var(--salvia)" /></g>
+</g>
+        <defs><clipPath id="hook-iris"><circle data-role="iris" cx="540" cy="860" r="0"/></clipPath></defs>
+        <g clip-path="url(#hook-iris)"><g data-role="next-world"><defs><linearGradient id="hook-n-bg-g" x1="0" y1="0" x2="0" y2="1" data-name="g"><stop offset="0" stop-color="var(--avorio)" /><stop offset="1" stop-color="var(--caldo)" /></linearGradient></defs>
+<rect x="-300" y="-300" width="1680" height="2520" fill="url(#hook-n-bg-g)" />
+<g data-depth="0.35"><circle cx="540" cy="760" r="500" fill="var(--luce)" opacity=".85" /><circle cx="540" cy="760" r="392" fill="var(--bianco)" opacity=".6" /></g>
+<path d="M-300 1206 C100 1196 700 1200 1380 1206 V2220 H-300 Z" fill="var(--caldo-ombra)" />
+<path d="M-300 1330 C160 1304 560 1350 1380 1316 V2220 H-300 Z" fill="var(--caldo)" opacity=".7" />
+<path d="M-300 1640 C260 1590 760 1660 1380 1610 V2220 H-300 Z" fill="var(--caldo-ombra)" opacity=".6" />
+<g data-role="art"><g><g data-depth="0.9"><path d="M-300 -300 H1380 V1212 H-300 Z" fill="var(--corda)" /><path d="M-300 -300 V-210 M-100 -300 V-210 M100 -300 V-210 M300 -300 V-210 M500 -300 V-210 M700 -300 V-210 M900 -300 V-210 M1100 -300 V-210 M1300 -300 V-210 M-300 -300 H1380 M-200 -210 V-120 M0 -210 V-120 M200 -210 V-120 M400 -210 V-120 M600 -210 V-120 M800 -210 V-120 M1000 -210 V-120 M1200 -210 V-120 M1400 -210 V-120 M-300 -210 H1380 M-300 -120 V-30 M-100 -120 V-30 M100 -120 V-30 M300 -120 V-30 M500 -120 V-30 M700 -120 V-30 M900 -120 V-30 M1100 -120 V-30 M1300 -120 V-30 M-300 -120 H1380 M-200 -30 V60 M0 -30 V60 M200 -30 V60 M400 -30 V60 M600 -30 V60 M800 -30 V60 M1000 -30 V60 M1200 -30 V60 M1400 -30 V60 M-300 -30 H1380 M-300 60 V150 M-100 60 V150 M100 60 V150 M300 60 V150 M500 60 V150 M700 60 V150 M900 60 V150 M1100 60 V150 M1300 60 V150 M-300 60 H1380 M-200 150 V240 M0 150 V240 M200 150 V240 M400 150 V240 M600 150 V240 M800 150 V240 M1000 150 V240 M1200 150 V240 M1400 150 V240 M-300 150 H1380 M-300 240 V330 M-100 240 V330 M100 240 V330 M300 240 V330 M500 240 V330 M700 240 V330 M900 240 V330 M1100 240 V330 M1300 240 V330 M-300 240 H1380 M-200 330 V420 M0 330 V420 M200 330 V420 M400 330 V420 M600 330 V420 M800 330 V420 M1000 330 V420 M1200 330 V420 M1400 330 V420 M-300 330 H1380 M-300 420 V510 M-100 420 V510 M100 420 V510 M300 420 V510 M500 420 V510 M700 420 V510 M900 420 V510 M1100 420 V510 M1300 420 V510 M-300 420 H1380 M-200 510 V600 M0 510 V600 M200 510 V600 M400 510 V600 M600 510 V600 M800 510 V600 M1000 510 V600 M1200 510 V600 M1400 510 V600 M-300 510 H1380 M-300 600 V690 M-100 600 V690 M100 600 V690 M300 600 V690 M500 600 V690 M700 600 V690 M900 600 V690 M1100 600 V690 M1300 600 V690 M-300 600 H1380 M-200 690 V780 M0 690 V780 M200 690 V780 M400 690 V780 M600 690 V780 M800 690 V780 M1000 690 V780 M1200 690 V780 M1400 690 V780 M-300 690 H1380 M-300 780 V870 M-100 780 V870 M100 780 V870 M300 780 V870 M500 780 V870 M700 780 V870 M900 780 V870 M1100 780 V870 M1300 780 V870 M-300 780 H1380 M-200 870 V960 M0 870 V960 M200 870 V960 M400 870 V960 M600 870 V960 M800 870 V960 M1000 870 V960 M1200 870 V960 M1400 870 V960 M-300 870 H1380 M-300 960 V1050 M-100 960 V1050 M100 960 V1050 M300 960 V1050 M500 960 V1050 M700 960 V1050 M900 960 V1050 M1100 960 V1050 M1300 960 V1050 M-300 960 H1380 M-200 1050 V1140 M0 1050 V1140 M200 1050 V1140 M400 1050 V1140 M600 1050 V1140 M800 1050 V1140 M1000 1050 V1140 M1200 1050 V1140 M1400 1050 V1140 M-300 1050 H1380 M-300 1140 V1230 M-100 1140 V1230 M100 1140 V1230 M300 1140 V1230 M500 1140 V1230 M700 1140 V1230 M900 1140 V1230 M1100 1140 V1230 M1300 1140 V1230 M-300 1140 H1380" class="l" stroke="var(--corda-scura)" stroke-width="7" opacity=".32" /><path d="M-300 1120 H1380 V1212 H-300 Z" fill="var(--corda-scura)" opacity=".3" /></g>
+</g><g id="hook-n-part-1" data-act="draw@key-0.12~0.4" data-name="part-1"><path d="M370 1212 V560 H710 V1212" class="l" stroke="var(--contorno)" stroke-width="9" stroke-dasharray="26 24" /></g><g id="hook-n-part-2" data-act="wipe(up)@key+0.1~0.36" data-name="part-2"><path d="M370 1212 V560 H710 V1212 Z" fill="var(--cielo-chiaro)" /><path d="M370 1212 V1040 C450 1000 560 1010 710 1050 V1212 Z" fill="var(--paglia)" /><path d="M370 1212 V560 H710 V1212" class="l" stroke="var(--contorno)" stroke-width="10" /></g><g data-act="wipe(down)@key+0.4~0.35"><path d="M370 1218 H710 L820 1330 H260 Z" fill="var(--luce)" opacity=".8" /></g><g id="hook-n-part-3" data-act="drop(420)@word:wall~0.34" data-name="part-3"><path d="M300 500 H780 V562 H300 Z" fill="var(--legno)" class="o" /><path d="M306 540 H774 V556 H306 Z" fill="var(--legno-scuro)" /></g><g id="hook-n-you" data-name="you"><ellipse cx="205" cy="1216" rx="90" ry="14" fill="var(--contorno)" opacity=".26" /><g data-act="breathe(0.012,3.4)" data-pivot="205,1212"><g transform="translate(205 1212) scale(1 1)"><path d="M-46 -196 L-43 -26 C-44 -6 -40 0 -28 0 H18 C24 -18 6 -28 -10 -32 L-6 -196 Z" fill="var(--pelle-ombra)" class="o" /><path d="M4 -196 L7 -26 C6 -6 10 0 22 0 H68 C74 -18 56 -28 40 -32 L44 -196 Z" fill="var(--pelle)" class="o" /><path d="M-20 -446 H24 V-400 H-20 Z" fill="var(--pelle-ombra)" class="o2" /><path d="M-54 -398 C-40 -430 34 -432 48 -400 C66 -330 72 -246 78 -166 C30 -156 -30 -156 -78 -166 C-74 -250 -72 -330 -54 -398 Z" fill="var(--avorio)" class="o" /><path d="M-73 -170 C-70 -250 -68 -326 -50 -392 C-40 -330 -36 -250 -30 -164 C-46 -164 -60 -167 -73 -170 Z" fill="var(--avorio-scuro)" /><path d="M-46 -488 C-46 -526 -18 -546 12 -546 C44 -546 64 -522 63 -496 L74 -474 L61 -466 C60 -440 40 -424 10 -424 C-24 -424 -46 -450 -46 -488 Z" fill="var(--pelle)" class="o" /><path d="M20 -550 C-30 -564 -68 -530 -64 -480 C-62 -450 -46 -430 -22 -424 C-28 -448 -20 -462 -10 -482 C10 -502 38 -506 62 -510 C56 -536 40 -548 20 -550 Z" fill="var(--legno-scuro)" class="o2" /><circle cx="38" cy="-484" r="6.5" fill="var(--contorno)" /><path d="M42 -448 C48 -446 52 -447 56 -450" class="l" stroke="var(--contorno)" stroke-width="5" /><path d="M-2 -374 C-4 -320 4 -280 24 -232" class="l" stroke="var(--contorno)" stroke-width="44" /><path d="M-2 -374 C-4 -320 4 -280 24 -232" class="l" stroke="var(--pelle)" stroke-width="27" />
+</g></g></g>
+</g></g></g>
+        <circle data-role="rim" cx="540" cy="860" r="0" fill="none" stroke="var(--oro)"/>
+      </svg>
+    </div>
+  </div>
+  <script>
+    (function () {
+      const cfg = {"id": "hook", "pre": "hook-", "total": 5.0, "len": 5.0, "variant": {"name": "awakening", "description": "Otto dorme accasciato dietro l'oggetto; si solleva, apre l'occhio e guarda.", "otto": {"x": 540, "y": 985, "s": 0.68}, "object": {"x": 540, "y": 1262, "s": 0.92}, "front": "object", "wake": 1.5, "cam": [[0, 1.3, 540, 1000], [2.6, 1.02, 540, 810], [3.0, 1.03, 540, 815]], "hero": [1.0, 540, 820], "dais": 1, "tall": {"object": {"x": 540, "y": 1232, "s": 0.55}, "otto": {"x": 540, "y": 975, "s": 0.72}, "cam": [[0, 1.22, 540, 930], [2.6, 1.02, 540, 810], [3.0, 1.03, 540, 815]]}, "nap": 0.75}, "lock": [540.0, 860.0], "enter": {"key": 3.0, "go": 3.7, "iris": 4.2, "gone": 4.6, "end": 4.94}, "next": {"id": "s01", "template": "object-build", "len": 3.3, "key": 0.815, "words": [{"text": "You", "start": 0.18}, {"text": "cut", "start": 0.445}, {"text": "a", "start": 0.685}, {"text": "hole", "start": 0.765}, {"text": "in", "start": 1.085}, {"text": "the", "start": 1.245}, {"text": "wall,", "start": 1.405}, {"text": "and", "start": 1.805}, {"text": "call", "start": 1.965}, {"text": "it", "start": 2.365}, {"text": "home.", "start": 2.605}], "cam": [{"s": 1.04, "x": 0, "y": -30}, {"s": 1.13, "x": 0, "y": -70}], "seed": 7010930, "dust": "caldo", "pre": "hook-n-", "tag": null}};
+      Otto.drive("hook", cfg.total, OttoMuseum.hook(document.getElementById("hook-stage"), cfg));
+    })();
+  </script>
+</template>

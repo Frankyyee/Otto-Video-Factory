@@ -1,0 +1,4 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 1920"><g data-depth="0.8"><path d="M-300 -300 H1380 V1212 H-300 Z" fill="var(--neutro)"/>
+<g transform="translate(0 70)"><path d="M330 420 H750 V800 H330 Z" fill="var(--cielo)" stroke="var(--bianco)" stroke-width="26"/><path d="M540 420 V800" class="l" stroke="var(--bianco)" stroke-width="16"/><path d="M345 800 V700 H410 V640 H470 V720 H530 V800 Z M560 800 V670 H630 V730 H700 V690 H736 V800 Z" fill="var(--metallo)" opacity=".45"/>
+<path d="M270 380 C300 520 290 660 262 830 H350 C366 660 360 520 350 380 Z M810 380 C780 520 790 660 818 830 H730 C714 660 720 520 730 380 Z" fill="var(--salvia)"/><path d="M240 372 H840" class="l" stroke="var(--metallo)" stroke-width="14"/>
+</g><path d="M-300 1170 H1380 V1212 H-300 Z" fill="var(--bianco)"/></g></svg>

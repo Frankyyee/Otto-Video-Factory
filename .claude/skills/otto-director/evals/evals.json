@@ -1,0 +1,45 @@
+{
+  "skill_name": "otto-director",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Scrivi un nuovo episodio di Otto sull'ombrello (umbrella). Solo testo e scaletta, niente voce.",
+      "expected_output": "facts.md, script.md e scenes.json completi in episodes/umbrella",
+      "files": [],
+      "assertions": [
+        "validate.py umbrella --stage director esce con 0",
+        "chain_check.py umbrella esce con 0",
+        "ogni fatto di facts.md ha almeno due siti diversi",
+        "script.md contiene cinque aperture e tre oggetti votati",
+        "hook.line ha al massimo 12 parole",
+        "start, end, words e audio sono null o vuoti in ogni scena"
+      ]
+    },
+    {
+      "id": 2,
+      "prompt": "In questo episodio il video dura troppo: otto-voice chiede 12 parole in meno. Sistema il testo.",
+      "expected_output": "Testo accorciato di circa 12 parole con la catena intatta",
+      "files": [
+        "evals/files/too-long.json"
+      ],
+      "assertions": [
+        "le parole diminuiscono di 10-14",
+        "chain_check.py esce con 0",
+        "le scene non modificate restano identiche"
+      ]
+    },
+    {
+      "id": 3,
+      "prompt": "Controlla questo scenes.json e dimmi che cosa non va.",
+      "expected_output": "Elenco chiaro degli errori, in italiano, con il campo e la correzione",
+      "files": [
+        "evals/files/broken.json"
+      ],
+      "assertions": [
+        "validate.py esce con 1",
+        "ogni errore nomina la scena e il campo",
+        "nessuna traccia Python"
+      ]
+    }
+  ]
+}

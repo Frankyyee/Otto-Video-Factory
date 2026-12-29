@@ -1,0 +1,310 @@
+{
+  "id": "bed",
+  "title": "The Bed That Let Go of You",
+  "mode": "draft",
+  "future_object": {
+    "name": "The bed of air",
+    "description": "A shallow white ceramic cradle with a thin gold rim. Above it, with a clear gap of air, a pillow, a blanket and a sleeper hover and breathe together.",
+    "strange_details": [
+      {
+        "detail": "no legs and no mattress: sleeper and blanket hover above the cradle",
+        "explained_by": [
+          "s14"
+        ]
+      },
+      {
+        "detail": "the gold rim glows slowly, in time with the sleeper's breath",
+        "explained_by": [
+          "s11",
+          "s12"
+        ]
+      }
+    ]
+  },
+  "hook": {
+    "line": "This bed has no legs. No mattress. Nothing is holding you.",
+    "visual": "The bed of air already breathing at frame one, the empty gap in the centre. Otto behind it.",
+    "variant": "auto",
+    "clip": null,
+    "start": null,
+    "end": null,
+    "words": [],
+    "audio": null
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "template": "object-build",
+      "period": "past",
+      "narration": "You sleep on the ground. The dark listens, and the night goes slowly on.",
+      "key_word": "sleep",
+      "visual": "A person lies down on a thin layer of dry grass on bare earth.",
+      "on_screen_text": "200,000 YEARS AGO",
+      "fact_refs": [
+        "F1"
+      ],
+      "assets": [],
+      "sfx": null,
+      "hold": false,
+      "audio": null,
+      "start": null,
+      "end": null,
+      "words": []
+    },
+    {
+      "id": "s02",
+      "template": "problem-hit",
+      "period": "past",
+      "narration": "But the cold climbs into your bones. The dark listens, and the night goes slowly on.",
+      "key_word": "climbs",
+      "visual": "Blue cold rises from the ground through the grass into the sleeper, who curls up.",
+      "on_screen_text": null,
+      "fact_refs": [
+        "F2"
+      ],
+      "assets": [],
+      "sfx": "whoosh-cinematic",
+      "hold": false,
+      "audio": null,
+      "start": null,
+      "end": null,
+      "words": []
+    },
+    {
+      "id": "s03",
+      "template": "fix-snap",
+      "period": "past",
+      "narration": "So you raise it on legs. The dark listens, and the night goes slowly on.",
+      "key_word": "raise",
+      "visual": "The sleeping surface lifts off the ground, four carved wooden legs snap under it, the cold stays below.",
+      "on_screen_text": "3000 BC",
+      "fact_refs": [
+        "F3"
+      ],
+      "assets": [],
+      "sfx": "impact-bass-1",
+      "hold": false,
+      "audio": null,
+      "start": null,
+      "end": null,
+      "words": []
+    },
+    {
+      "id": "s04",
+      "template": "problem-hit",
+      "period": "past",
+      "narration": "But wood is hard. The dark listens, and the night goes slowly on.",
+      "key_word": "hard",
+      "visual": "The bare plank pushes blue pain marks into hip and shoulder.",
+      "on_screen_text": null,
+      "fact_refs": [
+        "F3"
+      ],
+      "assets": [],
+      "sfx": "impact-bass-2",
+      "hold": false,
+      "audio": null,
+      "start": null,
+      "end": null,
+      "words": []
+    },
+    {
+      "id": "s05",
+      "template": "object-build",
+      "period": "past",
+      "narration": "So you stretch ropes, and lay straw on top. The dark listens, and the night goes slowly on.",
+      "key_word": "stretch",
+      "visual": "Ropes draw across the frame one by one, then a straw mattress drops on top.",
+      "on_screen_text": null,
+      "fact_refs": [
+        "F4"
+      ],
+      "assets": [],
+      "sfx": "pop",
+      "hold": false,
+      "audio": null,
+      "start": null,
+      "end": null,
+      "words": []
+    },
+    {
+      "id": "s06",
+      "template": "problem-hit",
+      "period": "past",
+      "narration": "But ropes sag, and by morning you wake in a pit. The dark listens, and the night goes slowly on.",
+      "key_word": "sag",
+      "visual": "The ropes give way in the middle and the sleeper sinks in a deep curve.",
+      "on_screen_text": null,
+      "fact_refs": [
+        "F5"
+      ],
+      "assets": [],
+      "sfx": "whoosh",
+      "hold": false,
+      "audio": null,
+      "start": null,
+      "end": null,
+      "words": []
+    },
+    {
+      "id": "s07",
+      "template": "fix-snap",
+      "period": "past",
+      "narration": "So you coil steel into springs. The dark listens, and the night goes slowly on.",
+      "key_word": "coil",
+      "visual": "Steel springs rise under the mattress and push it flat again.",
+      "on_screen_text": "1871",
+      "fact_refs": [
+        "F6"
+      ],
+      "assets": [],
+      "sfx": "ping",
+      "hold": false,
+      "audio": null,
+      "start": null,
+      "end": null,
+      "words": []
+    },
+    {
+      "id": "s08",
+      "template": "cutaway",
+      "period": "past",
+      "narration": "But springs push back, always in the same places. The dark listens, and the night goes slowly on.",
+      "key_word": "push",
+      "visual": "Section of the mattress: under shoulder and hip the springs fight back in blue.",
+      "on_screen_text": "PRESSURE",
+      "fact_refs": [
+        "F7"
+      ],
+      "assets": [],
+      "sfx": null,
+      "hold": false,
+      "audio": null,
+      "start": null,
+      "end": null,
+      "words": []
+    },
+    {
+      "id": "s09",
+      "template": "fix-snap",
+      "period": "past",
+      "narration": "So you pour foam that takes your shape. The dark listens, and the night goes slowly on.",
+      "key_word": "pour",
+      "visual": "Foam fills the mattress and follows the outline of the body.",
+      "on_screen_text": "1966",
+      "fact_refs": [
+        "F8"
+      ],
+      "assets": [],
+      "sfx": "whoosh-short",
+      "hold": false,
+      "audio": null,
+      "start": null,
+      "end": null,
+      "words": []
+    },
+    {
+      "id": "s10",
+      "template": "time-jump",
+      "period": "present",
+      "narration": "That is your bed. This is where your story ends, and mine begins.",
+      "key_word": "ends",
+      "visual": "The same bed in a bedroom of today; then the room dissolves and only the bed remains.",
+      "on_screen_text": "TODAY",
+      "fact_refs": [
+        "F9"
+      ],
+      "assets": [],
+      "sfx": null,
+      "hold": true,
+      "audio": null,
+      "start": null,
+      "end": null,
+      "words": []
+    },
+    {
+      "id": "s11",
+      "template": "future-2050",
+      "period": "future",
+      "narration": "The foam knows your body, but not your night. So the bed learns to listen.",
+      "key_word": "listen",
+      "visual": "The bed loses its bulk and gains a gold line that wakes up around it.",
+      "on_screen_text": "IMAGINED",
+      "fact_refs": [
+        "F9"
+      ],
+      "assets": [],
+      "sfx": null,
+      "hold": false,
+      "audio": null,
+      "start": null,
+      "end": null,
+      "words": []
+    },
+    {
+      "id": "s12",
+      "template": "cutaway",
+      "period": "future",
+      "narration": "Your breath. Your pulse. The dream you never mention.",
+      "key_word": "dream",
+      "visual": "Inside the new bed: waves of breath, then of pulse, then a small bright dream above the head.",
+      "on_screen_text": null,
+      "fact_refs": [
+        "F9"
+      ],
+      "assets": [],
+      "sfx": "sparkle",
+      "hold": false,
+      "audio": null,
+      "start": null,
+      "end": null,
+      "words": []
+    },
+    {
+      "id": "s13",
+      "template": "problem-hit",
+      "period": "future",
+      "narration": "But listening changes nothing.",
+      "key_word": "nothing",
+      "visual": "The bed glows and hears, but blue pressure is still there under the body.",
+      "on_screen_text": null,
+      "fact_refs": [],
+      "assets": [],
+      "sfx": null,
+      "hold": false,
+      "audio": null,
+      "start": null,
+      "end": null,
+      "words": []
+    },
+    {
+      "id": "s14",
+      "template": "future-2050",
+      "period": "future",
+      "narration": "So it moves with you, until nothing touches you at all. Only air.",
+      "key_word": "air",
+      "visual": "The mattress dissolves into air; sleeper, pillow and blanket rise and float.",
+      "on_screen_text": "2050",
+      "fact_refs": [
+        "F10"
+      ],
+      "assets": [],
+      "sfx": "riser",
+      "hold": false,
+      "audio": null,
+      "start": null,
+      "end": null,
+      "words": []
+    }
+  ],
+  "closing": {
+    "line": "For thousands of years, the bed climbed away from the ground. In 2050, it finally let go. It never let go of you.",
+    "visual": "Back in the museum: the bed of air, Otto beside it. The camera returns to the first frame.",
+    "template": "end-loop",
+    "assets": [],
+    "audio": null,
+    "start": null,
+    "end": null,
+    "words": []
+  }
+}

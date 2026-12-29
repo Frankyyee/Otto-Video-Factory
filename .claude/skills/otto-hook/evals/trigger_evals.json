@@ -1,0 +1,42 @@
+[
+  {
+    "query": "Rifai i primi 5 secondi del video",
+    "should_trigger": true
+  },
+  {
+    "query": "L'inizio dell'episodio è noioso, cambia inquadratura",
+    "should_trigger": true
+  },
+  {
+    "query": "Otto deve entrare nell'oggetto in modo più fluido",
+    "should_trigger": true
+  },
+  {
+    "query": "Genera l'apertura di door",
+    "should_trigger": true
+  },
+  {
+    "query": "C'è uno scatto tra l'apertura e la prima scena",
+    "should_trigger": true
+  },
+  {
+    "query": "Riscrivi la frase di apertura",
+    "should_trigger": false
+  },
+  {
+    "query": "Monta il video completo",
+    "should_trigger": false
+  },
+  {
+    "query": "Correggi la chiusura del video",
+    "should_trigger": false
+  },
+  {
+    "query": "Rifai la voce iniziale",
+    "should_trigger": false
+  },
+  {
+    "query": "Trova cinque idee di oggetti del 2050",
+    "should_trigger": false
+  }
+]

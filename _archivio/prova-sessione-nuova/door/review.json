@@ -1,0 +1,16 @@
+{
+  "giro": 2,
+  "voti": {
+    "apertura": {"voto": 4, "perche": "la cornice vuota con i tentacoli visibili attraverso è al centro dal primo fotogramma; nei primi istanti la testa di Otto è fuori campo e l'aria può ancora sembrare un vetro sottile"},
+    "chiarezza della catena": {"voto": 4, "perche": "tetto, buco, vento, legno, serratura, girevole, scorrevole si seguono senza audio; il passaggio dalla serratura all'inverno e la soglia che riconosce il passo richiedono la voce"},
+    "tensione": {"voto": 4, "perche": "la minaccia cresce dal vento agli estranei e l'aria che respinge è un colpo vero; vento di s03 e inverno di s07 si somigliano"},
+    "bellezza": {"voto": 4, "perche": "tratto pulito e porta sempre al centro; in s07, s09 e s11 la persona è vicina o tagliata al bordo sinistro"},
+    "coerenza di stile": {"voto": 4, "perche": "palette e tratto costanti; la persona porta la stessa tunica dalla preistoria al 1960"},
+    "sincronizzazione": {"voto": 4, "perche": "azioni agganciate alle parole chiave, tempi misurati sull'audio e visti sui fotogrammi; in s05 la porta cede solo mezzo secondo prima del taglio; suono non ascoltato"}
+  },
+  "da_correggere": [
+    "s01: per circa mezzo secondo la testa di chi sale passa dietro l'etichetta della data",
+    "la persona ha la stessa tunica in ogni epoca, anche nel 1888 e nel 1960",
+    "s03 e s07 usano lo stesso disegno del vento"
+  ]
+}

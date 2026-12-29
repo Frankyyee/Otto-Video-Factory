@@ -1,0 +1,42 @@
+{
+  "episode": "bed-2050",
+  "created": "2026-12-29T12:07:35+00:00",
+  "steps": {
+    "story": {
+      "state": "da fare",
+      "tries": 0,
+      "started": "2026-12-29T12:56:41+00:00",
+      "waiting": "director: leggi e giudica story di 'bed-2050', poi produce.py approve oppure reject bed-2050 story --note \"…\"",
+      "seconds": 0.0
+    },
+    "director": {
+      "state": "da fare",
+      "tries": 0
+    },
+    "voice": {
+      "state": "da fare",
+      "tries": 0
+    },
+    "art": {
+      "state": "da fare",
+      "tries": 0
+    },
+    "hook": {
+      "state": "da fare",
+      "tries": 0
+    },
+    "animate": {
+      "state": "da fare",
+      "tries": 0
+    },
+    "qc": {
+      "state": "da fare",
+      "tries": 0
+    },
+    "delivery": {
+      "state": "da fare",
+      "tries": 0
+    }
+  },
+  "updated": "2026-12-29T12:56:41+00:00"
+}

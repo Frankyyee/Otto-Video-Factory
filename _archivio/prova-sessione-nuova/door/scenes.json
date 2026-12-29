@@ -1,0 +1,1211 @@
+{
+  "id": "door",
+  "title": "The Door That Is Always Open",
+  "mode": "draft",
+  "future_object": {
+    "name": "The open door",
+    "description": "A tall white ceramic door frame with a thin gold rim and a glowing threshold. There is no door in it, only a faint shiver of air.",
+    "strange_details": [
+      {
+        "detail": "there is no door in the frame: only air that shivers",
+        "explained_by": [
+          "s15"
+        ]
+      },
+      {
+        "detail": "the gold threshold glows as if it were listening for a step",
+        "explained_by": [
+          "s13",
+          "s14"
+        ]
+      }
+    ]
+  },
+  "hook": {
+    "line": "This door is always open. You cannot walk through it.",
+    "visual": "The empty white frame, its air shivering at frame one. Otto behind it.",
+    "variant": "auto",
+    "clip": "episodes/door/hook/hook.html",
+    "start": 0.0,
+    "end": 5.0,
+    "words": [
+      {
+        "text": "This",
+        "start": 0.358,
+        "end": 0.598
+      },
+      {
+        "text": "door",
+        "start": 0.598,
+        "end": 0.838
+      },
+      {
+        "text": "is",
+        "start": 0.998,
+        "end": 1.158
+      },
+      {
+        "text": "always",
+        "start": 1.158,
+        "end": 1.638
+      },
+      {
+        "text": "open.",
+        "start": 1.638,
+        "end": 2.118
+      },
+      {
+        "text": "You",
+        "start": 2.278,
+        "end": 2.438
+      },
+      {
+        "text": "cannot",
+        "start": 2.438,
+        "end": 2.918
+      },
+      {
+        "text": "walk",
+        "start": 2.918,
+        "end": 3.318
+      },
+      {
+        "text": "through",
+        "start": 3.318,
+        "end": 3.798
+      },
+      {
+        "text": "it.",
+        "start": 3.798,
+        "end": 3.843
+      }
+    ],
+    "audio": "episodes/door/audio/assets/voice/hook.wav"
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "template": "object-build",
+      "period": "past",
+      "narration": "Every night, you climb home through the roof.",
+      "key_word": "climb",
+      "visual": "A mud house with no opening in its wall: wall, flat roof with a hatch, then a ladder; a person climbs it.",
+      "on_screen_text": "9,000 YEARS AGO",
+      "fact_refs": [
+        "F1"
+      ],
+      "assets": [
+        "episodes/door/assets/s01.svg"
+      ],
+      "sfx": null,
+      "hold": false,
+      "audio": "episodes/door/audio/assets/voice/s01.wav",
+      "start": 5.0,
+      "end": 8.2,
+      "words": [
+        {
+          "text": "Every",
+          "start": 5.18,
+          "end": 5.582
+        },
+        {
+          "text": "night,",
+          "start": 5.582,
+          "end": 5.902
+        },
+        {
+          "text": "you",
+          "start": 5.902,
+          "end": 6.142
+        },
+        {
+          "text": "climb",
+          "start": 6.142,
+          "end": 6.622
+        },
+        {
+          "text": "home",
+          "start": 6.622,
+          "end": 7.102
+        },
+        {
+          "text": "through",
+          "start": 7.102,
+          "end": 7.422
+        },
+        {
+          "text": "the",
+          "start": 7.422,
+          "end": 7.662
+        },
+        {
+          "text": "roof.",
+          "start": 7.662,
+          "end": 7.954
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "template": "fix-snap",
+      "period": "past",
+      "narration": "So you cut a hole in the wall.",
+      "key_word": "hole",
+      "visual": "The ladder falls away; a doorway opens in the mud wall and the person stands in it.",
+      "on_screen_text": null,
+      "fact_refs": [
+        "F1"
+      ],
+      "assets": [
+        "episodes/door/assets/s02.svg"
+      ],
+      "sfx": "impact-bass-1",
+      "hold": false,
+      "audio": "episodes/door/audio/assets/voice/s02.wav",
+      "start": 8.2,
+      "end": 10.8333,
+      "words": [
+        {
+          "text": "So",
+          "start": 8.398,
+          "end": 8.638
+        },
+        {
+          "text": "you",
+          "start": 8.638,
+          "end": 8.798
+        },
+        {
+          "text": "cut",
+          "start": 8.798,
+          "end": 9.038
+        },
+        {
+          "text": "a",
+          "start": 9.038,
+          "end": 9.198
+        },
+        {
+          "text": "hole",
+          "start": 9.198,
+          "end": 9.598
+        },
+        {
+          "text": "in",
+          "start": 9.598,
+          "end": 9.758
+        },
+        {
+          "text": "the",
+          "start": 9.758,
+          "end": 9.998
+        },
+        {
+          "text": "wall.",
+          "start": 9.998,
+          "end": 10.57
+        }
+      ]
+    },
+    {
+      "id": "s03",
+      "template": "problem-hit",
+      "period": "past",
+      "narration": "But the wind walks in first.",
+      "key_word": "wind",
+      "visual": "Blue wind pours through the open hole and pushes the person back.",
+      "on_screen_text": null,
+      "fact_refs": [
+        "F2"
+      ],
+      "assets": [
+        "episodes/door/assets/s03.svg"
+      ],
+      "sfx": "whoosh-cinematic",
+      "hold": false,
+      "audio": "episodes/door/audio/assets/voice/s03.wav",
+      "start": 10.8333,
+      "end": 13.5667,
+      "words": [
+        {
+          "text": "But",
+          "start": 11.004,
+          "end": 11.084
+        },
+        {
+          "text": "the",
+          "start": 11.244,
+          "end": 11.404
+        },
+        {
+          "text": "wind",
+          "start": 11.404,
+          "end": 11.804
+        },
+        {
+          "text": "walks",
+          "start": 11.804,
+          "end": 12.364
+        },
+        {
+          "text": "in",
+          "start": 12.364,
+          "end": 12.684
+        },
+        {
+          "text": "first.",
+          "start": 12.684,
+          "end": 13.296
+        }
+      ]
+    },
+    {
+      "id": "s04",
+      "template": "fix-snap",
+      "period": "past",
+      "narration": "So you hang a slab of heavy wood.",
+      "key_word": "slab",
+      "visual": "A plank door swings into the opening and shuts; the blue wind is cut off.",
+      "on_screen_text": "3000 BC",
+      "fact_refs": [
+        "F2"
+      ],
+      "assets": [
+        "episodes/door/assets/s04.svg"
+      ],
+      "sfx": "impact-bass-2",
+      "hold": false,
+      "audio": "episodes/door/audio/assets/voice/s04.wav",
+      "start": 13.5667,
+      "end": 16.4333,
+      "words": [
+        {
+          "text": "So",
+          "start": 13.676,
+          "end": 13.783
+        },
+        {
+          "text": "you",
+          "start": 13.863,
+          "end": 14.023
+        },
+        {
+          "text": "hang",
+          "start": 14.023,
+          "end": 14.343
+        },
+        {
+          "text": "a",
+          "start": 14.423,
+          "end": 14.503
+        },
+        {
+          "text": "slab",
+          "start": 14.503,
+          "end": 14.823
+        },
+        {
+          "text": "of",
+          "start": 14.983,
+          "end": 15.143
+        },
+        {
+          "text": "heavy",
+          "start": 15.143,
+          "end": 15.783
+        },
+        {
+          "text": "wood.",
+          "start": 15.783,
+          "end": 16.177
+        }
+      ]
+    },
+    {
+      "id": "s05",
+      "template": "problem-hit",
+      "period": "past",
+      "narration": "But wood opens for any hand that pushes.",
+      "key_word": "pushes",
+      "visual": "A blue stranger pushes and the door gives way.",
+      "on_screen_text": null,
+      "fact_refs": [
+        "F2",
+        "F3"
+      ],
+      "assets": [
+        "episodes/door/assets/s05.svg"
+      ],
+      "sfx": "whoosh",
+      "hold": false,
+      "audio": "episodes/door/audio/assets/voice/s05.wav",
+      "start": 16.4333,
+      "end": 19.6,
+      "words": [
+        {
+          "text": "But",
+          "start": 16.613,
+          "end": 16.773
+        },
+        {
+          "text": "wood",
+          "start": 16.773,
+          "end": 17.173
+        },
+        {
+          "text": "opens",
+          "start": 17.173,
+          "end": 17.573
+        },
+        {
+          "text": "for",
+          "start": 17.573,
+          "end": 17.733
+        },
+        {
+          "text": "any",
+          "start": 17.733,
+          "end": 17.973
+        },
+        {
+          "text": "hand",
+          "start": 17.973,
+          "end": 18.213
+        },
+        {
+          "text": "that",
+          "start": 18.373,
+          "end": 18.613
+        },
+        {
+          "text": "pushes.",
+          "start": 18.613,
+          "end": 19.342
+        }
+      ]
+    },
+    {
+      "id": "s06",
+      "template": "cutaway",
+      "period": "past",
+      "narration": "So you drop wooden pins into the bolt.",
+      "key_word": "pins",
+      "visual": "Inside the lock: three wooden pins fall into the holes of a sliding bolt and hold it.",
+      "on_screen_text": "ANCIENT EGYPT",
+      "fact_refs": [
+        "F3"
+      ],
+      "assets": [
+        "episodes/door/assets/s06.svg"
+      ],
+      "sfx": "click-soft",
+      "hold": false,
+      "audio": "episodes/door/audio/assets/voice/s06.wav",
+      "start": 19.6,
+      "end": 22.7333,
+      "words": [
+        {
+          "text": "So",
+          "start": 19.784,
+          "end": 20.024
+        },
+        {
+          "text": "you",
+          "start": 20.024,
+          "end": 20.184
+        },
+        {
+          "text": "drop",
+          "start": 20.184,
+          "end": 20.584
+        },
+        {
+          "text": "wooden",
+          "start": 20.584,
+          "end": 20.984
+        },
+        {
+          "text": "pins",
+          "start": 20.984,
+          "end": 21.464
+        },
+        {
+          "text": "into",
+          "start": 21.464,
+          "end": 21.704
+        },
+        {
+          "text": "the",
+          "start": 21.704,
+          "end": 21.944
+        },
+        {
+          "text": "bolt.",
+          "start": 21.944,
+          "end": 22.47
+        }
+      ]
+    },
+    {
+      "id": "s07",
+      "template": "problem-hit",
+      "period": "past",
+      "narration": "But every time you open it, winter rushes in.",
+      "key_word": "winter",
+      "visual": "An elegant lobby: the door swings open and blue snow and wind fill the hall.",
+      "on_screen_text": null,
+      "fact_refs": [
+        "F4"
+      ],
+      "assets": [
+        "episodes/door/assets/s07.svg"
+      ],
+      "sfx": "whoosh-cinematic",
+      "hold": false,
+      "audio": "episodes/door/audio/assets/voice/s07.wav",
+      "start": 22.7333,
+      "end": 26.3667,
+      "words": [
+        {
+          "text": "But",
+          "start": 22.85,
+          "end": 23.116
+        },
+        {
+          "text": "every",
+          "start": 23.116,
+          "end": 23.436
+        },
+        {
+          "text": "time",
+          "start": 23.436,
+          "end": 23.596
+        },
+        {
+          "text": "you",
+          "start": 23.596,
+          "end": 23.836
+        },
+        {
+          "text": "open",
+          "start": 23.836,
+          "end": 24.236
+        },
+        {
+          "text": "it,",
+          "start": 24.236,
+          "end": 24.556
+        },
+        {
+          "text": "winter",
+          "start": 24.556,
+          "end": 25.116
+        },
+        {
+          "text": "rushes",
+          "start": 25.196,
+          "end": 25.916
+        },
+        {
+          "text": "in.",
+          "start": 25.916,
+          "end": 26.12
+        }
+      ]
+    },
+    {
+      "id": "s08",
+      "template": "object-build",
+      "period": "past",
+      "narration": "So you make it turn. Always open, always closed.",
+      "key_word": "turn",
+      "visual": "A drum, a post, then four glass wings that begin to rotate; the wind stays out.",
+      "on_screen_text": "1888",
+      "fact_refs": [
+        "F4"
+      ],
+      "assets": [
+        "episodes/door/assets/s08.svg"
+      ],
+      "sfx": "whoosh-short",
+      "hold": false,
+      "audio": "episodes/door/audio/assets/voice/s08.wav",
+      "start": 26.3667,
+      "end": 30.4,
+      "words": [
+        {
+          "text": "So",
+          "start": 26.563,
+          "end": 26.723
+        },
+        {
+          "text": "you",
+          "start": 26.723,
+          "end": 26.883
+        },
+        {
+          "text": "make",
+          "start": 26.883,
+          "end": 27.043
+        },
+        {
+          "text": "it",
+          "start": 27.043,
+          "end": 27.283
+        },
+        {
+          "text": "turn.",
+          "start": 27.283,
+          "end": 27.843
+        },
+        {
+          "text": "Always",
+          "start": 27.843,
+          "end": 28.323
+        },
+        {
+          "text": "open,",
+          "start": 28.323,
+          "end": 28.883
+        },
+        {
+          "text": "always",
+          "start": 28.883,
+          "end": 29.443
+        },
+        {
+          "text": "closed.",
+          "start": 29.443,
+          "end": 30.13
+        }
+      ]
+    },
+    {
+      "id": "s09",
+      "template": "problem-hit",
+      "period": "past",
+      "narration": "But it still needs your hands.",
+      "key_word": "hands",
+      "visual": "A person with arms full of parcels stops in front of the wings, which push back in blue.",
+      "on_screen_text": null,
+      "fact_refs": [
+        "F5"
+      ],
+      "assets": [
+        "episodes/door/assets/s09.svg"
+      ],
+      "sfx": "impact-bass-1",
+      "hold": false,
+      "audio": "episodes/door/audio/assets/voice/s09.wav",
+      "start": 30.4,
+      "end": 32.7333,
+      "words": [
+        {
+          "text": "But",
+          "start": 30.51,
+          "end": 30.801
+        },
+        {
+          "text": "it",
+          "start": 30.801,
+          "end": 30.961
+        },
+        {
+          "text": "still",
+          "start": 30.961,
+          "end": 31.281
+        },
+        {
+          "text": "needs",
+          "start": 31.281,
+          "end": 31.681
+        },
+        {
+          "text": "your",
+          "start": 31.681,
+          "end": 31.921
+        },
+        {
+          "text": "hands.",
+          "start": 31.921,
+          "end": 32.463
+        }
+      ]
+    },
+    {
+      "id": "s10",
+      "template": "fix-snap",
+      "period": "past",
+      "narration": "So you teach the glass to slide away.",
+      "key_word": "slide",
+      "visual": "Two glass panels slide apart by themselves in front of the person with parcels.",
+      "on_screen_text": "1960",
+      "fact_refs": [
+        "F5"
+      ],
+      "assets": [
+        "episodes/door/assets/s10.svg"
+      ],
+      "sfx": "whoosh-short",
+      "hold": false,
+      "audio": "episodes/door/audio/assets/voice/s10.wav",
+      "start": 32.7333,
+      "end": 35.8333,
+      "words": [
+        {
+          "text": "So",
+          "start": 32.889,
+          "end": 33.129
+        },
+        {
+          "text": "you",
+          "start": 33.129,
+          "end": 33.289
+        },
+        {
+          "text": "teach",
+          "start": 33.289,
+          "end": 33.609
+        },
+        {
+          "text": "the",
+          "start": 33.609,
+          "end": 33.769
+        },
+        {
+          "text": "glass",
+          "start": 33.769,
+          "end": 34.249
+        },
+        {
+          "text": "to",
+          "start": 34.249,
+          "end": 34.489
+        },
+        {
+          "text": "slide",
+          "start": 34.489,
+          "end": 34.969
+        },
+        {
+          "text": "away.",
+          "start": 34.969,
+          "end": 35.565
+        }
+      ]
+    },
+    {
+      "id": "s11",
+      "template": "problem-hit",
+      "period": "past",
+      "narration": "But now it opens for everyone.",
+      "key_word": "everyone",
+      "visual": "The glass opens again and blue strangers walk in, one after another.",
+      "on_screen_text": null,
+      "fact_refs": [
+        "F5"
+      ],
+      "assets": [
+        "episodes/door/assets/s11.svg"
+      ],
+      "sfx": "impact-bass-2",
+      "hold": false,
+      "audio": "episodes/door/audio/assets/voice/s11.wav",
+      "start": 35.8333,
+      "end": 38.7667,
+      "words": [
+        {
+          "text": "But",
+          "start": 35.945,
+          "end": 36.22
+        },
+        {
+          "text": "now",
+          "start": 36.22,
+          "end": 36.54
+        },
+        {
+          "text": "it",
+          "start": 36.54,
+          "end": 36.86
+        },
+        {
+          "text": "opens",
+          "start": 36.86,
+          "end": 37.5
+        },
+        {
+          "text": "for",
+          "start": 37.5,
+          "end": 37.74
+        },
+        {
+          "text": "everyone.",
+          "start": 37.74,
+          "end": 38.497
+        }
+      ]
+    },
+    {
+      "id": "s12",
+      "template": "time-jump",
+      "period": "present",
+      "narration": "This is the door you know. The next one, only I have walked through.",
+      "key_word": "next",
+      "visual": "A front door of today with a smart lock; then the building dissolves and only the door remains.",
+      "on_screen_text": "TODAY",
+      "fact_refs": [
+        "F6"
+      ],
+      "assets": [
+        "episodes/door/assets/s12.svg"
+      ],
+      "sfx": null,
+      "hold": true,
+      "audio": "episodes/door/audio/assets/voice/s12.wav",
+      "start": 38.7667,
+      "end": 43.3667,
+      "words": [
+        {
+          "text": "This",
+          "start": 38.91,
+          "end": 39.07
+        },
+        {
+          "text": "is",
+          "start": 39.07,
+          "end": 39.23
+        },
+        {
+          "text": "the",
+          "start": 39.23,
+          "end": 39.47
+        },
+        {
+          "text": "door",
+          "start": 39.47,
+          "end": 39.71
+        },
+        {
+          "text": "you",
+          "start": 39.79,
+          "end": 40.03
+        },
+        {
+          "text": "know.",
+          "start": 40.03,
+          "end": 40.43
+        },
+        {
+          "text": "The",
+          "start": 40.43,
+          "end": 40.67
+        },
+        {
+          "text": "next",
+          "start": 40.67,
+          "end": 40.91
+        },
+        {
+          "text": "one,",
+          "start": 40.91,
+          "end": 41.15
+        },
+        {
+          "text": "only",
+          "start": 41.31,
+          "end": 41.47
+        },
+        {
+          "text": "I",
+          "start": 41.63,
+          "end": 41.79
+        },
+        {
+          "text": "have",
+          "start": 41.79,
+          "end": 42.03
+        },
+        {
+          "text": "walked",
+          "start": 42.03,
+          "end": 42.51
+        },
+        {
+          "text": "through.",
+          "start": 42.51,
+          "end": 42.883
+        }
+      ]
+    },
+    {
+      "id": "s13",
+      "template": "cutaway",
+      "period": "future",
+      "narration": "A door that opens for everyone guards no one. So the floor learns your step.",
+      "key_word": "learns",
+      "visual": "Section of the threshold: a foot lands and a gold trace of its pressure lights up in the floor.",
+      "on_screen_text": "IMAGINED",
+      "fact_refs": [
+        "F7"
+      ],
+      "assets": [
+        "episodes/door/assets/s13.svg"
+      ],
+      "sfx": "sparkle",
+      "hold": false,
+      "audio": "episodes/door/audio/assets/voice/s13.wav",
+      "start": 43.3667,
+      "end": 48.9333,
+      "words": [
+        {
+          "text": "A",
+          "start": 43.508,
+          "end": 43.668
+        },
+        {
+          "text": "door",
+          "start": 43.668,
+          "end": 43.828
+        },
+        {
+          "text": "that",
+          "start": 43.988,
+          "end": 44.228
+        },
+        {
+          "text": "opens",
+          "start": 44.228,
+          "end": 44.628
+        },
+        {
+          "text": "for",
+          "start": 44.628,
+          "end": 44.868
+        },
+        {
+          "text": "everyone",
+          "start": 44.868,
+          "end": 45.268
+        },
+        {
+          "text": "guards",
+          "start": 45.428,
+          "end": 45.988
+        },
+        {
+          "text": "no",
+          "start": 45.988,
+          "end": 46.228
+        },
+        {
+          "text": "one.",
+          "start": 46.228,
+          "end": 46.708
+        },
+        {
+          "text": "So",
+          "start": 46.708,
+          "end": 46.948
+        },
+        {
+          "text": "the",
+          "start": 46.948,
+          "end": 47.028
+        },
+        {
+          "text": "floor",
+          "start": 47.028,
+          "end": 47.508
+        },
+        {
+          "text": "learns",
+          "start": 47.508,
+          "end": 47.988
+        },
+        {
+          "text": "your",
+          "start": 47.988,
+          "end": 48.148
+        },
+        {
+          "text": "step.",
+          "start": 48.308,
+          "end": 48.677
+        }
+      ]
+    },
+    {
+      "id": "s14",
+      "template": "problem-hit",
+      "period": "future",
+      "narration": "But knowing a stranger does not stop one.",
+      "key_word": "stop",
+      "visual": "The threshold glows, it knows; the blue stranger walks on anyway.",
+      "on_screen_text": null,
+      "fact_refs": [
+        "F7"
+      ],
+      "assets": [
+        "episodes/door/assets/s14.svg"
+      ],
+      "sfx": null,
+      "hold": false,
+      "audio": "episodes/door/audio/assets/voice/s14.wav",
+      "start": 48.9333,
+      "end": 52.4,
+      "words": [
+        {
+          "text": "But",
+          "start": 49.115,
+          "end": 49.355
+        },
+        {
+          "text": "knowing",
+          "start": 49.355,
+          "end": 49.755
+        },
+        {
+          "text": "a",
+          "start": 49.755,
+          "end": 49.915
+        },
+        {
+          "text": "stranger",
+          "start": 49.915,
+          "end": 50.555
+        },
+        {
+          "text": "does",
+          "start": 50.555,
+          "end": 50.955
+        },
+        {
+          "text": "not",
+          "start": 50.955,
+          "end": 51.275
+        },
+        {
+          "text": "stop",
+          "start": 51.275,
+          "end": 51.595
+        },
+        {
+          "text": "one.",
+          "start": 51.755,
+          "end": 52.133
+        }
+      ]
+    },
+    {
+      "id": "s15",
+      "template": "future-2050",
+      "period": "future",
+      "narration": "So the glass dissolves. What stands there now is air. And the air decides.",
+      "key_word": "air",
+      "visual": "The glass panels fade; a white frame with a gold rim remains, and the air inside it shivers.",
+      "on_screen_text": "2050",
+      "fact_refs": [
+        "F8"
+      ],
+      "assets": [
+        "episodes/door/assets/s15.svg"
+      ],
+      "sfx": "riser",
+      "hold": false,
+      "audio": "episodes/door/audio/assets/voice/s15.wav",
+      "start": 52.4,
+      "end": 57.8667,
+      "words": [
+        {
+          "text": "So",
+          "start": 52.513,
+          "end": 52.612
+        },
+        {
+          "text": "the",
+          "start": 52.692,
+          "end": 52.852
+        },
+        {
+          "text": "glass",
+          "start": 52.852,
+          "end": 53.252
+        },
+        {
+          "text": "dissolves.",
+          "start": 53.252,
+          "end": 54.052
+        },
+        {
+          "text": "What",
+          "start": 54.052,
+          "end": 54.212
+        },
+        {
+          "text": "stands",
+          "start": 54.372,
+          "end": 54.692
+        },
+        {
+          "text": "there",
+          "start": 54.692,
+          "end": 54.852
+        },
+        {
+          "text": "now",
+          "start": 54.932,
+          "end": 55.172
+        },
+        {
+          "text": "is",
+          "start": 55.252,
+          "end": 55.412
+        },
+        {
+          "text": "air.",
+          "start": 55.412,
+          "end": 55.972
+        },
+        {
+          "text": "And",
+          "start": 55.972,
+          "end": 56.212
+        },
+        {
+          "text": "the",
+          "start": 56.212,
+          "end": 56.292
+        },
+        {
+          "text": "air",
+          "start": 56.292,
+          "end": 56.772
+        },
+        {
+          "text": "decides.",
+          "start": 56.772,
+          "end": 57.402
+        }
+      ]
+    }
+  ],
+  "closing": {
+    "line": "You always carried the key. In 2050, the door stands open, because the key is you. Tonight, you do not fit.",
+    "visual": "Back in the museum: the empty frame, Otto beside it. The camera returns to the first frame.",
+    "template": "end-loop",
+    "assets": [
+      "episodes/door/assets/object-2050.svg"
+    ],
+    "audio": "episodes/door/audio/assets/voice/closing.wav",
+    "start": 57.8667,
+    "end": 66.7667,
+    "words": [
+      {
+        "text": "You",
+        "start": 58.032,
+        "end": 58.112
+      },
+      {
+        "text": "always",
+        "start": 58.272,
+        "end": 58.592
+      },
+      {
+        "text": "carried",
+        "start": 58.592,
+        "end": 58.992
+      },
+      {
+        "text": "the",
+        "start": 58.992,
+        "end": 59.152
+      },
+      {
+        "text": "key.",
+        "start": 59.152,
+        "end": 59.712
+      },
+      {
+        "text": "In",
+        "start": 59.712,
+        "end": 59.952
+      },
+      {
+        "text": "2050,",
+        "start": 59.952,
+        "end": 60.672
+      },
+      {
+        "text": "the",
+        "start": 60.752,
+        "end": 60.912
+      },
+      {
+        "text": "door",
+        "start": 60.912,
+        "end": 61.072
+      },
+      {
+        "text": "stands",
+        "start": 61.232,
+        "end": 61.632
+      },
+      {
+        "text": "open,",
+        "start": 61.632,
+        "end": 61.952
+      },
+      {
+        "text": "because",
+        "start": 62.112,
+        "end": 62.352
+      },
+      {
+        "text": "the",
+        "start": 62.352,
+        "end": 62.512
+      },
+      {
+        "text": "key",
+        "start": 62.512,
+        "end": 62.912
+      },
+      {
+        "text": "is",
+        "start": 62.912,
+        "end": 63.152
+      },
+      {
+        "text": "you.",
+        "start": 63.152,
+        "end": 63.632
+      },
+      {
+        "text": "Tonight,",
+        "start": 63.632,
+        "end": 64.112
+      },
+      {
+        "text": "you",
+        "start": 64.272,
+        "end": 64.432
+      },
+      {
+        "text": "do",
+        "start": 64.432,
+        "end": 64.672
+      },
+      {
+        "text": "not",
+        "start": 64.672,
+        "end": 64.992
+      },
+      {
+        "text": "fit.",
+        "start": 64.992,
+        "end": 65.169
+      }
+    ]
+  }
+}

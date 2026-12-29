@@ -1,0 +1,16 @@
+{
+  "giro": 2,
+  "voti": {
+    "apertura": {"voto": 4, "perche": "Le dita si muovono dal primo fotogramma e Otto è forte; il corpo di Otto e quello del dormiente però si sovrappongono e riempiono molto il centro."},
+    "chiarezza della catena": {"voto": 4, "perche": "Insetti, corda, paglia, ferro, molle, schiuma e dita si leggono anche senza audio; il sangue che rallenta richiede la voce."},
+    "tensione": {"voto": 4, "perche": "Si passa dal morso alla pelle al sangue; gli insetti di notte sono il colpo più forte, ferro e molle si somigliano."},
+    "bellezza": {"voto": 4, "perche": "Pulito e ordinato; la metà bassa resta vuota perché il letto è basso e il formato è verticale."},
+    "coerenza di stile": {"voto": 5, "perche": "Palette e tratto unici, blu solo sui problemi, stesso letto nello stesso punto in tutto il video."},
+    "sincronizzazione": {"voto": 4, "perche": "Attacchi entro 0,1 s misurati su tempi e fotogrammi; il suono non è stato ascoltato."}
+  },
+  "da_correggere": [
+    "s04, s08, s10, s13: le frecce blu tornano quattro volte, il linguaggio è un po' ripetitivo",
+    "s08 e s09: ferro e molle sono i passaggi meno sorprendenti",
+    "facts.md: fonti lette solo come estratti di ricerca, da riaprire prima di pubblicare"
+  ]
+}

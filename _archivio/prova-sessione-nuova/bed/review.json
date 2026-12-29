@@ -1,0 +1,16 @@
+{
+  "giro": 2,
+  "voti": {
+    "apertura": {"voto": 4, "perche": "Il vuoto sotto la persona si vede dal primo fotogramma e conferma la frase; i tentacoli restano comunque vicini alla testa di chi dorme."},
+    "chiarezza della catena": {"voto": 4, "perche": "Insetti, freddo, corde che cedono e molle si capiscono senza audio; il filo che ascolta (s13) ha bisogno della voce."},
+    "tensione": {"voto": 4, "perche": "Ogni 'but' colpisce in blu sulla parola chiave; i colpi hanno però intensità simile e s12 è più quieto di s04."},
+    "bellezza": {"voto": 4, "perche": "Pulito, centrato, palette costante; nelle scene del futuro lo sfondo è un po' vuoto."},
+    "coerenza di stile": {"voto": 5, "perche": "Stesso tratto, stessa posizione del letto e stessi colori dall'erba al 2050."},
+    "sincronizzazione": {"voto": 4, "perche": "Valutata su tempi e fotogrammi, non ascoltata: le azioni finiscono sulla parola chiave; in s08 la seconda freccia arriva solo su 'heaviest'."}
+  },
+  "da_correggere": [
+    "s13: il legame tra filo d'oro, polso e peso dipende dalla voce",
+    "s11-s14: sfondo del futuro un po' vuoto",
+    "facts.md: fonti lette solo come estratti del motore di ricerca, da aprire prima di pubblicare"
+  ]
+}

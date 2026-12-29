@@ -1,0 +1,13 @@
+{
+  "variant": "awakening",
+  "avoided": [
+    "balcony"
+  ],
+  "enter": {
+    "key": 3.0,
+    "go": 3.7,
+    "iris": 4.2,
+    "gone": 4.6,
+    "end": 4.94
+  }
+}

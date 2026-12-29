@@ -1,0 +1,37 @@
+{
+  "skill_name": "otto-animate",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Monta l'episodio bed.",
+      "expected_output": "video.mp4 1080x1920 a 30 fps",
+      "files": [],
+      "assertions": [
+        "check senza errori",
+        "durata uguale a closing.end ±0,2 s",
+        "composition/check.json esiste"
+      ]
+    },
+    {
+      "id": 2,
+      "prompt": "Ho corretto s04: rifai solo quella scena.",
+      "expected_output": "Solo s04 rigenerata e inserita",
+      "files": [],
+      "assertions": [
+        "render_scene.py bed s04 --splice esce con 0",
+        "il video ha lo stesso numero di fotogrammi di prima"
+      ]
+    },
+    {
+      "id": 3,
+      "prompt": "Monta un episodio senza audio.",
+      "expected_output": "Errore chiaro che rimanda a otto-voice",
+      "files": [],
+      "assertions": [
+        "il comando esce con 1",
+        "il messaggio nomina audio/mix.wav",
+        "nessun video parziale in renders"
+      ]
+    }
+  ]
+}

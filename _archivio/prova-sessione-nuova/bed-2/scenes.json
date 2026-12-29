@@ -1,0 +1,1253 @@
+{
+  "id": "bed",
+  "title": "The Bed That Never Sleeps",
+  "mode": "draft",
+  "future_object": {
+    "name": "The bed of fingers",
+    "description": "A low white ceramic cradle filled with soft white fingers with gold tips. They rise and sink in a slow wave under a sleeper. There is no mattress.",
+    "strange_details": [
+      {
+        "detail": "no mattress: a row of soft fingers holds the sleeper",
+        "explained_by": [
+          "s14"
+        ]
+      },
+      {
+        "detail": "gold tips that feel where the body presses",
+        "explained_by": [
+          "s15"
+        ]
+      },
+      {
+        "detail": "the fingers never stop moving",
+        "explained_by": [
+          "s16"
+        ]
+      }
+    ]
+  },
+  "hook": {
+    "line": "This bed has fingers. All night, they move. You never wake.",
+    "visual": "The bed of fingers already moving in a slow wave under a sleeper at frame one. Otto beside it.",
+    "variant": "auto",
+    "clip": "episodes/bed/hook/hook.html",
+    "start": 0.0,
+    "end": 5.0,
+    "words": [
+      {
+        "text": "This",
+        "start": 0.339,
+        "end": 0.499
+      },
+      {
+        "text": "bed",
+        "start": 0.499,
+        "end": 0.659
+      },
+      {
+        "text": "has",
+        "start": 0.819,
+        "end": 1.059
+      },
+      {
+        "text": "fingers.",
+        "start": 1.059,
+        "end": 1.699
+      },
+      {
+        "text": "All",
+        "start": 1.699,
+        "end": 1.939
+      },
+      {
+        "text": "night,",
+        "start": 1.939,
+        "end": 2.259
+      },
+      {
+        "text": "they",
+        "start": 2.259,
+        "end": 2.499
+      },
+      {
+        "text": "move.",
+        "start": 2.499,
+        "end": 2.899
+      },
+      {
+        "text": "You",
+        "start": 2.899,
+        "end": 3.139
+      },
+      {
+        "text": "never",
+        "start": 3.139,
+        "end": 3.459
+      },
+      {
+        "text": "wake.",
+        "start": 3.459,
+        "end": 3.857
+      }
+    ],
+    "audio": "episodes/bed/audio/assets/voice/hook.wav"
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "template": "object-build",
+      "period": "past",
+      "narration": "On a floor of ash, you lay grass, and sleep.",
+      "key_word": "grass",
+      "visual": "Grey ash spreads on the cave floor, a bed of dry grass lands on it, a person lies down.",
+      "on_screen_text": "200,000 YEARS AGO",
+      "fact_refs": [
+        "F1"
+      ],
+      "sfx": null,
+      "hold": false,
+      "assets": [
+        "episodes/bed/assets/s01.svg"
+      ],
+      "audio": "episodes/bed/audio/assets/voice/s01.wav",
+      "start": 5.0,
+      "end": 8.6,
+      "words": [
+        {
+          "text": "On",
+          "start": 5.18,
+          "end": 5.39
+        },
+        {
+          "text": "a",
+          "start": 5.39,
+          "end": 5.47
+        },
+        {
+          "text": "floor",
+          "start": 5.47,
+          "end": 5.79
+        },
+        {
+          "text": "of",
+          "start": 5.79,
+          "end": 5.95
+        },
+        {
+          "text": "ash,",
+          "start": 5.95,
+          "end": 6.27
+        },
+        {
+          "text": "you",
+          "start": 6.43,
+          "end": 6.59
+        },
+        {
+          "text": "lay",
+          "start": 6.59,
+          "end": 6.91
+        },
+        {
+          "text": "grass,",
+          "start": 6.91,
+          "end": 7.39
+        },
+        {
+          "text": "and",
+          "start": 7.47,
+          "end": 7.79
+        },
+        {
+          "text": "sleep.",
+          "start": 7.79,
+          "end": 8.347
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "template": "problem-hit",
+      "period": "past",
+      "narration": "But the grass crawls. And it bites.",
+      "key_word": "bites",
+      "visual": "Blue insects climb out of the grass and reach the sleeper.",
+      "on_screen_text": null,
+      "fact_refs": [
+        "F2"
+      ],
+      "sfx": "impact-bass-2",
+      "hold": false,
+      "assets": [
+        "episodes/bed/assets/s02.svg"
+      ],
+      "audio": "episodes/bed/audio/assets/voice/s02.wav",
+      "start": 8.6,
+      "end": 11.6,
+      "words": [
+        {
+          "text": "But",
+          "start": 8.781,
+          "end": 8.861
+        },
+        {
+          "text": "the",
+          "start": 9.021,
+          "end": 9.101
+        },
+        {
+          "text": "grass",
+          "start": 9.101,
+          "end": 9.581
+        },
+        {
+          "text": "crawls.",
+          "start": 9.581,
+          "end": 10.141
+        },
+        {
+          "text": "And",
+          "start": 10.141,
+          "end": 10.381
+        },
+        {
+          "text": "it",
+          "start": 10.381,
+          "end": 10.621
+        },
+        {
+          "text": "bites.",
+          "start": 10.621,
+          "end": 11.325
+        }
+      ]
+    },
+    {
+      "id": "s03",
+      "template": "fix-snap",
+      "period": "past",
+      "narration": "So you weave a bed of cord, on legs.",
+      "key_word": "legs",
+      "visual": "Cord is woven under the sleeper, then four carved wooden legs grow and lift the bed away from the insects.",
+      "on_screen_text": "3000 BC",
+      "fact_refs": [
+        "F3"
+      ],
+      "sfx": "impact-bass-1",
+      "hold": false,
+      "assets": [
+        "episodes/bed/assets/s03.svg"
+      ],
+      "audio": "episodes/bed/audio/assets/voice/s03.wav",
+      "start": 11.6,
+      "end": 14.6,
+      "words": [
+        {
+          "text": "So",
+          "start": 11.77,
+          "end": 11.93
+        },
+        {
+          "text": "you",
+          "start": 11.93,
+          "end": 12.01
+        },
+        {
+          "text": "weave",
+          "start": 12.01,
+          "end": 12.33
+        },
+        {
+          "text": "a",
+          "start": 12.33,
+          "end": 12.41
+        },
+        {
+          "text": "bed",
+          "start": 12.41,
+          "end": 12.57
+        },
+        {
+          "text": "of",
+          "start": 12.65,
+          "end": 12.81
+        },
+        {
+          "text": "cord,",
+          "start": 12.81,
+          "end": 13.37
+        },
+        {
+          "text": "on",
+          "start": 13.37,
+          "end": 13.61
+        },
+        {
+          "text": "legs.",
+          "start": 13.61,
+          "end": 14.333
+        }
+      ]
+    },
+    {
+      "id": "s04",
+      "template": "problem-hit",
+      "period": "past",
+      "narration": "But cord prints its pattern in your skin.",
+      "key_word": "pattern",
+      "visual": "A blue net spreads over the sleeper's body from the woven cord below.",
+      "on_screen_text": null,
+      "fact_refs": [
+        "F3"
+      ],
+      "sfx": "whoosh-short",
+      "hold": false,
+      "assets": [
+        "episodes/bed/assets/s04.svg"
+      ],
+      "audio": "episodes/bed/audio/assets/voice/s04.wav",
+      "start": 14.6,
+      "end": 17.8,
+      "words": [
+        {
+          "text": "But",
+          "start": 14.783,
+          "end": 14.863
+        },
+        {
+          "text": "cord",
+          "start": 14.943,
+          "end": 15.263
+        },
+        {
+          "text": "prints",
+          "start": 15.423,
+          "end": 15.823
+        },
+        {
+          "text": "its",
+          "start": 15.823,
+          "end": 16.063
+        },
+        {
+          "text": "pattern",
+          "start": 16.063,
+          "end": 16.543
+        },
+        {
+          "text": "in",
+          "start": 16.543,
+          "end": 16.703
+        },
+        {
+          "text": "your",
+          "start": 16.703,
+          "end": 16.943
+        },
+        {
+          "text": "skin.",
+          "start": 16.943,
+          "end": 17.555
+        }
+      ]
+    },
+    {
+      "id": "s05",
+      "template": "object-build",
+      "period": "past",
+      "narration": "So you stuff a sack with straw.",
+      "key_word": "sack",
+      "visual": "A plank bed, then a cloth sack, then straw falling in until the sack swells.",
+      "on_screen_text": null,
+      "fact_refs": [
+        "F4"
+      ],
+      "sfx": "pop",
+      "hold": false,
+      "assets": [
+        "episodes/bed/assets/s05.svg"
+      ],
+      "audio": "episodes/bed/audio/assets/voice/s05.wav",
+      "start": 17.8,
+      "end": 20.6333,
+      "words": [
+        {
+          "text": "So",
+          "start": 18.055,
+          "end": 18.229
+        },
+        {
+          "text": "you",
+          "start": 18.229,
+          "end": 18.389
+        },
+        {
+          "text": "stuff",
+          "start": 18.389,
+          "end": 18.789
+        },
+        {
+          "text": "a",
+          "start": 18.789,
+          "end": 18.949
+        },
+        {
+          "text": "sack",
+          "start": 18.949,
+          "end": 19.349
+        },
+        {
+          "text": "with",
+          "start": 19.349,
+          "end": 19.589
+        },
+        {
+          "text": "straw.",
+          "start": 19.589,
+          "end": 20.309
+        }
+      ]
+    },
+    {
+      "id": "s06",
+      "template": "problem-hit",
+      "period": "past",
+      "narration": "But sacks have seams. Wood has cracks. The biters move in.",
+      "key_word": "biters",
+      "visual": "Night. Blue insects come out of the seams, then out of the cracks, then climb toward the sleeper.",
+      "on_screen_text": null,
+      "fact_refs": [
+        "F5"
+      ],
+      "sfx": "whoosh",
+      "hold": false,
+      "assets": [
+        "episodes/bed/assets/s06.svg"
+      ],
+      "audio": "episodes/bed/audio/assets/voice/s06.wav",
+      "start": 20.6333,
+      "end": 25.1,
+      "words": [
+        {
+          "text": "But",
+          "start": 20.738,
+          "end": 20.858
+        },
+        {
+          "text": "sacks",
+          "start": 20.938,
+          "end": 21.418
+        },
+        {
+          "text": "have",
+          "start": 21.418,
+          "end": 21.578
+        },
+        {
+          "text": "seams.",
+          "start": 21.578,
+          "end": 22.218
+        },
+        {
+          "text": "Wood",
+          "start": 22.218,
+          "end": 22.538
+        },
+        {
+          "text": "has",
+          "start": 22.538,
+          "end": 22.779
+        },
+        {
+          "text": "cracks.",
+          "start": 22.779,
+          "end": 23.338
+        },
+        {
+          "text": "The",
+          "start": 23.338,
+          "end": 23.498
+        },
+        {
+          "text": "biters",
+          "start": 23.498,
+          "end": 24.139
+        },
+        {
+          "text": "move",
+          "start": 24.218,
+          "end": 24.698
+        },
+        {
+          "text": "in.",
+          "start": 24.698,
+          "end": 24.834
+        }
+      ]
+    },
+    {
+      "id": "s07",
+      "template": "fix-snap",
+      "period": "past",
+      "narration": "So you forge it in iron. Nowhere to hide.",
+      "key_word": "iron",
+      "visual": "The wooden bed falls away, an iron bedstead rises around the mattress, the insects drop off.",
+      "on_screen_text": "1800s",
+      "fact_refs": [
+        "F6"
+      ],
+      "sfx": "impact-bass-1",
+      "hold": false,
+      "assets": [
+        "episodes/bed/assets/s07.svg"
+      ],
+      "audio": "episodes/bed/audio/assets/voice/s07.wav",
+      "start": 25.1,
+      "end": 28.3333,
+      "words": [
+        {
+          "text": "So",
+          "start": 25.279,
+          "end": 25.439
+        },
+        {
+          "text": "you",
+          "start": 25.439,
+          "end": 25.599
+        },
+        {
+          "text": "forge",
+          "start": 25.599,
+          "end": 25.999
+        },
+        {
+          "text": "it",
+          "start": 25.999,
+          "end": 26.159
+        },
+        {
+          "text": "in",
+          "start": 26.159,
+          "end": 26.319
+        },
+        {
+          "text": "iron.",
+          "start": 26.319,
+          "end": 26.719
+        },
+        {
+          "text": "Nowhere",
+          "start": 26.879,
+          "end": 27.359
+        },
+        {
+          "text": "to",
+          "start": 27.359,
+          "end": 27.599
+        },
+        {
+          "text": "hide.",
+          "start": 27.599,
+          "end": 28.066
+        }
+      ]
+    },
+    {
+      "id": "s08",
+      "template": "problem-hit",
+      "period": "past",
+      "narration": "But iron will not bend.",
+      "key_word": "bend",
+      "visual": "The rigid iron base turns blue and pushes up into heel, hip and shoulder.",
+      "on_screen_text": null,
+      "fact_refs": [
+        "F6"
+      ],
+      "sfx": "impact-bass-2",
+      "hold": false,
+      "assets": [
+        "episodes/bed/assets/s08.svg"
+      ],
+      "audio": "episodes/bed/audio/assets/voice/s08.wav",
+      "start": 28.3333,
+      "end": 30.7667,
+      "words": [
+        {
+          "text": "But",
+          "start": 28.446,
+          "end": 28.717
+        },
+        {
+          "text": "iron",
+          "start": 28.717,
+          "end": 29.277
+        },
+        {
+          "text": "will",
+          "start": 29.277,
+          "end": 29.597
+        },
+        {
+          "text": "not",
+          "start": 29.597,
+          "end": 29.917
+        },
+        {
+          "text": "bend.",
+          "start": 29.917,
+          "end": 30.522
+        }
+      ]
+    },
+    {
+      "id": "s09",
+      "template": "fix-snap",
+      "period": "past",
+      "narration": "So you coil it into springs.",
+      "key_word": "coil",
+      "visual": "The flat iron base becomes a row of steel springs that lifts the sleeper.",
+      "on_screen_text": "1871",
+      "fact_refs": [
+        "F7"
+      ],
+      "sfx": "ping",
+      "hold": false,
+      "assets": [
+        "episodes/bed/assets/s09.svg"
+      ],
+      "audio": "episodes/bed/audio/assets/voice/s09.wav",
+      "start": 30.7667,
+      "end": 33.3333,
+      "words": [
+        {
+          "text": "So",
+          "start": 31.022,
+          "end": 31.197
+        },
+        {
+          "text": "you",
+          "start": 31.197,
+          "end": 31.357
+        },
+        {
+          "text": "coil",
+          "start": 31.357,
+          "end": 31.757
+        },
+        {
+          "text": "it",
+          "start": 31.757,
+          "end": 31.917
+        },
+        {
+          "text": "into",
+          "start": 31.917,
+          "end": 32.237
+        },
+        {
+          "text": "springs.",
+          "start": 32.237,
+          "end": 33.037
+        }
+      ]
+    },
+    {
+      "id": "s10",
+      "template": "cutaway",
+      "period": "past",
+      "narration": "But springs push hardest where you are heaviest.",
+      "key_word": "hardest",
+      "visual": "Mattress opened: the springs under hip and shoulder are crushed, turn blue and push back.",
+      "on_screen_text": null,
+      "fact_refs": [
+        "F8"
+      ],
+      "sfx": null,
+      "hold": false,
+      "assets": [
+        "episodes/bed/assets/s10.svg"
+      ],
+      "audio": "episodes/bed/audio/assets/voice/s10.wav",
+      "start": 33.3333,
+      "end": 36.7667,
+      "words": [
+        {
+          "text": "But",
+          "start": 33.528,
+          "end": 33.608
+        },
+        {
+          "text": "springs",
+          "start": 33.768,
+          "end": 34.328
+        },
+        {
+          "text": "push",
+          "start": 34.328,
+          "end": 34.648
+        },
+        {
+          "text": "hardest",
+          "start": 34.648,
+          "end": 35.208
+        },
+        {
+          "text": "where",
+          "start": 35.208,
+          "end": 35.448
+        },
+        {
+          "text": "you",
+          "start": 35.448,
+          "end": 35.608
+        },
+        {
+          "text": "are",
+          "start": 35.608,
+          "end": 35.768
+        },
+        {
+          "text": "heaviest.",
+          "start": 35.768,
+          "end": 36.508
+        }
+      ]
+    },
+    {
+      "id": "s11",
+      "template": "fix-snap",
+      "period": "past",
+      "narration": "So you pour foam, and it takes your shape.",
+      "key_word": "pour",
+      "visual": "Foam fills the mattress, then its top follows the outline of the body as the sleeper sinks in.",
+      "on_screen_text": "1966",
+      "fact_refs": [
+        "F9"
+      ],
+      "sfx": "whoosh-short",
+      "hold": false,
+      "assets": [
+        "episodes/bed/assets/s11.svg"
+      ],
+      "audio": "episodes/bed/audio/assets/voice/s11.wav",
+      "start": 36.7667,
+      "end": 39.9667,
+      "words": [
+        {
+          "text": "So",
+          "start": 37.008,
+          "end": 37.179
+        },
+        {
+          "text": "you",
+          "start": 37.179,
+          "end": 37.339
+        },
+        {
+          "text": "pour",
+          "start": 37.339,
+          "end": 37.579
+        },
+        {
+          "text": "foam,",
+          "start": 37.739,
+          "end": 38.059
+        },
+        {
+          "text": "and",
+          "start": 38.139,
+          "end": 38.299
+        },
+        {
+          "text": "it",
+          "start": 38.299,
+          "end": 38.539
+        },
+        {
+          "text": "takes",
+          "start": 38.539,
+          "end": 38.859
+        },
+        {
+          "text": "your",
+          "start": 38.859,
+          "end": 39.099
+        },
+        {
+          "text": "shape.",
+          "start": 39.099,
+          "end": 39.711
+        }
+      ]
+    },
+    {
+      "id": "s12",
+      "template": "time-jump",
+      "period": "present",
+      "narration": "This is the bed you know.",
+      "key_word": "know",
+      "visual": "The same foam bed stays still while the 1960s room becomes a bedroom of today.",
+      "on_screen_text": "TODAY",
+      "fact_refs": [
+        "F9"
+      ],
+      "sfx": null,
+      "hold": false,
+      "assets": [
+        "episodes/bed/assets/s12.svg"
+      ],
+      "audio": "episodes/bed/audio/assets/voice/s12.wav",
+      "start": 39.9667,
+      "end": 42.2333,
+      "words": [
+        {
+          "text": "This",
+          "start": 40.121,
+          "end": 40.361
+        },
+        {
+          "text": "is",
+          "start": 40.361,
+          "end": 40.601
+        },
+        {
+          "text": "the",
+          "start": 40.601,
+          "end": 40.841
+        },
+        {
+          "text": "bed",
+          "start": 40.841,
+          "end": 41.081
+        },
+        {
+          "text": "you",
+          "start": 41.321,
+          "end": 41.561
+        },
+        {
+          "text": "know.",
+          "start": 41.561,
+          "end": 41.961
+        }
+      ]
+    },
+    {
+      "id": "s13",
+      "template": "problem-hit",
+      "period": "present",
+      "narration": "But foam never lets go. Under your hip, the blood slows.",
+      "key_word": "slows",
+      "visual": "A warm line of blood runs through the body; at the hip a blue pressure pinches it.",
+      "on_screen_text": null,
+      "fact_refs": [
+        "F10"
+      ],
+      "sfx": "impact-bass-2",
+      "hold": false,
+      "assets": [
+        "episodes/bed/assets/s13.svg"
+      ],
+      "audio": "episodes/bed/audio/assets/voice/s13.wav",
+      "start": 42.2333,
+      "end": 46.8333,
+      "words": [
+        {
+          "text": "But",
+          "start": 42.342,
+          "end": 42.543
+        },
+        {
+          "text": "foam",
+          "start": 42.543,
+          "end": 42.943
+        },
+        {
+          "text": "never",
+          "start": 42.943,
+          "end": 43.263
+        },
+        {
+          "text": "lets",
+          "start": 43.263,
+          "end": 43.583
+        },
+        {
+          "text": "go.",
+          "start": 43.583,
+          "end": 44.143
+        },
+        {
+          "text": "Under",
+          "start": 44.143,
+          "end": 44.383
+        },
+        {
+          "text": "your",
+          "start": 44.383,
+          "end": 44.623
+        },
+        {
+          "text": "hip,",
+          "start": 44.623,
+          "end": 44.943
+        },
+        {
+          "text": "the",
+          "start": 45.023,
+          "end": 45.183
+        },
+        {
+          "text": "blood",
+          "start": 45.183,
+          "end": 45.583
+        },
+        {
+          "text": "slows.",
+          "start": 45.583,
+          "end": 46.338
+        }
+      ]
+    },
+    {
+      "id": "s14",
+      "template": "future-2050",
+      "period": "future",
+      "narration": "So the next bed, the one not built yet, splits into fingers.",
+      "key_word": "splits",
+      "visual": "The foam block separates into a row of soft white fingers with gold tips; the old frame becomes a low white cradle.",
+      "on_screen_text": "IMAGINED",
+      "fact_refs": [
+        "F12"
+      ],
+      "sfx": "sparkle",
+      "hold": false,
+      "assets": [
+        "episodes/bed/assets/s14.svg"
+      ],
+      "audio": "episodes/bed/audio/assets/voice/s14.wav",
+      "start": 46.8333,
+      "end": 51.1333,
+      "words": [
+        {
+          "text": "So",
+          "start": 46.988,
+          "end": 47.228
+        },
+        {
+          "text": "the",
+          "start": 47.228,
+          "end": 47.308
+        },
+        {
+          "text": "next",
+          "start": 47.308,
+          "end": 47.548
+        },
+        {
+          "text": "bed,",
+          "start": 47.548,
+          "end": 48.028
+        },
+        {
+          "text": "the",
+          "start": 48.028,
+          "end": 48.188
+        },
+        {
+          "text": "one",
+          "start": 48.188,
+          "end": 48.428
+        },
+        {
+          "text": "not",
+          "start": 48.428,
+          "end": 48.588
+        },
+        {
+          "text": "built",
+          "start": 48.588,
+          "end": 48.908
+        },
+        {
+          "text": "yet,",
+          "start": 48.908,
+          "end": 49.388
+        },
+        {
+          "text": "splits",
+          "start": 49.388,
+          "end": 49.948
+        },
+        {
+          "text": "into",
+          "start": 49.948,
+          "end": 50.188
+        },
+        {
+          "text": "fingers.",
+          "start": 50.188,
+          "end": 50.866
+        }
+      ]
+    },
+    {
+      "id": "s15",
+      "template": "problem-hit",
+      "period": "future",
+      "narration": "They can feel where you hurt. But they hold still.",
+      "key_word": "still",
+      "visual": "Gold tips light up under the hip, but the fingers do not move and the blue pressure stays.",
+      "on_screen_text": null,
+      "fact_refs": [
+        "F12"
+      ],
+      "sfx": null,
+      "hold": false,
+      "assets": [
+        "episodes/bed/assets/s15.svg"
+      ],
+      "audio": "episodes/bed/audio/assets/voice/s15.wav",
+      "start": 51.1333,
+      "end": 54.6667,
+      "words": [
+        {
+          "text": "They",
+          "start": 51.246,
+          "end": 51.48
+        },
+        {
+          "text": "can",
+          "start": 51.48,
+          "end": 51.64
+        },
+        {
+          "text": "feel",
+          "start": 51.64,
+          "end": 51.88
+        },
+        {
+          "text": "where",
+          "start": 51.88,
+          "end": 52.12
+        },
+        {
+          "text": "you",
+          "start": 52.12,
+          "end": 52.36
+        },
+        {
+          "text": "hurt.",
+          "start": 52.36,
+          "end": 52.92
+        },
+        {
+          "text": "But",
+          "start": 52.92,
+          "end": 53.08
+        },
+        {
+          "text": "they",
+          "start": 53.08,
+          "end": 53.32
+        },
+        {
+          "text": "hold",
+          "start": 53.32,
+          "end": 53.72
+        },
+        {
+          "text": "still.",
+          "start": 53.72,
+          "end": 54.394
+        }
+      ]
+    },
+    {
+      "id": "s16",
+      "template": "future-2050",
+      "period": "future",
+      "narration": "So they take turns. One lets go as another rises.",
+      "key_word": "rises",
+      "visual": "The fingers begin to rise and sink in a slow wave; the blue disappears.",
+      "on_screen_text": "2050",
+      "fact_refs": [
+        "F11",
+        "F12"
+      ],
+      "sfx": "chime",
+      "hold": false,
+      "assets": [
+        "episodes/bed/assets/s16.svg"
+      ],
+      "audio": "episodes/bed/audio/assets/voice/s16.wav",
+      "start": 54.6667,
+      "end": 58.9333,
+      "words": [
+        {
+          "text": "So",
+          "start": 54.774,
+          "end": 55.053
+        },
+        {
+          "text": "they",
+          "start": 55.053,
+          "end": 55.213
+        },
+        {
+          "text": "take",
+          "start": 55.213,
+          "end": 55.533
+        },
+        {
+          "text": "turns.",
+          "start": 55.533,
+          "end": 56.173
+        },
+        {
+          "text": "One",
+          "start": 56.173,
+          "end": 56.333
+        },
+        {
+          "text": "lets",
+          "start": 56.493,
+          "end": 56.813
+        },
+        {
+          "text": "go",
+          "start": 56.813,
+          "end": 56.973
+        },
+        {
+          "text": "as",
+          "start": 57.053,
+          "end": 57.293
+        },
+        {
+          "text": "another",
+          "start": 57.293,
+          "end": 57.853
+        },
+        {
+          "text": "rises.",
+          "start": 57.853,
+          "end": 58.467
+        }
+      ]
+    }
+  ],
+  "closing": {
+    "line": "Every night, you turned in your sleep, looking for this bed. Now the bed turns for you. It never sleeps.",
+    "visual": "Back in the museum: the bed of fingers still moving, Otto beside it. The camera returns to the first frame.",
+    "template": "end-loop",
+    "assets": [
+      "episodes/bed/assets/object-2050.svg"
+    ],
+    "audio": "episodes/bed/audio/assets/voice/closing.wav",
+    "start": 58.9333,
+    "end": 67.0667,
+    "words": [
+      {
+        "text": "Every",
+        "start": 59.094,
+        "end": 59.414
+      },
+      {
+        "text": "night,",
+        "start": 59.414,
+        "end": 59.654
+      },
+      {
+        "text": "you",
+        "start": 59.654,
+        "end": 59.894
+      },
+      {
+        "text": "turned",
+        "start": 59.894,
+        "end": 60.214
+      },
+      {
+        "text": "in",
+        "start": 60.214,
+        "end": 60.374
+      },
+      {
+        "text": "your",
+        "start": 60.374,
+        "end": 60.534
+      },
+      {
+        "text": "sleep,",
+        "start": 60.534,
+        "end": 60.854
+      },
+      {
+        "text": "looking",
+        "start": 61.014,
+        "end": 61.334
+      },
+      {
+        "text": "for",
+        "start": 61.334,
+        "end": 61.574
+      },
+      {
+        "text": "this",
+        "start": 61.574,
+        "end": 61.814
+      },
+      {
+        "text": "bed.",
+        "start": 61.814,
+        "end": 62.454
+      },
+      {
+        "text": "Now",
+        "start": 62.454,
+        "end": 62.774
+      },
+      {
+        "text": "the",
+        "start": 62.774,
+        "end": 62.934
+      },
+      {
+        "text": "bed",
+        "start": 62.934,
+        "end": 63.174
+      },
+      {
+        "text": "turns",
+        "start": 63.334,
+        "end": 63.734
+      },
+      {
+        "text": "for",
+        "start": 63.734,
+        "end": 63.894
+      },
+      {
+        "text": "you.",
+        "start": 63.894,
+        "end": 64.294
+      },
+      {
+        "text": "It",
+        "start": 64.294,
+        "end": 64.534
+      },
+      {
+        "text": "never",
+        "start": 64.534,
+        "end": 64.854
+      },
+      {
+        "text": "sleeps.",
+        "start": 64.854,
+        "end": 65.479
+      }
+    ]
+  }
+}

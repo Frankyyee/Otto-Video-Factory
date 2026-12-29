@@ -1,0 +1,47 @@
+{
+ "name": "altar",
+ "description": "Frontale: Otto dietro l'oggetto, come davanti a un altare. Avvicinamento lento.",
+ "otto": {
+  "x": 540,
+  "y": 985,
+  "s": 0.64
+ },
+ "object": {
+  "x": 540,
+  "y": 1262,
+  "s": 0.92
+ },
+ "front": "object",
+ "cam": [
+  [
+   0,
+   1.0,
+   540,
+   800
+  ],
+  [
+   3.0,
+   1.09,
+   540,
+   830
+  ]
+ ],
+ "hero": [
+  1.0,
+  540,
+  820
+ ],
+ "dais": 1,
+ "tall": {
+  "object": {
+   "x": 540,
+   "y": 1232,
+   "s": 0.55
+  },
+  "otto": {
+   "x": 540,
+   "y": 975,
+   "s": 0.7
+  }
+ }
+}
