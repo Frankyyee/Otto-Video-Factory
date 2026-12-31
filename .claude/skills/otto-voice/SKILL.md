@@ -14,7 +14,7 @@ Trasforma lo script in una colonna sonora finita. Fissa i tempi di tutto il vide
 **Non usarla** per cambiare le parole (è `otto-director`) o la posizione dei sottotitoli (è `otto-animate`).
 
 ## File in ingresso
-`episodes/<id>/scenes.json` completo di testi, `config.json` (voce, velocità, limiti), `library/index.json` ed `library/sfx/`.
+`episodes/<id>/scenes.json` completo di testi, `film/sounds.json` se esiste, `config.json` (voce, velocità, limiti), `library/index.json` ed `library/sfx/`.
 
 ## Procedura
 Dalla cartella principale:
@@ -24,7 +24,7 @@ Dalla cartella principale:
 2. **Tempi:** `python3 .claude/skills/otto-voice/scripts/apply_timing.py <id>`
    Scrive in `scenes.json` inizio, fine, parole e file di ogni scena.
 3. **Mix:** `python3 .claude/skills/otto-voice/scripts/mix_audio.py <id>`
-   Crea `audio/mix.wav`: voce, stanza, musica abbassata sotto la voce, un effetto per scena sulla parola chiave.
+   Crea `audio/mix.wav`: voce, stanza, musica abbassata sotto la voce, più effetti per scena, scritti in `film/sounds.json` e agganciati alle parole come le immagini. Senza quel file, un effetto per scena sulla parola chiave.
 4. **Controllo:** `python3 .claude/skills/otto-voice/scripts/check_audio.py <id>`
 5. Se `build_audio.py` chiede di aggiungere o togliere parole, fermati e passa il numero a `otto-director`. Non toccare tu il testo.
 
@@ -33,7 +33,14 @@ Dalla cartella principale:
 - **Spazio:** nel museo la voce ha un riverbero lungo; dentro l'oggetto è asciutta e vicina; nel futuro si riapre.
 - **Pause:** 0,6 s prima del futuro e prima della chiusura. In quei punti anche la musica quasi si ferma.
 - **Musica:** generata da `mix_audio.py`, quindi senza licenze. Cambia tonalità per episodio e diventa maggiore quando inizia il futuro.
-- **Effetti:** solo quelli in `library/index.json` con licenza annotata.
+- **Effetti:** quelli in `library/index.json` con licenza annotata, più sette costruiti da noi, senza licenze: `ticks` (pezzi che si agganciano), `pour` (liquido), `air`, `shimmer` (luce), `hum` (oggetto sospeso), `sink` (peso che affonda), `cloth` (stoffa).
+
+## I suoni di scena
+`episodes/<id>/film/sounds.json`, un elenco così:
+```json
+[{"at": "s05.columns-0.9", "sfx": "ticks", "seconds": 1.3, "db": -17}]
+```
+`at` accetta `s05`, `s05:end`, `s05.columns`, `closing.you#2` (seconda volta che la parola compare), con `+` o `-` secondi. Ogni azione visibile importante ha il suo suono; ogni suono ha qualcosa da mostrare. Impatti a -13/-17 dB, aria e stoffa a -20/-27. Se due suoni forti cadono insieme, uno si toglie.
 
 ## File in uscita
 `audio/audio_request.json`, `audio/audio_meta.json`, `audio/assets/voice/*.wav`, `audio/mix.wav`, `audio/mix.json`. In `scenes.json`: solo `start`, `end`, `words`, `audio`.
@@ -45,7 +52,7 @@ Dalla cartella principale:
 - Tu misuri il suono, non lo ascolti: dillo quando consegni e invita l'utente ad ascoltare almeno apertura e chiusura.
 
 ## Modalità final
-Spenta finché l'utente non approva un preventivo complessivo. Vedi `references/voce-final.md` prima di attivarla.
+Spenta finché l'utente non approva un preventivo complessivo. Vedi `references/voce-final.md` prima di attivarla. La voce a pagamento entra con `import_voice.py`, che non spende: misura i tempi delle parole in locale e rifiuta le righe che non corrispondono al copione.
 
 ## Errori frequenti
 

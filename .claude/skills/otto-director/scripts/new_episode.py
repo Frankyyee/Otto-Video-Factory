@@ -23,7 +23,8 @@ def run():
     made = []
     for name in ("story.md", "facts.md", "script.md"):
         if not (d / name).exists():
-            text = (HERE.parents[1] / "assets" / name).read_text("utf8").replace("{{TOPIC}}", a.topic)
+            owner = "otto-director" if name == "script.md" else "otto-story"
+            text = (HERE.parents[2] / owner / "assets" / name).read_text("utf8").replace("{{TOPIC}}", a.topic)
             (d / name).write_text(text, "utf8")
             made.append(name)
     print(f"Episodio pronto: {o.rel(d)}" + (f" (creati {', '.join(made)})" if made else " (già presente, nulla cambiato)"))

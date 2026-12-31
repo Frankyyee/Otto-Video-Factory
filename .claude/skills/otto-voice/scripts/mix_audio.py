@@ -7,6 +7,7 @@ non costa nulla, non ha problemi di licenza e cambia tonalità per episodio.
 import argparse
 import hashlib
 import json
+import re
 import sys
 from pathlib import Path
 
@@ -93,6 +94,25 @@ def music(total, sc, seed):
             note(root * 2 ** (13 / 12) * 2, a, b - 0.2, 0.10, 0.5, att=0.9, rel=0.8)
         if kind == "future":
             note(root * 8 * 2 ** (7 / 12), a, b, 0.035, 0.2, pan=0.7, att=2.4)
+    # Battito: note pizzicate su un passo costante. Più fitte nei problemi, più alte nel futuro, assenti nel museo.
+    step = 60 / 96 / 2
+    for i in range(int(total / step)):
+        a = i * step
+        u = next(((x, y) for x, y, _ in units if y["start"] <= a < y["end"]), None)
+        if not u or u[0] in ("hook", "closing"):
+            continue
+        fut = u[1]["period"] == "future"
+        ch = chords["future" if fut else "present"]
+        if i % 4 in ((0, 3) if u[1]["template"] != "problem-hit" else (0, 1, 2, 3)):
+            f0 = root * (8 if fut else 4) * 2 ** (ch[(i * 3 + i // 8) % len(ch)] / 12)
+            m = min(int(0.5 * SR), n - int(a * SR)); q = np.arange(m) / SR; j = int(a * SR)
+            x = (np.sin(2 * np.pi * f0 * q) + 0.3 * np.sin(4 * np.pi * f0 * q) * np.exp(-q * 9)) * np.exp(-q * 8) * np.clip(q / 0.004, 0, 1) * (0.30 if i % 4 == 0 else 0.18)
+            p = 0.5 * np.sin(i * 1.3)
+            L[j: j + m] += x * (1 - max(0, p)); R[j: j + m] += x * (1 + min(0, p))
+        if i % 8 == 0:
+            m = min(int(0.35 * SR), n - int(a * SR)); q = np.arange(m) / SR; j = int(a * SR)
+            x = np.sin(2 * np.pi * (48 * q + 1.6 * (1 - np.exp(-q * 30)))) * np.exp(-q * 11) * 0.55
+            L[j: j + m] += x; R[j: j + m] += x
     g = np.ones(n)
     for cut in (first_future, sc["closing"]["start"]):
         g *= 1 - 0.85 * np.exp(-(((t - (cut - 0.35)) / 0.45) ** 2))  # quasi silenzio prima delle rivelazioni
@@ -125,6 +145,76 @@ def place_sfx(name, at, total):
     a, b = max(0, i), min(len(out), i + len(x))
     out[a:b] = x[a - i: b - i]
     return out
+
+
+def synth(name, sec, rng):
+    """Suoni di scena costruiti qui, senza licenze. La durata segue l'azione sullo schermo."""
+    n = int(sec * SR)
+    t = np.arange(n) / SR
+    k = t / sec
+    noise = lambda dark: (lambda x: x / (np.abs(x).max() + 1e-9))(smooth(rng.standard_normal(n), dark))
+    if name == "ticks":  # tante colonnine che si agganciano una dopo l'altra, dal grave all'acuto
+        x = np.zeros(n)
+        for i in range(30):
+            a = int((i / 30 * 0.92 + rng.uniform(-0.006, 0.006)) * n)
+            m = min(int(0.09 * SR), n - max(a, 0))
+            q = np.arange(m) / SR
+            f = 520 * 2 ** (i / 30 * 1.1) * rng.uniform(0.985, 1.015)
+            x[max(a, 0): max(a, 0) + m] += (np.sin(2 * np.pi * f * q) + 0.35 * np.sin(2 * np.pi * f * 2.76 * q)) * np.exp(-q * 62) * (0.7 + 0.3 * rng.random())
+    elif name == "pour":  # liquido denso
+        x = noise(0.0011) * (0.55 + 0.45 * smooth(np.abs(noise(0.03)), 0.05) / 0.4) * np.sin(np.pi * k) ** 0.5
+        for _ in range(int(sec * 9)):
+            a = rng.integers(0, max(1, n - 6000)); q = np.arange(5000) / SR
+            x[a: a + 5000] += 0.30 * np.sin(2 * np.pi * (190 + 1500 * q + 90 * rng.random()) * q) * np.exp(-q * 42)
+    elif name == "air":  # aria fresca che sale
+        x = (noise(0.00025) - noise(0.0016) * 0.4) * np.sin(np.pi * k ** 0.7) ** 1.4 * (0.75 + 0.25 * np.sin(2 * np.pi * 1.3 * t))
+    elif name == "shimmer":  # luce che si accende
+        x = sum(np.sin(2 * np.pi * f * t + i) * np.exp(-np.maximum(0, t - 0.07 * i) * (3.2 / sec)) * (t > 0.07 * i) * np.clip((t - 0.07 * i) / 0.03, 0, 1) / (1 + 0.5 * i) for i, f in enumerate((880, 1318.5, 1760, 2637, 3520)))
+        x = x * np.clip((sec - t) / 0.4, 0, 1)
+    elif name == "hum":  # campo che tiene sospeso l'oggetto
+        x = (np.sin(2 * np.pi * 82.4 * t) + 0.5 * np.sin(2 * np.pi * 123.6 * t + np.sin(2 * np.pi * 0.7 * t)) + 0.25 * np.sin(2 * np.pi * 247.2 * t)) * np.sin(np.pi * k) ** 0.6
+    elif name == "sink":  # peso che affonda: nota che scende
+        x = np.sin(2 * np.pi * (70 * t + 55 * sec * (1 - np.exp(-3 * k)) / 3)) * np.exp(-2.5 * k) * np.clip(t / 0.01, 0, 1)
+    elif name == "cloth":  # stoffa che scivola
+        x = noise(0.0004) * (0.4 + 0.6 * np.abs(noise(0.045)) / 0.6) * np.sin(np.pi * k ** 0.8)
+    else:
+        return None
+    return x / (np.abs(x).max() + 1e-9)
+
+
+SYNTH = ("ticks", "pour", "air", "shimmer", "hum", "sink", "cloth")
+
+
+def moment(sc, where):
+    """"s05.columns-0.1", "s05", "s05:end+0.2", "closing.you#2": lo stesso appiglio usato dalle immagini."""
+    m = re.fullmatch(r"(hook|closing|s\d+)(:end|\.([\w'’]+)(?:#(\d))?)?([+-][\d.]+)?", where)
+    if not m:
+        raise o.OttoError(f"sounds.json: non capisco il momento '{where}'. Esempi: s05.columns-0.1, s05:end, closing.you#2")
+    u = next(u for uid, u, _ in o.units(sc) if uid == m[1])
+    t = u["end"] if m[2] == ":end" else u["start"]
+    if m[3]:
+        hits = [w["start"] for w in u["words"] if o.norm(w["text"]) == o.norm(m[3])]
+        if len(hits) < int(m[4] or 1):
+            raise o.OttoError(f"sounds.json: la parola '{m[3]}' non è in {m[1]}.")
+        t = hits[int(m[4] or 1) - 1]
+    return t + float(m[5] or 0)
+
+
+def cues(sc, path, total, rng):
+    """film/sounds.json: più suoni per scena, ognuno legato a una parola come l'azione che accompagna."""
+    out, used = np.zeros(int(total * SR)), []
+    for q in json.loads(path.read_text("utf8")):
+        at, name = moment(sc, q["at"]), q["sfx"]
+        if name in SYNTH:
+            x = synth(name, q.get("seconds", 1.0), rng)
+            f = int(0.012 * SR); x[:f] *= np.linspace(0, 1, f); x[-f:] *= np.linspace(1, 0, f)
+            i = max(0, int(at * SR)); x = x[: len(out) - i]
+            y = np.zeros(len(out)); y[i: i + len(x)] = x
+        else:
+            y = place_sfx(name, at, total)[: len(out)]
+        out[: len(y)] += y * db(q.get("db", -18))
+        used.append({"at": round(at, 3), "sfx": name})
+    return out, used
 
 
 def key_time(u):
@@ -171,7 +261,11 @@ def run():
     fx = np.zeros(n)
     used = []
     enter = sc["hook"]["end"] - 0.55
-    for uid, u, _ in o.units(sc):
+    film = d.parent / "film/sounds.json"
+    if film.is_file():
+        fx, used = cues(sc, film, total, rng)
+        fx = fx[:n]
+    for uid, u, _ in [] if film.is_file() else o.units(sc):
         name = "whoosh-cinematic" if uid == "hook" else u.get("sfx")
         if name:
             at = enter if uid == "hook" else key_time(u)

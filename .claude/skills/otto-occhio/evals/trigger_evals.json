@@ -1,0 +1,42 @@
+[
+  {
+    "query": "Guarda questa immagine di Otto, è abbastanza bella?",
+    "should_trigger": true
+  },
+  {
+    "query": "Approveresti la storia di bed-2150?",
+    "should_trigger": true
+  },
+  {
+    "query": "Questi fotogrammi sono coerenti con lo stile?",
+    "should_trigger": true
+  },
+  {
+    "query": "Come ti sembra il video di door?",
+    "should_trigger": true
+  },
+  {
+    "query": "Scrivi le correzioni per la copertina",
+    "should_trigger": true
+  },
+  {
+    "query": "Disegna il letto del 2150",
+    "should_trigger": false
+  },
+  {
+    "query": "Scrivi il copione dell'ombrello",
+    "should_trigger": false
+  },
+  {
+    "query": "Quanto costa una clip di 5 secondi?",
+    "should_trigger": false
+  },
+  {
+    "query": "Genera la voce di bed",
+    "should_trigger": false
+  },
+  {
+    "query": "A che punto siamo con bed-2150?",
+    "should_trigger": false
+  }
+]

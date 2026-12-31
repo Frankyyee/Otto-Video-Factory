@@ -13,6 +13,8 @@ from pathlib import Path
 HERE = Path(__file__).resolve()
 sys.path.insert(0, str(HERE.parent))
 from voicelib import o, plan, spoken
+import elevenlabs
+import spend
 import soundfile as sf
 import numpy as np
 
@@ -33,7 +35,37 @@ def voiced(path):
     return max(0.0, on[0] / sr - 0.02), min(len(x) / sr, on[-1] / sr + 0.04)
 
 
+def synth_eleven(ep, sc, voice, speed, force):
+    """Voce finale. Ogni riga si paga una volta sola: la velocità si corregge qui, sul file, senza rigenerare."""
+    d = o.episode_dir(ep) / "audio"
+    meta_p = d / "audio_meta.json"
+    meta = json.loads(meta_p.read_text()) if meta_p.is_file() else {"voices": {}}
+    U = [(u, spoken(t)) for u, _, t in o.units(sc)]
+    want = {u: {"text": t, "voice": voice["voice"], "provider": "elevenlabs", "model": voice["model"], "settings": voice.get("settings")} for u, t in U}
+    raw = lambda u: d / "assets/voice" / f"{u}.raw.wav"
+    todo = [u for u in want if force or meta["voices"].get(u, {}).get("key") != want[u] or not raw(u).is_file()]
+    if todo:
+        cost = sum(len(want[u]["text"]) for u in todo)
+        spend.guard(ep, "elevenlabs", voice["model"], cost)  # prima di iniziare: niente voce a metà per crediti finiti
+        print(f"ElevenLabs: {len(todo)} righe su {len(want)}, circa {cost} crediti")
+    for i, (u, t) in enumerate(U):
+        if u in todo:
+            words = elevenlabs.speak(ep, t, voice, raw(u), U[i - 1][1] if i else None, U[i + 1][1] if i + 1 < len(U) else None)
+            meta["voices"][u] = {"key": want[u], "raw_words": words}
+            o.write_json(meta_p, meta)  # subito: se la riga dopo fallisce, questa non si ripaga
+        out = d / "assets/voice" / f"{u}.wav"
+        o.run(["ffmpeg", "-y", "-v", "error", "-i", raw(u), "-af", f"atempo={speed:.4f}", "-ar", "44100", out])
+        meta["voices"][u].update(path=f"assets/voice/{u}.wav", voiced=voiced(out),
+                                 words=[{**w, "start": w["start"] / speed, "end": w["end"] / speed} for w in meta["voices"][u]["raw_words"]])
+    meta["voices"] = {u: meta["voices"][u] for u in want}
+    meta["speed"], meta["provider"], meta["voice_id"] = round(speed, 3), "elevenlabs", voice["voice"]
+    o.write_json(meta_p, meta)
+    return meta
+
+
 def synth(ep, sc, voice, speed, force):
+    if voice["provider"] == "elevenlabs":
+        return synth_eleven(ep, sc, voice, speed, force)
     d = o.episode_dir(ep) / "audio"
     meta_p = d / "audio_meta.json"
     meta = json.loads(meta_p.read_text()) if meta_p.is_file() else {"voices": {}}
@@ -77,13 +109,23 @@ def run():
     cfg, sc = o.config(), o.load_scenes(a.episode)
     if sc["mode"] == "final" and not cfg["spend"]["final_enabled"]:
         raise o.OttoError("L'episodio è in modalità final, che spende crediti, e config.json ha final_enabled=false. "
-                          "Serve prima il sì dell'utente al preventivo di otto-produce --final.")
+                          "Serve prima il sì di Francesco al preventivo: produce.py quote.")
     if not ENGINE.is_file():
         raise o.OttoError("Manca la skill media-use. Installa le skill di base come spiegato in README.md, sezione Installazione.")
     voice = cfg["voice"][sc["mode"]]
     if not voice["voice"]:
         raise o.OttoError(f"In config.json manca voice.{sc['mode']}.voice: scegli la voce fissa di Otto.")
     V, base, limit = cfg["video"], voice["speed"], cfg["voice"]["max_speed_change"]
+
+    mp = o.episode_dir(a.episode) / "audio/audio_meta.json"
+    old = json.loads(mp.read_text()) if mp.is_file() else {}
+    got = old.get("voices", {})
+    if got and all(got.get(u, {}).get("imported") and got[u]["key"]["text"] == spoken(t) for u, _, t in o.units(sc)) and not a.force:
+        print(f"OK voce: importata da {old['provider']}, testo invariato, la tengo")
+        return
+    if any(v.get("imported") for v in got.values()) and not a.force:
+        raise o.OttoError("Il testo è cambiato e la voce è di quelle a pagamento: non la sostituisco da solo. "
+                          "Fai rileggere le righe cambiate (import_voice.py), oppure --force per tornare alla voce gratuita.")
 
     speed, meta = base, synth(a.episode, sc, voice, base, a.force)
     for attempt in range(2):

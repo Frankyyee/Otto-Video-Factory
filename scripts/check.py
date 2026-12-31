@@ -8,6 +8,11 @@ from pathlib import Path
 
 R = Path(__file__).resolve().parents[1]
 bad = []
+# Chi può affidare lavoro a chi, e come si chiude ogni passaggio: sono le regole che tengono insieme la catena.
+# Il capo avvia chi lavora sotto il director solo per la staffetta (AFFIDA:), quando il director non può farlo da sé.
+WRITERS = {"story-writer", "script-writer", "editor"}
+TEAM = {"capo": {"director", "social-manager"} | WRITERS, "director": WRITERS}
+CLOSE = ("CONSEGNA:", "SERVE DECISIONE:", "BLOCCO:")
 
 
 def ok(cond, msg):
@@ -21,6 +26,13 @@ for n in ("capo", "director", "story-writer", "script-writer", "editor", "social
     ok(m and re.search(rf"(?m)^name: {n}$", m[1]) and re.search(r"(?m)^description: \S", m[1]), f"agente {n}: file mancante o intestazione errata")
     for s in re.findall(r"[\w-]+", (re.search(r"(?m)^skills: \[(.*)\]", m[1]) or ["", ""])[1]) if m else []:
         ok((R / f".claude/skills/{s}/SKILL.md").is_file(), f"agente {n}: la skill {s} non esiste")
+    if m and n in TEAM:
+        got = re.search(r"\bAgent(?:\(([^)]*)\))?", m[1])
+        ok(got and got[1] and {x.strip() for x in got[1].split(",")} == TEAM[n], f"agente {n}: può avviare solo {', '.join(sorted(TEAM[n]))}")
+    if m and n in ("capo", "director"):
+        ok("`AFFIDA:" in p.read_text("utf8"), f"agente {n}: manca la staffetta AFFIDA:")
+    if m and n != "capo":
+        ok(all(f"`{x}" in p.read_text("utf8") for x in CLOSE), f"agente {n}: deve dire che chiude con {' oppure '.join(CLOSE)}")
 for f in (".claude/settings.json", "config.json", "library/index.json"):
     try:
         json.loads((R / f).read_text("utf8"))

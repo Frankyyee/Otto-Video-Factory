@@ -1,7 +1,7 @@
 [
   {
     "query": "Fammi il video di Otto sulla porta",
-    "should_trigger": true
+    "should_trigger": false
   },
   {
     "query": "/otto-produce batch 3",
@@ -9,15 +9,15 @@
   },
   {
     "query": "Riprendi la produzione di bed che si era interrotta",
-    "should_trigger": true
+    "should_trigger": false
   },
   {
     "query": "Produci i prossimi due episodi della lista",
-    "should_trigger": true
+    "should_trigger": false
   },
   {
     "query": "A che punto è l'episodio door?",
-    "should_trigger": true
+    "should_trigger": false
   },
   {
     "query": "Fammi un video di compleanno per mia sorella",
@@ -38,5 +38,13 @@
   {
     "query": "Quanto costa un abbonamento a Kling?",
     "should_trigger": false
+  },
+  {
+    "query": "Sei il director: porta avanti l'episodio shoe",
+    "should_trigger": true
+  },
+  {
+    "query": "Sei l'editor: produce.py si è fermato con FERMO, che cosa faccio?",
+    "should_trigger": true
   }
 ]

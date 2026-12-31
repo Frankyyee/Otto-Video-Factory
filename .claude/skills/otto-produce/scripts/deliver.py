@@ -84,7 +84,7 @@ def run():
     (F / "post.md").write_text(text, "utf8")
     continuity(ep, sc, script)
     t = o.root() / "topics.md"
-    t.write_text(re.sub(rf"(?m)^- \[ \] ({re.escape(ep.replace('-', ' '))}\b)", r"- [x] \1", t.read_text("utf8")), "utf8")
+    t.write_text(re.sub(rf"(?m)^- \[ \] ({re.escape(ep.replace('-', ' '))})(?=\s*(?:$|[:(]))", r"- [x] \1", t.read_text("utf8")), "utf8")
     print(f"OK consegna: {o.rel(F)}/video.mp4, cover.png, post.md")
 
 

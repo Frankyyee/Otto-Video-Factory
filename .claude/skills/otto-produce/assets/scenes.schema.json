@@ -20,9 +20,10 @@
     "structure": {
       "enum": [
         "history",
-        "today-to-2050"
+        "today-to-2050",
+        "today-to-2150"
       ],
-      "description": "history: episodi vecchi. today-to-2050: si parte da oggi e si migliora l'oggetto"
+      "description": "today-to-2150: struttura attuale, ogni miglioria spiega perché, tecnologia e vantaggio. Le altre sono di episodi vecchi"
     },
     "title": {
       "type": "string",
@@ -120,6 +121,26 @@
             "string",
             "null"
           ]
+        },
+        "motion": {
+          "type": "string",
+          "description": "che cosa si muove, separato da ciò che si vede"
+        },
+        "pace": {
+          "enum": [
+            "slow",
+            "steady",
+            "fast"
+          ],
+          "description": "ritmo della scena"
+        },
+        "importance": {
+          "enum": [
+            "alta",
+            "media",
+            "bassa"
+          ],
+          "description": "quanto pesa la scena: guida la spesa del director"
         }
       }
     },
@@ -187,6 +208,20 @@
               "type": "string"
             }
           },
+          "tech": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["why", "name", "how", "better", "word", "status"],
+            "description": "Solo nelle scene che presentano una miglioria",
+            "properties": {
+              "why": {"type": "string", "minLength": 10},
+              "name": {"type": "string", "minLength": 3},
+              "how": {"type": "string", "minLength": 20},
+              "better": {"type": "string", "minLength": 10},
+              "word": {"type": "string", "description": "la parola del testo in cui si sente la tecnologia"},
+              "status": {"enum": ["exists", "prototype", "imagined"]}
+            }
+          },
           "sfx": {
             "type": [
               "string",
@@ -218,6 +253,26 @@
           },
           "words": {
             "$ref": "#/$defs/words"
+          },
+          "motion": {
+            "type": "string",
+            "description": "che cosa si muove, separato da ciò che si vede"
+          },
+          "pace": {
+            "enum": [
+              "slow",
+              "steady",
+              "fast"
+            ],
+            "description": "ritmo della scena"
+          },
+          "importance": {
+            "enum": [
+              "alta",
+              "media",
+              "bassa"
+            ],
+            "description": "quanto pesa la scena: guida la spesa del director"
           }
         }
       }
@@ -267,6 +322,26 @@
         },
         "words": {
           "$ref": "#/$defs/words"
+        },
+        "motion": {
+          "type": "string",
+          "description": "che cosa si muove, separato da ciò che si vede"
+        },
+        "pace": {
+          "enum": [
+            "slow",
+            "steady",
+            "fast"
+          ],
+          "description": "ritmo della scena"
+        },
+        "importance": {
+          "enum": [
+            "alta",
+            "media",
+            "bassa"
+          ],
+          "description": "quanto pesa la scena: guida la spesa del director"
         }
       }
     }

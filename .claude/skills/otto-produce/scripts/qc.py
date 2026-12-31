@@ -151,6 +151,8 @@ def write_md(ep, d, sections, sc):
         L += ["| Aspetto | Voto | Perché |", "|---|---|---|"] + [f"| {a} | {R['voti'][a]['voto']}/5 | {R['voti'][a]['perche']} |" for a in AREAS]
         low = [a for a in AREAS if R["voti"][a]["voto"] < 4]
         visual = not low or R.get("giro", 1) >= 2
+        if R.get("fase") == "prova":
+            L += ["", "**Prova gratuita: non pubblicare.** Serve a controllare storia e ritmo, le immagini non sono definitive."]
         L += ["", f"Giro {R.get('giro', 1)} di 2. " + (f"Restano deboli: {', '.join(low)}." if low else "Nessun aspetto sotto 4.")]
         if R.get("da_correggere"):
             L += ["", "**Cosa resta debole**", ""] + [f"- {x}" for x in R["da_correggere"]]
@@ -168,6 +170,7 @@ def run():
     a = ap.parse_args()
     from check_audio import check as audio_check
     from check_hook import check as hook_check
+    from check_film import check as film_check
     cfg, sc, d = o.config(), o.load_scenes(a.episode), o.episode_dir(a.episode)
     video = Path(a.video) if a.video else d / "composition/renders/video.mp4"
     if not video.is_file():
@@ -189,7 +192,7 @@ def run():
         bad.append("il video non corrisponde ai tempi attuali di scenes.json: rifai il render")
     file = ("File video", bad, {"durata_s": round(dur, 2), "formato": f"{v['width']}×{v['height']}@{V['fps']}" if v else "-"})
     with ThreadPoolExecutor(3) as ex:
-        J = {"Immagine": ex.submit(picture, video, sc, V["fps"]), "Audio": ex.submit(audio_check, a.episode, video, cfg, sc) if au else None, "Apertura": ex.submit(hook_check, a.episode, False)}
+        J = {"Immagine": ex.submit(picture, video, sc, V["fps"]), "Audio": ex.submit(audio_check, a.episode, video, cfg, sc) if au else None, ("Film" if o.is_film(a.episode) else "Apertura"): ex.submit(film_check, a.episode, video) if o.is_film(a.episode) else ex.submit(hook_check, a.episode, False)}
         rest = [(k, *j.result()) for k, j in J.items() if j]
     S = [file, *rest, ("Sottotitoli", *caption_check(d / "composition", sc, cfg)), ("Varietà", *variety(a.episode, sc))]
     if not a.no_frames:

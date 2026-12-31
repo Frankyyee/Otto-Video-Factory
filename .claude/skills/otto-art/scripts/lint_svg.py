@@ -20,7 +20,7 @@ ROLES = {
                 ("1 o 2 gruppi callout-1, callout-2", lambda n: 1 <= len([x for x in n if re.fullmatch(r"callout-\d+", x)]) <= 2)],
     "time-jump": [(k, lambda n, k=k: k in n) for k in ("obj", "world-a", "world-b")],
     "future-2050": [("obj", lambda n: "obj" in n)],
-    "end-loop": [("obj (l'oggetto del 2050)", lambda n: "obj" in n)],
+    "end-loop": [("obj (l'oggetto del 2150)", lambda n: "obj" in n)],
 }
 VERBS = "drop rise slide pop grow growx fade wipe draw move rot scale dim out morph bend bob drift breathe sway jitter spin turn pulse flow".split()
 ACT = re.compile(r"^([a-z]+)(?:\(([^)]*)\))?(?:@(key|start|end|word:[a-z0-9']+|[\d.]+%|[\d.]+)\s*(?:[+-]\s*[\d.]+)?)?(?:~[\d.]+)?$", re.I)

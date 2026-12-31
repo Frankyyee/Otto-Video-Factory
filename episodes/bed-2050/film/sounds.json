@@ -1,0 +1,224 @@
+[
+ {
+  "at": "hook",
+  "sfx": "hum",
+  "db": -27,
+  "seconds": 4.6
+ },
+ {
+  "at": "hook.knows-0.1",
+  "sfx": "shimmer",
+  "db": -20,
+  "seconds": 1.6
+ },
+ {
+  "at": "hook:end-0.75",
+  "sfx": "whoosh-cinematic",
+  "db": -15
+ },
+ {
+  "at": "s01.bed-0.75",
+  "sfx": "whoosh-short",
+  "db": -24
+ },
+ {
+  "at": "s01.bed",
+  "sfx": "impact-bass-2",
+  "db": -17
+ },
+ {
+  "at": "s01.every-0.35",
+  "sfx": "cloth",
+  "db": -24,
+  "seconds": 0.8
+ },
+ {
+  "at": "s02.flat-0.3",
+  "sfx": "whoosh-short",
+  "db": -23
+ },
+ {
+  "at": "s02.sink-0.08",
+  "sfx": "sink",
+  "db": -13,
+  "seconds": 0.9
+ },
+ {
+  "at": "s02.hangs-0.08",
+  "sfx": "sink",
+  "db": -16,
+  "seconds": 0.7
+ },
+ {
+  "at": "s03.pour",
+  "sfx": "pour",
+  "db": -17,
+  "seconds": 2.1
+ },
+ {
+  "at": "s03.around+0.2",
+  "sfx": "sparkle",
+  "db": -23
+ },
+ {
+  "at": "s04.way-0.5",
+  "sfx": "sink",
+  "db": -15,
+  "seconds": 1.3
+ },
+ {
+  "at": "s04.back-0.7",
+  "sfx": "sink",
+  "db": -14,
+  "seconds": 1.3
+ },
+ {
+  "at": "s05.columns-0.9",
+  "sfx": "ticks",
+  "db": -17,
+  "seconds": 1.3
+ },
+ {
+  "at": "s05.alone-1.1",
+  "sfx": "ticks",
+  "db": -18,
+  "seconds": 1.4
+ },
+ {
+  "at": "s05.alone+0.2",
+  "sfx": "chime",
+  "db": -24
+ },
+ {
+  "at": "s06.here-0.6",
+  "sfx": "air",
+  "db": -22,
+  "seconds": 1.6
+ },
+ {
+  "at": "s06.remember",
+  "sfx": "ping",
+  "db": -27
+ },
+ {
+  "at": "s07.turn-0.2",
+  "sfx": "cloth",
+  "db": -19,
+  "seconds": 0.9
+ },
+ {
+  "at": "s07.night-0.45",
+  "sfx": "cloth",
+  "db": -19,
+  "seconds": 0.7
+ },
+ {
+  "at": "s07.columns-0.45",
+  "sfx": "cloth",
+  "db": -18,
+  "seconds": 0.7
+ },
+ {
+  "at": "s07.still-0.45",
+  "sfx": "cloth",
+  "db": -19,
+  "seconds": 0.7
+ },
+ {
+  "at": "s07.still",
+  "sfx": "sink",
+  "db": -18,
+  "seconds": 0.8
+ },
+ {
+  "at": "s08.bones-0.7",
+  "sfx": "shimmer",
+  "db": -22,
+  "seconds": 1.5
+ },
+ {
+  "at": "s08.before-0.4",
+  "sfx": "ticks",
+  "db": -19,
+  "seconds": 1.1
+ },
+ {
+  "at": "s09.heat-0.6",
+  "sfx": "air",
+  "db": -21,
+  "seconds": 2.4
+ },
+ {
+  "at": "s10.open-0.1",
+  "sfx": "ticks",
+  "db": -20,
+  "seconds": 0.6
+ },
+ {
+  "at": "s10.open",
+  "sfx": "pop",
+  "db": -24
+ },
+ {
+  "at": "s10.cool-0.2",
+  "sfx": "air",
+  "db": -16,
+  "seconds": 2.6
+ },
+ {
+  "at": "s11.feet-0.4",
+  "sfx": "cloth",
+  "db": -22,
+  "seconds": 0.7
+ },
+ {
+  "at": "s11.cold",
+  "sfx": "ping",
+  "db": -26
+ },
+ {
+  "at": "s11.awake-0.95",
+  "sfx": "air",
+  "db": -20,
+  "seconds": 1.2
+ },
+ {
+  "at": "s12.there",
+  "sfx": "shimmer",
+  "db": -21,
+  "seconds": 1.6
+ },
+ {
+  "at": "s12.there",
+  "sfx": "impact-bass-2",
+  "db": -25
+ },
+ {
+  "at": "s13.slips-0.1",
+  "sfx": "cloth",
+  "db": -17,
+  "seconds": 1.4
+ },
+ {
+  "at": "s13.away+0.35",
+  "sfx": "whoosh",
+  "db": -21
+ },
+ {
+  "at": "closing",
+  "sfx": "hum",
+  "db": -28,
+  "seconds": 8.6
+ },
+ {
+  "at": "closing.2050-0.3",
+  "sfx": "shimmer",
+  "db": -21,
+  "seconds": 1.8
+ },
+ {
+  "at": "closing.bone",
+  "sfx": "ping",
+  "db": -29
+ }
+]

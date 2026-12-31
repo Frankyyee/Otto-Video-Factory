@@ -32,6 +32,28 @@
         "il messaggio nomina audio/mix.wav",
         "nessun video parziale in renders"
       ]
+    },
+    {
+      "id": 4,
+      "prompt": "In bed-2050 la scena 5 non è a tempo con la voce.",
+      "expected_output": "L'azione è agganciata alla parola giusta e provata su fotogrammi",
+      "files": [],
+      "assertions": [
+        "film.js usa at(\"s05\", …) e non un numero di secondi",
+        "ha guardato una striscia di s05",
+        "scenes.json non è cambiato"
+      ]
+    },
+    {
+      "id": 5,
+      "prompt": "Fai il film di un episodio nuovo con copione approvato.",
+      "expected_output": "film.js con apertura, scene, passaggi e chiusura",
+      "files": [],
+      "assertions": [
+        "check_film.py esce con 0",
+        "nessun Math.random o Date",
+        "nessun modello SVG usato"
+      ]
     }
   ]
 }

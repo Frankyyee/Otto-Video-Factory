@@ -126,8 +126,22 @@ def units(sc: dict):
 
 
 def today(sc: dict) -> bool:
-    """Vero per la struttura nuova: dall'oggetto di oggi a quello del 2050. Gli episodi senza il campo sono vecchi."""
-    return sc.get("structure") == "today-to-2050"
+    """Vero se la storia parte dall'oggetto di oggi. Gli episodi senza il campo sono vecchi."""
+    return sc.get("structure") in ("today-to-2050", "today-to-2150")
+
+
+def explained(sc: dict) -> bool:
+    """Vero per gli episodi del 2150: ogni miglioria deve dire perché, con quale tecnologia e che cosa migliora."""
+    return sc.get("structure") == "today-to-2150"
+
+
+def is_film(ep: str, sc: dict | None = None) -> bool:
+    """Vero per gli episodi fatti come film unico (film/film.js). bed e door hanno i vecchi disegni SVG."""
+    d = episode_dir(ep)
+    if (d / "film/film.js").is_file():
+        return True
+    sc = sc or load_scenes(ep)
+    return today(sc) and not list((d / "assets").glob("s*.svg"))
 
 
 def word_count(text: str) -> int:
