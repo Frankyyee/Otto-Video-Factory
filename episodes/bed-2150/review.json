@@ -1,28 +1,30 @@
 {
-  "giro": 2,
+  "giro": 1,
   "fase": "prova",
-  "racconto_muto": "In un museo caldo un polpo guarda un letto vuoto dove l'impronta di una persona si gira da sola. Una donna dorme male su un letto piatto, poi sulla schiuma, poi su colonnine a motore che tremano. I motori diventano tubi di gel stretti da anelli d'oro. La schiena scotta, un circuito porta il calore ai piedi, la coperta cade, un braccio resta grigio. Gli anelli si accendono dopo un suo giro; poi si accendono prima, un'onda la solleva e il braccio riprende colore. Una sagoma se ne va e il letto vuoto continua a girarsi.",
+  "racconto_muto": "Versione nuova, giudicata sulle prove dell'editor prima del montaggio completo. Un letto vuoto si gira da solo. Una donna dorme male, il materasso diventa colonnine a motore comandate da una scatola, la stanza trema. Otto butta via i motori, poi la scatola: tutto si spegne e qualcosa si muove. Dentro il letto un peso schiaccia il gel, una tazza d'ambra si riempie, trabocca verso quella vuota, la colonnina cede e una palla viola rotola. Otto muove un braccio. Una strada d'oro si ingrossa, la seguiamo, la coperta cade e sotto non c'e' nessuno.",
   "fotogrammi": [
-    "0,1 s: l'impronta si legge subito come una persona su un fianco",
-    "32,5 s: il gel sale attorno al motore e regge il cappuccio, nulla e' sospeso",
-    "50,9 s: coperta che cade verso di noi, camera bassa: inquadratura nuova",
-    "58,9 s: anelli accesi in primo piano",
-    "61,3 s: l'onda solleva il fianco della donna, che pero' non si volta",
-    "63,3 s: il braccio e' opaco e di colore caldo, si vede bene",
-    "64,6 s: sagoma in piedi riconoscibile a 200 pixel, impronta pulita"
+    "18 s: i motori cadono e le colonnine restano su, chiaro e divertente",
+    "35-37 s: la tazza d'ambra sale piu' in fretta sotto il fianco, si capisce muta",
+    "39-41 s: l'ambra va dalla tazza piena a quella vuota, chiaro anche in piccolo",
+    "44,3 s: il corpo e' una palla viola con una toppa e un braccio grigio incollato",
+    "54-57 s: il museo ha un pavimento di assi di legno scuro",
+    "59,8 s: la carica nel filo e' una macchia frastagliata a strisce",
+    "65-68 s: il cartello 2150 AD copre il collo e il tentacolo di Otto"
   ],
   "voti": {
-    "apertura": {"voto": 4, "perche": "Al primo fotogramma si riconosce una persona scavata nel letto vuoto e gia' a 1 s si gira. Non 5: sabbia su sabbia, Otto attira l'occhio prima del letto."},
-    "chiarezza della catena": {"voto": 4, "perche": "Ora anche la fine si capisce muta: anelli, onda sotto il fianco (61,3 s), braccio da blu a caldo (62,7-63 s), sagoma che esce (64,6 s). Un passaggio dipende ancora dalla voce: 'rolls you over', perche' la donna viene sollevata ma non si volta."},
-    "tensione": {"voto": 4, "perche": "I colpi sono diversi: motori da vicino (27 s), calore arancione (43 s), coperta dal basso (51 s), braccio grigio (56 s), anelli in primo piano (59 s). Resta uguale il tratto 40-49 s, con Otto nella stessa posa dietro il letto."},
-    "bellezza": {"voto": 4, "perche": "Spariti il muro di colonnine e la macchia d'ombra. A 34, 51 e 63 s volume, luce e materiali reggono accanto a otto-reference.png. Non 5: in basso resta un terzo di pavimento vuoto in molte scene."},
-    "coerenza di stile": {"voto": 4, "perche": "Otto e il museo sono quelli approvati e i cartelli non coprono piu' viso e tentacolo. La sagoma di 64,6 s ha capelli raccolti e vestiti diversi dalla dormiente: si nota cercandolo."},
-    "sincronizzazione": {"voto": 4, "perche": "Misurata su tempi e fotogrammi, non ascoltata. 'blanket' (50,8 s), 'felt' (58,4 s), 'rolls' (61 s) e 'arm' (62,65 s) cadono sull'azione. Il passaggio veloce a 63,8 s copre 'You'."}
+    "apertura": {"voto": 4, "perche": "L'impronta si legge e il letto ora stacca dal fondo. La coperta a terra pero' e' una striscia turchese molto accesa che ruba lo sguardo."},
+    "chiarezza della catena": {"voto": 4, "perche": "Da 32 a 42 s si capisce muto che cosa sente, come conta e a chi passa la carica. Meno chiaro chi rotola a 43-50 s."},
+    "tensione": {"voto": 4, "perche": "Motori come grandine (18 s), spegnimento (30 s), corsa sul filo (62 s), coperta sul vuoto (65 s): sorprese diverse. Il giro al buio di 31 s si perde."},
+    "bellezza": {"voto": 3, "perche": "s05, s08, s09 e s12 sono i fotogrammi migliori fatti finora. La palla viola (43-50 s) e la macchia a strisce (59 s) sembrano provvisorie."},
+    "coerenza di stile": {"voto": 3, "perche": "A 54-57 s il museo ha un pavimento di legno che non e' quello di otto-reference.png. La palla con toppa sembra di un'altra serie rispetto alla dormiente."},
+    "sincronizzazione": {"voto": 4, "perche": "Guardata sulle prove, non ascoltata: 'fell', 'tightens', 'spills', 'sinks' cadono sull'azione."}
   },
-  "non_toccare": ["impronta in apertura e chiusura", "s08, nascita del gel", "s12 dal basso", "s14, anelli in primo piano", "s15, braccio che riprende colore"],
+  "non_toccare": ["s01-s06", "s08 e s09", "colonnine, anelli e onda di s10-s11", "s12", "s15", "impronta in apertura, s16 e chiusura"],
   "da_correggere": [
-    "Per una versione finale, s15, 61-62 s: la donna viene sollevata ma non si volta, mentre la voce dice 'rolls you over'. E' l'ultima novita'. Risultato: si vede il corpo cambiare fianco. Serve un secondo disegno della dormiente, visto di spalle, da approvare.",
-    "Per una versione finale, s10-s11, 40-49 s: Otto resta intero e quasi fermo dietro il letto, nella stessa posa. Rischio di calo di attenzione a meta' video. Risultato: un'inquadratura o un gesto diverso di Otto.",
-    "Per una versione finale, s16, 64,1-64,9 s: la sagoma dura poco e non ha la forma della dormiente. Risultato: si capisce che chi esce e' chi dormiva."
+    "s10-s11, 42,7-50,2 s: il corpo e' una palla viola con toppa e un braccio grigio attaccato. Risultato: si riconosce subito una persona che dorme e che rotola.",
+    "s13, 53,6-57,7 s: pavimento di assi di legno e corpo rigido come un sarcofago. Risultato: pavimento del museo di otto-reference.png, e una persona sotto la coperta che si rigira in tre spinte.",
+    "s14, 57,7-61,3 s: la carica e' una macchia frastagliata a strisce arancioni. Risultato: luce che scorre morbida dentro il filo, che si ingrossa a ogni passaggio.",
+    "s07, 30,5-32,3 s: al buio il giro si perde. Risultato: a 200 pixel si vede la gobba passare da un lato all'altro.",
+    "s16-closing e hook: il cartello 2150 AD copre collo e tentacolo di Otto; la coperta a terra e' un nastro acceso che ruba lo sguardo. Risultato: Otto libero, coperta riconoscibile e piu' quieta."
   ]
 }
