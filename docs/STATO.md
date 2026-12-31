@@ -60,3 +60,13 @@ Aggiornato: 30 dicembre 2026
 - Le fonti di `umbrella-2150`, `shoe-2150`, `toilet-2150` e `glasses-2150` sono solo estratti: il cloud blocca i siti.
 - Le fonti di `bed-2150` sono state lette solo come estratti: vanno aperte prima di pubblicare.
 - `brand/objects/` contiene copie a 576×1024. Gli originali a 720×1280 sono su ElevenLabs.
+
+## Social
+Aggiornato: 31 dicembre 2026
+
+- **Fatto:** `social-manager` riscritto, con le skill `otto-social` (post e invii) e `otto-results` (numeri e consigli). Provato su `bed`, `door` e `bed-2050`; nessun invio vero.
+- **Da decidere:** lo strumento. Proposto Metricool, gratis fino a 20 post al mese (`.claude/skills/otto-social/references/strumento.md`).
+- **Da decidere:** nomi e apertura dei quattro profili (bozze in `.claude/skills/otto-social/references/profili.md`).
+- **Da decidere:** tenere `bed` e `door` come prove (proposto) o pubblicarli.
+- **Poi:** un primo invio di prova, per verificare etichetta AI e conteggio dei post.
+- **Note per gli altri agenti:** `ledger/note_agenti_social.md`.

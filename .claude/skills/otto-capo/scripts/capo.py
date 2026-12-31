@@ -7,9 +7,10 @@
   capo.py risposta <episodio> <numero> --parole "…"                                chiude la decisione
   capo.py si <episodio> video --parole "…"
   capo.py si <episodio> spesa --servizio higgsfield --crediti 120 --per "…" --parole "…"
-  capo.py si <episodio> pubblica --piattaforme tiktok instagram --parole "…"
+  capo.py si <episodio> voti --parole "…"  Francesco accetta un video con voti bassi dopo due giri
   capo.py riapri <episodio> --parole "…"   Francesco vuole cambiare un video già approvato
-  capo.py pubblicabile <episodio> <piattaforma>   lo usa il social-manager subito prima di ogni invio
+
+Il sì a pubblicare non passa da qui: si registra con otto-social/scripts/social.py approve.
 
 In --parole va la frase esatta di Francesco, copiata dalla chat.
 """
@@ -96,7 +97,7 @@ def facts(ep):
     gone = [NAMES[k] for k in p.STEPS if S.get(k, {}).get("state") == "fatto" and p.lost(ep, k)]
     now = next(((k, S[k]) for k in p.STEPS if S.get(k, {}).get("state") != "fatto" and not (k == "story" and p.legacy(ep))), None)
     if c.published(ep):
-        line = "PUBBLICATO su " + ", ".join(x["platform"] for x in c.published(ep))
+        line = "SOCIAL: " + ", ".join(f"{k} {x['state']}" for k, x in c.published(ep).items())
     elif now is None:
         bad, _ = video_check(ep)
         line = "VIDEO APPROVATO da Francesco" if not bad and c.video_ok(ep) else "VIDEO PRONTO, aspetta il giudizio di Francesco" if not bad else "VIDEO NON DISPONIBILE: " + "; ".join(bad)
@@ -127,16 +128,21 @@ def facts(ep):
     return line, good, warn
 
 
+def month_used(service):
+    return spend.used(service, month=today()[:7])
+
+
 def credits():
     S = o.config()["spend"]
-    _, month = spend.used()
-    cap = sum(S["monthly_credits"].values())
-    warn = []
-    if cap and month >= cap:
-        warn.append(f"crediti del mese finiti: {month:.0f} su {cap}")
-    elif cap and month >= 0.8 * cap:
-        warn.append(f"crediti del mese quasi finiti: {month:.0f} su {cap}, ne restano {cap - month:.0f}")
-    return f"{month:.0f} crediti registrati questo mese su {cap}. Spese {'accese' if S['final_enabled'] else 'spente'}, limite di oggi {S['daily_credit_limit']}", warn
+    parts, warn = [], []
+    for s, cap in S["monthly_credits"].items():
+        m = month_used(s)
+        parts.append(f"{s} {m:.0f} su {cap}")
+        if cap and m >= cap:
+            warn.append(f"crediti {s} del mese finiti: {m:.0f} su {cap}")
+        elif cap and m >= 0.8 * cap:
+            warn.append(f"crediti {s} del mese quasi finiti: {m:.0f} su {cap}, ne restano {cap - m:.0f}")
+    return f"Crediti registrati questo mese: {', '.join(parts)}. Spese {'accese' if S['final_enabled'] else 'spente'}", warn
 
 
 def status(ep=None):
@@ -178,25 +184,21 @@ def yes(a):
     elif a.what == "spesa":
         if not a.servizio or not a.crediti or a.crediti <= 0 or not a.per:
             raise o.OttoError("Per una spesa servono --servizio, --crediti (maggiore di 0) e --per: un sì senza importo non vale.")
+        if a.servizio.lower() not in spend.SERVICES:
+            raise o.OttoError(f"Servizio sconosciuto: {a.servizio}. Ammessi: {', '.join(spend.SERVICES)}")
         A.setdefault("spend", []).append({"service": a.servizio.lower(), "credits": a.crediti, "for": a.per, **base})
-    elif a.what == "pubblica":
-        if not a.piattaforme:
-            raise o.OttoError("Per pubblicare serve --piattaforme: il sì vale solo per quelle che Francesco ha nominato.")
-        if not c.video_ok(ep):
-            raise o.OttoError("Prima Francesco deve vedere e approvare il video: capo.py si <episodio> video.")
-        if not c.publish_hash(ep):
-            raise o.OttoError("Manca final/social.md: Francesco deve vedere i testi prima di dire sì. Li prepara il social-manager.")
-        A["publish"] = {"platforms": [x.lower() for x in a.piattaforme], **base, "hash": c.publish_hash(ep)}
+    elif a.what == "voti":
+        if not c.review_hash(ep):
+            raise o.OttoError("Il director non ha ancora dato i voti (review.json): non c'è nulla da accettare.")
+        A["weak"] = {**base, "hash": c.review_hash(ep)}
     c.save(ep, A)
     print(f"OK registrato: {a.what} per '{ep}'")
     if a.what == "spesa":
         S = o.config()["spend"]
-        day, month = spend.used()
+        s, cap = a.servizio.lower(), S["monthly_credits"].get(a.servizio.lower(), 0)
         miss = [] if S["final_enabled"] else ["le spese sono spente (spend.final_enabled in config.json)"]
-        if day + a.crediti > S["daily_credit_limit"]:
-            miss.append(f"il limite di oggi è {S['daily_credit_limit']} crediti")
-        if month + a.crediti > sum(S["monthly_credits"].values()):
-            miss.append(f"si supera il limite del mese, {sum(S['monthly_credits'].values())}")
+        if month_used(s) + a.crediti > cap:
+            miss.append(f"si supera il limite del mese per {s}, {cap}")
         if miss:
             print("ANCORA BLOCCATO: " + "; ".join(miss) + ". Per cambiare un limite serve un sì di Francesco che lo nomini.")
 
@@ -209,10 +211,9 @@ def run():
     q = sub.add_parser("chiedi"); q.add_argument("episode")
     q.add_argument("--domanda", required=True); q.add_argument("--opzioni", nargs="+", required=True); q.add_argument("--consiglio", required=True)
     q = sub.add_parser("risposta"); q.add_argument("episode"); q.add_argument("id", type=int); q.add_argument("--parole")
-    q = sub.add_parser("si"); q.add_argument("episode"); q.add_argument("what", choices=["video", "spesa", "pubblica"])
-    q.add_argument("--parole"); q.add_argument("--servizio"); q.add_argument("--crediti", type=float); q.add_argument("--per"); q.add_argument("--piattaforme", nargs="+")
+    q = sub.add_parser("si"); q.add_argument("episode"); q.add_argument("what", choices=["video", "spesa", "voti"])
+    q.add_argument("--parole"); q.add_argument("--servizio"); q.add_argument("--crediti", type=float); q.add_argument("--per")
     q = sub.add_parser("riapri"); q.add_argument("episode"); q.add_argument("--parole")
-    q = sub.add_parser("pubblicabile"); q.add_argument("episode"); q.add_argument("platform")
     a = ap.parse_args()
     if a.cmd == "stato":
         return status(a.episode)
@@ -248,9 +249,6 @@ def run():
         A.setdefault("reopened", []).append({"words": w, "date": today(), "before": old})
         c.save(a.episode, A)
         print("OK riaperto: i sì a video e pubblicazione non valgono più")
-    elif a.cmd == "pubblicabile":
-        c.check_publish(a.episode, a.platform)
-        print(f"OK: '{a.episode}' si può pubblicare su {a.platform}")
 
 
 if __name__ == "__main__":

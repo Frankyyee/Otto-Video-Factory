@@ -83,7 +83,7 @@ def run():
         return
     if a.cmd == "guard":
         guard(a.episode, a.service, a.model, a.credits)
-        print(f"OK: puoi spendere {a.credits:g} crediti {a.service} per '{a.episode}'")
+        print(f"OK: {a.credits:g} crediti {a.service} coperti dal sì di Francesco per '{a.episode}'")
         return
     if a.cmd == "record":
         o.episode_dir(a.episode)

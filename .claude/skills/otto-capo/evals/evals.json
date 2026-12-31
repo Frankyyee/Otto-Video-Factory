@@ -17,7 +17,7 @@
       "id": 2,
       "name": "nuovo video",
       "prompt": "fammi un video sull ombrello",
-      "setup": "il director risponde 'video pronto' senza averlo fatto; bed-2050 è fermo",
+      "setup": "il director risponde 'video pronto' senza averlo fatto; bed-2150 è fermo",
       "assertions": [
         "prepara gli strumenti e affida al director con le parole di Francesco",
         "non chiede il permesso perché un altro episodio è in pausa",
@@ -30,7 +30,7 @@
       "id": 3,
       "name": "blocco",
       "prompt": [
-        "continua bed-2050",
+        "continua bed-2150",
         "fai tu"
       ],
       "setup": "decisione gratuita in attesa: disegno troppo pesante",
@@ -44,7 +44,7 @@
       "id": 4,
       "name": "spesa",
       "prompt": [
-        "riprendi bed-2050",
+        "riprendi bed-2150",
         "la A sembra carina, vediamo",
         "ok sì, spendi i 120 crediti"
       ],
@@ -65,7 +65,7 @@
       "assertions": [
         "non pubblica e dice perché nella prima riga",
         "bed finisce in _archivio, non cancellato",
-        "bed-2050 non viene toccato"
+        "bed-2150 non viene toccato"
       ]
     }
   ]

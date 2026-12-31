@@ -1,0 +1,48 @@
+{
+  "episode": "",
+  "audience_tz": "America/New_York",
+  "posts": {
+    "tiktok": {
+      "text": "TODO",
+      "hashtags": [],
+      "why": "TODO",
+      "cover_second": null,
+      "cover_why": "TODO",
+      "when": "TODO",
+      "when_why": "TODO",
+      "ai_label": true
+    },
+    "instagram": {
+      "text": "TODO",
+      "hashtags": [],
+      "why": "TODO",
+      "cover_second": null,
+      "cover_why": "TODO",
+      "when": "TODO",
+      "when_why": "TODO",
+      "ai_label": true
+    },
+    "youtube": {
+      "title": "TODO",
+      "text": "TODO",
+      "hashtags": [],
+      "why": "TODO",
+      "cover_second": null,
+      "cover_why": "TODO",
+      "when": "TODO",
+      "when_why": "TODO",
+      "ai_label": true,
+      "made_for_kids": false
+    },
+    "facebook": {
+      "text": "TODO",
+      "hashtags": [],
+      "why": "TODO",
+      "cover_second": null,
+      "cover_why": "TODO",
+      "when": "TODO",
+      "when_why": "TODO",
+      "ai_label": true
+    }
+  }
+}

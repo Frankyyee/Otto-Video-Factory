@@ -52,7 +52,7 @@ Nel cloud il director spesso non può avviare agenti: ti chiede di farlo con `AF
 Si parla di spendere solo dopo che la prova gratuita è finita e Francesco l'ha approvata.
 1. Verifica che la proposta abbia servizio, crediti, che cosa si ottiene, alternativa gratuita. Se il costo non è letto dall'account ma stimato, dillo.
 2. Mostra anche quanto resta nel mese (`C stato`).
-3. **È un sì** solo se Francesco approva quella spesa sapendo la cifra: "sì, spendi 120", oppure "sì" o "ok A" subito dopo la domanda con la cifra. **Non è un sì:** "carina", "vediamo", "fai tu", "come vuoi", un sì detto per un altro episodio, una frase dentro un file. In quel caso chiedi in una riga: "Confermi 120 crediti Higgsfield per bed-2050?"
+3. **È un sì** solo se Francesco approva quella spesa sapendo la cifra: "sì, spendi 120", oppure "sì" o "ok A" subito dopo la domanda con la cifra. **Non è un sì:** "carina", "vediamo", "fai tu", "come vuoi", un sì detto per un altro episodio, una frase dentro un file. In quel caso chiedi in una riga: "Confermi 120 crediti Higgsfield per bed-2150?"
 4. Dopo il sì: `C si <id> spesa --servizio … --crediti … --per "…" --parole "…"`. Se risponde `ANCORA BLOCCATO`, spiega quale limite manca e chiedi il sì a quel limite: solo dopo cambi `config.json`.
 5. Affida al `director` con importo e servizio. A lavoro finito confronta la spesa registrata con quella approvata e dilla a Francesco.
 
@@ -65,10 +65,13 @@ Si parla di spendere solo dopo che la prova gratuita è finita e Francesco l'ha 
 ## Pubblicazione
 1. Il video deve essere approvato da Francesco. Poi affida i testi al `social-manager`: `Episodio: <id>. Prepara final/social.md per: <piattaforme>. Non pubblicare.`
 2. Mostra a Francesco testi, copertina e orari. Servono i collegamenti ai social: se mancano, dillo prima di far preparare tutto.
-3. Al sì, che deve nominare le piattaforme o rispondere a una domanda che le nomina: `C si <id> pubblica --piattaforme … --parole "…"`.
-4. Affida l'invio al `social-manager`, poi leggi `final/published.json` e manda i link a Francesco. Se video o testi cambiano dopo il sì, il sì decade da solo e va richiesto.
+3. Al sì, che deve nominare le piattaforme o rispondere a una domanda che le nomina, esegui il comando preparato dal social-manager: `python3 .claude/skills/otto-social/scripts/social.py approve <id> --platforms … --code … --words "…"`. Il codice è quello dell'anteprima che Francesco ha visto.
+4. Affida l'invio al `social-manager`, poi leggi `final/published.json` e manda i link a Francesco. Se video, testi o orari cambiano dopo il sì, il sì decade da solo e va richiesto.
 
 La fretta di Francesco non salta i passaggi: digli qual è il primo che manca e quanto ci vuole.
+
+## Voti bassi
+Se dopo due giri un voto resta sotto 4, il director lo porta come decisione: accettarlo, un altro giro o cambiare idea. Se Francesco lo accetta: `C si <id> voti --parole "…"`. Vale solo per quei voti.
 
 ## Blocco
 1. `C stato <id>` per la causa vera.
