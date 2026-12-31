@@ -2,7 +2,7 @@
   "hyperframes_version": "0.10.80",
   "mode": "draft",
   "voice": {
-    "draft": { "provider": "kokoro", "voice": "am_onyx", "lang": "en", "speed": 0.80 },
+    "draft": { "provider": "kokoro", "voice": "am_onyx", "lang": "en", "speed": 0.95 },
     "final": { "provider": "elevenlabs", "voice": null, "model": "eleven_multilingual_v2", "lang": "en", "speed": 1.0,
                "settings": { "stability": 0.55, "similarity_boost": 0.8 } },
     "max_speed_change": 0.06
@@ -11,7 +11,7 @@
     "width": 1080, "height": 1920, "fps": 30,
     "quality": "looks", "min_seconds": 60, "max_seconds": 75, "hook_seconds": 5.0, "end_tail_seconds": 1.6
   },
-  "words": { "min": 140, "max": 175, "hook_max": 12 },
+  "words": { "min": 140, "max": 195, "hook_max": 12 },
   "captions": { "font": "Fraunces", "weight": 800, "size_px": 88, "max_words": 3 },
   "safe_area": { "top": 0.15, "bottom": 0.20, "right": 0.12 },
   "audio": { "lufs": -14, "lufs_tolerance": 1, "true_peak_db": -1, "music_db": -25, "duck_db": 5 },

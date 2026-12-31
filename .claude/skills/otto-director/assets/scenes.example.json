@@ -1,36 +1,26 @@
 {
-  "id": "bed-2150",
+  "id": "example",
   "structure": "today-to-2150",
-  "title": "Whose shape is this bed keeping?",
+  "title": "…",
   "mode": "draft",
   "future_object": {
-    "name": "The bed that keeps your shape",
-    "description": "A low bed resting on the museum floor. A continuous graphite base with rounded ends holds a grid of a thousand soft ivory columns. They keep the deep imprint of a person sleeping on one side. A long side window shows gold rings around the columns: artificial muscles at work. Pale blue air above the back, amber air above the feet. No mattress, no pillow, no blanket. Nothing floats. Reference: brand/objects/letto-2150.jpg",
+    "name": "…",
+    "description": "Copy the final object from story.md, in English.",
     "strange_details": [
       {
-        "detail": "gold rings behind the side window",
+        "detail": "…",
         "explained_by": [
-          "s08"
-        ]
-      },
-      {
-        "detail": "no blanket, but blue air at one end and amber air at the other",
-        "explained_by": [
-          "s10",
-          "s11"
-        ]
-      },
-      {
-        "detail": "the bed is empty, yet it keeps the shape of a body",
-        "explained_by": [
-          "s13"
+          "s02"
         ]
       }
     ]
   },
   "hook": {
-    "line": "No blanket. No mattress. And it still holds someone's shape.",
-    "visual": "The bed of 2150 rests on the museum floor, empty. The columns ripple once and settle back into the imprint of a sleeping body. Otto watches from behind.",
+    "line": "…",
+    "visual": "The 2150 object, already doing its impossible thing. Otto behind it.",
+    "motion": "What moves from the very first frame.",
+    "pace": "slow",
+    "importance": "alta",
     "variant": "auto",
     "clip": null,
     "start": null,
@@ -43,9 +33,12 @@
       "id": "s01",
       "template": "object-build",
       "period": "present",
-      "narration": "This is your bed. One flat shape, for a body full of curves.",
-      "key_word": "flat",
-      "visual": "An ordinary modern bed seen exactly from the side assembles itself: base, flat mattress, pillow, blanket. A sleeper settles on it. Same centre and size as every later version.",
+      "narration": "…",
+      "key_word": "…",
+      "visual": "Today's object in use, seen from the side.",
+      "motion": "The gesture you make every day.",
+      "pace": "steady",
+      "importance": "bassa",
       "on_screen_text": "TODAY",
       "fact_refs": [
         "F1"
@@ -62,103 +55,16 @@
       "id": "s02",
       "template": "problem-hit",
       "period": "present",
-      "narration": "Your hips sink. Your waist hangs over nothing.",
-      "key_word": "sink",
-      "visual": "The mattress becomes see-through. Hips and shoulders press down in blue, and a clear gap opens under the waist.",
+      "narration": "…",
+      "key_word": "…",
+      "visual": "The same object, same place: the flaw, in blue.",
+      "motion": "What gives way on the key word.",
+      "pace": "fast",
+      "importance": "media",
       "on_screen_text": null,
       "fact_refs": [
         "F1"
       ],
-      "assets": [],
-      "sfx": "impact-bass-1",
-      "hold": false,
-      "start": null,
-      "end": null,
-      "words": [],
-      "audio": null
-    },
-    {
-      "id": "s03",
-      "template": "fix-snap",
-      "period": "present",
-      "narration": "So we made foam that softens with your warmth, and fills the gap.",
-      "key_word": "softens",
-      "visual": "Warmth spreads from the body into the foam as a soft amber stain. Exactly where it arrives, the foam turns soft and flows up into the gap under the waist.",
-      "on_screen_text": "MEMORY FOAM",
-      "fact_refs": [
-        "F2"
-      ],
-      "tech": {
-        "why": "hips sink while the waist hangs over nothing",
-        "name": "memory foam",
-        "how": "foam turns softer where body heat reaches it, so it flows around every curve",
-        "better": "the gap under the waist is filled",
-        "word": "foam",
-        "status": "exists"
-      },
-      "assets": [],
-      "sfx": "pop",
-      "hold": false,
-      "start": null,
-      "end": null,
-      "words": [],
-      "audio": null
-    },
-    {
-      "id": "s04",
-      "template": "problem-hit",
-      "period": "present",
-      "narration": "But foam only gives way. It never pushes back.",
-      "key_word": "pushes",
-      "visual": "The body slowly sinks deeper. The foam yields everywhere and pushes nowhere.",
-      "on_screen_text": null,
-      "fact_refs": [
-        "F2"
-      ],
-      "assets": [],
-      "sfx": null,
-      "hold": false,
-      "start": null,
-      "end": null,
-      "words": [],
-      "audio": null
-    },
-    {
-      "id": "s05",
-      "template": "cutaway",
-      "period": "present",
-      "narration": "So engineers built a thousand columns, with a motor to push each one.",
-      "key_word": "motor",
-      "visual": "The foam splits into many slim ivory columns. In cutaway, a small motor under each one pushes its rod straight up, one after another, like piano keys.",
-      "on_screen_text": "BUILT IN A LAB",
-      "fact_refs": [
-        "F3"
-      ],
-      "tech": {
-        "why": "something must lift the parts that sink too deep",
-        "name": "linear actuators",
-        "how": "a small motor under every column pushes a rod straight up",
-        "better": "each part of the body gets its own push",
-        "word": "motor",
-        "status": "prototype"
-      },
-      "assets": [],
-      "sfx": "click-soft",
-      "hold": false,
-      "start": null,
-      "end": null,
-      "words": [],
-      "audio": null
-    },
-    {
-      "id": "s06",
-      "template": "time-jump",
-      "period": "present",
-      "narration": "Your century stops here. I watched the rest.",
-      "key_word": "rest",
-      "visual": "The bed of columns stays perfectly still. The bedroom around it dissolves into the bright museum of 2150. Otto's eye glows for an instant in the distance.",
-      "on_screen_text": null,
-      "fact_refs": [],
       "assets": [],
       "sfx": null,
       "hold": false,
@@ -171,143 +77,16 @@
       "id": "s07",
       "template": "problem-hit",
       "period": "future",
-      "narration": "But a thousand motors hum. And you wake.",
-      "key_word": "hum",
-      "visual": "Every motor trembles. The vibration climbs the columns as thin blue rings and reaches the sleeper's head. The eyes open.",
+      "narration": "…",
+      "key_word": "…",
+      "visual": "The object with one part gone.",
+      "motion": "What leaves, then what stays.",
+      "pace": "slow",
+      "importance": "media",
       "on_screen_text": "IMAGINED",
-      "fact_refs": [],
-      "assets": [],
-      "sfx": null,
-      "hold": false,
-      "start": null,
-      "end": null,
-      "words": [],
-      "audio": null
-    },
-    {
-      "id": "s08",
-      "template": "cutaway",
-      "period": "future",
-      "narration": "So motors became muscles. Current tightens a gold ring, and soft gel rises. No sound.",
-      "key_word": "gel",
-      "visual": "One column, huge, in cutaway: a soft translucent gel core with gold rings around it. A spark of light runs down, the rings squeeze, the gel grows taller and lifts the ivory cap. The blue rings of noise fade to nothing.",
-      "on_screen_text": "ARTIFICIAL MUSCLE",
       "fact_refs": [
-        "F4"
+        "F3"
       ],
-      "tech": {
-        "why": "motors hum and wake you",
-        "name": "artificial muscle",
-        "how": "current makes gold rings squeeze a soft gel, so the gel grows taller and lifts the column",
-        "better": "the bed moves without a sound",
-        "word": "gel",
-        "status": "imagined"
-      },
-      "assets": [],
-      "sfx": "chime",
-      "hold": false,
-      "start": null,
-      "end": null,
-      "words": [],
-      "audio": null
-    },
-    {
-      "id": "s09",
-      "template": "problem-hit",
-      "period": "future",
-      "narration": "But a bed this close traps your heat.",
-      "key_word": "heat",
-      "visual": "The columns hug the body perfectly. Heat gathers under the back with nowhere to go, a dense amber glow, while the feet at the other end turn blue.",
-      "on_screen_text": null,
-      "fact_refs": [
-        "F5"
-      ],
-      "assets": [],
-      "sfx": null,
-      "hold": false,
-      "start": null,
-      "end": null,
-      "words": [],
-      "audio": null
-    },
-    {
-      "id": "s10",
-      "template": "cutaway",
-      "period": "future",
-      "narration": "So a heat pump carries it from your back to your feet.",
-      "key_word": "pump",
-      "visual": "Side cutaway of the base: a slim loop of liquid runs from head to foot. It picks up the amber glow under the back, leaving pale blue air behind, travels along the base and releases the same glow under the feet.",
-      "on_screen_text": "HEAT PUMP",
-      "fact_refs": [
-        "F6"
-      ],
-      "tech": {
-        "why": "the back burns while the feet stay cold",
-        "name": "heat pump",
-        "how": "like a fridge, a loop of liquid takes warmth from one place and releases it in another",
-        "better": "cool back, warm feet, no blanket",
-        "word": "pump",
-        "status": "imagined"
-      },
-      "assets": [],
-      "sfx": "whoosh-short",
-      "hold": false,
-      "start": null,
-      "end": null,
-      "words": [],
-      "audio": null
-    },
-    {
-      "id": "s11",
-      "template": "future-2050",
-      "period": "future",
-      "narration": "Cool back. Warm feet. The blanket has nothing left to do.",
-      "key_word": "nothing",
-      "visual": "Pale blue air above the back, amber air above the feet. The blanket slides off by itself, folds on the floor and fades.",
-      "on_screen_text": null,
-      "fact_refs": [],
-      "assets": [],
-      "sfx": "whoosh",
-      "hold": false,
-      "start": null,
-      "end": null,
-      "words": [],
-      "audio": null
-    },
-    {
-      "id": "s12",
-      "template": "problem-hit",
-      "period": "future",
-      "narration": "But your body changes, year after year.",
-      "key_word": "changes",
-      "visual": "The same sleeper grows older in three smooth steps. The shape in the columns stays young and no longer fits: gaps of blue light open.",
-      "on_screen_text": null,
-      "fact_refs": [],
-      "assets": [],
-      "sfx": null,
-      "hold": false,
-      "start": null,
-      "end": null,
-      "words": [],
-      "audio": null
-    },
-    {
-      "id": "s13",
-      "template": "fix-snap",
-      "period": "future",
-      "narration": "So sensors in every column remember each night, and prepare the next.",
-      "key_word": "sensors",
-      "visual": "A small light wakes inside each column when it is pressed. The lights join into the outline of a body. The sleeper stands up and leaves, and the columns keep the outline.",
-      "on_screen_text": "PRESSURE SENSORS",
-      "fact_refs": [],
-      "tech": {
-        "why": "a shape learned at twenty is wrong at sixty",
-        "name": "pressure sensors",
-        "how": "a sensor inside each column records how hard you press, and the bed starts from last night's shape",
-        "better": "it is already right before you lie down",
-        "word": "sensors",
-        "status": "imagined"
-      },
       "assets": [],
       "sfx": null,
       "hold": false,
@@ -318,8 +97,11 @@
     }
   ],
   "closing": {
-    "line": "The shape you saw at the start is yours. It is 2150, and the bed still remembers you.",
-    "visual": "Back in the museum. The empty bed, the same imprint as in the first second. One column at the height of the heart rises and falls, slowly, as if breathing.",
+    "line": "…",
+    "visual": "Back in the museum. The object alone.",
+    "motion": "The object does its strange thing once more, then stops.",
+    "pace": "slow",
+    "importance": "alta",
     "template": "end-loop",
     "assets": [],
     "start": null,

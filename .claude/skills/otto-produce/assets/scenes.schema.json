@@ -121,6 +121,26 @@
             "string",
             "null"
           ]
+        },
+        "motion": {
+          "type": "string",
+          "description": "che cosa si muove, separato da ciò che si vede"
+        },
+        "pace": {
+          "enum": [
+            "slow",
+            "steady",
+            "fast"
+          ],
+          "description": "ritmo della scena"
+        },
+        "importance": {
+          "enum": [
+            "alta",
+            "media",
+            "bassa"
+          ],
+          "description": "quanto pesa la scena: guida la spesa del director"
         }
       }
     },
@@ -233,6 +253,26 @@
           },
           "words": {
             "$ref": "#/$defs/words"
+          },
+          "motion": {
+            "type": "string",
+            "description": "che cosa si muove, separato da ciò che si vede"
+          },
+          "pace": {
+            "enum": [
+              "slow",
+              "steady",
+              "fast"
+            ],
+            "description": "ritmo della scena"
+          },
+          "importance": {
+            "enum": [
+              "alta",
+              "media",
+              "bassa"
+            ],
+            "description": "quanto pesa la scena: guida la spesa del director"
           }
         }
       }
@@ -282,6 +322,26 @@
         },
         "words": {
           "$ref": "#/$defs/words"
+        },
+        "motion": {
+          "type": "string",
+          "description": "che cosa si muove, separato da ciò che si vede"
+        },
+        "pace": {
+          "enum": [
+            "slow",
+            "steady",
+            "fast"
+          ],
+          "description": "ritmo della scena"
+        },
+        "importance": {
+          "enum": [
+            "alta",
+            "media",
+            "bassa"
+          ],
+          "description": "quanto pesa la scena: guida la spesa del director"
         }
       }
     }

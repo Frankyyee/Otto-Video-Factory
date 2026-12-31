@@ -118,6 +118,7 @@ def decide(ep, name, verdict, note):
         py(S["produce"] / "validate.py", ep, "--stage", "director")
         py(S["director"] / "chain_check.py", ep)
         if verdict == "approvato":
+            py(S["director"] / "script_check.py", ep)
             py(S["clip"] / "plan_check.py", ep)
     D = direction(ep)
     old = D.get(name, {})
@@ -185,6 +186,7 @@ def do_director(ep):
     py(S["produce"] / "validate.py", ep, "--stage", "director")
     py(S["director"] / "chain_check.py", ep)
     if not legacy(ep):
+        py(S["director"] / "script_check.py", ep)
         gate(ep, "script", "script-writer")
 
 

@@ -17,12 +17,12 @@ Niente è lì perché "è il futuro". La gravità esiste: un oggetto sta sospeso
 *The Museum of Ordinary Things*, anno 2150. Immenso, luminoso, tranquillo: archi bianchi, un grande lucernario circolare, pavimento chiaro e lucido, poche teche. Mai cupo né affollato. Tutti usano questi oggetti e nessuno ricorda più perché sono fatti così. Ogni oggetto conserva la memoria delle sue versioni precedenti, e solo il custode può entrarci.
 
 ## Otto
-Una presenza mistica e severa in un luogo sereno: il contrasto crea la tensione. Mai buffo, mai tenero. Gesti solenni, uno alla volta. L'immobilità fa più effetto del movimento. La sua voce sembra arrivare dal museo stesso.
+Una presenza mistica e severa in un luogo sereno: il contrasto crea la tensione. Mai buffo, mai tenero: fa sorridere perché è più intelligente di noi, non perché è ridicolo. Gesti solenni, uno alla volta. L'immobilità fa più effetto del movimento. La sua voce sembra arrivare dal museo stesso.
 
 **La sua storia.** La sua specie viveva pochi anni. Lui è l'unico che ha smesso di morire: ogni volta che una parte cedeva, il museo l'ha sostituita. Nessuno sa quanta parte di lui sia ancora viva. Ogni tentacolo custodisce ricordi diversi, e uno si rifiuta di raccontare i suoi.
 
 ## La voce
-Profonda, lenta, precisa. Frasi brevi e pause vere. Non spiega come un insegnante: rivela, come chi ha visto tutto. L'ironia è rara, secca e fredda.
+Profonda, sicura, brillante. Ritmo svelto, con poche pause scelte bene. È un vecchio saggio che si diverte: osserva gli umani da fuori, con gli occhi di un polpo, e dice con calma cose acute. L'ironia è regolare, secca, detta senza ridere. Non spiega come un insegnante: fa capire.
 
 ## Misteri di lunga durata
 - Una vetrina vuota con la targhetta "2051".

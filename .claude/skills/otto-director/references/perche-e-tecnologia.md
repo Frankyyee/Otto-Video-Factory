@@ -41,7 +41,7 @@ Usa `"structure": "today-to-2150"`. Nella scena che presenta la miglioria compil
 - `visual` deve mostrare il meccanismo mentre lavora, di solito in uno spaccato (`cutaway`).
 
 ## Quanto spazio
-Con 140-175 parole bastano **4 o 5 migliorie**. Meglio quattro capite che sei elencate. Schema di una miglioria, circa 25 parole:
+Con 165-195 parole bastano **4 o 5 migliorie**. Meglio quattro capite che sei elencate. Schema di una miglioria, circa 25 parole:
 
 > *But a thousand motors hum, and you wake.* (perché) *So motors became muscles. Current tightens a gold ring, and soft gel rises.* (tecnologia) *No sound.* (vantaggio)
 

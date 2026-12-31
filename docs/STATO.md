@@ -20,6 +20,7 @@ Aggiornato: 30 dicembre 2026
 - `bed-2150`: storia e copione nuovi, con perché, tecnologia e vantaggio per ogni miglioria. Da giudicare. `bed-2050` è superato.
 - Immagine approvata: Otto senza oggetti sullo sfondo. Letto del 2150 (`brand/objects/letto-2150.jpg`): proposta, da confermare.
 - Collegamento a ElevenLabs per la voce finale e skill `otto-clips` per le clip di Higgsfield. Spenti: servono chiave, voce, piano e il sì alla spesa.
+- `script-writer` riscritto e provato su tre storie. Copioni in `_archivio/prove-copioni/`, da approvare. Il copione di `bed-2150` va riscritto con le regole nuove: non passa `script_check.py`.
 
 ## Prossimi passi, in ordine
 1. ~~Migliorare `story-writer`~~ fatto. Ombrello e occhiali usano entrambi le lamelle: non pubblicarli vicini
@@ -34,6 +35,7 @@ Aggiornato: 30 dicembre 2026
 - Ogni video parte dall'oggetto di oggi.
 - Otto resta com'è in `brand/otto-reference.png`.
 - L'anno è il **2150**.
+- Otto è brillante e saggio: voce profonda e sicura da ElevenLabs, ritmo veloce, battute intelligenti.
 - Ogni novità dell'oggetto spiega nel video perché serve, quale tecnologia usa e come funziona, che cosa migliora.
 - Gli oggetti non devono stare sospesi contro la gravità senza motivo.
 - **Aspetto degli oggetti:** futuristico come l'immagine del letto. Ogni forma ha un perché nella storia.

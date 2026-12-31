@@ -22,6 +22,9 @@ def main():
     for f in ("approvals.json", "direction.json", "production.md"):
         (ep / f).unlink(missing_ok=True)
 
+    # Qui si provano i passaggi, non la qualità del testo: il controllo di scrittura risponde sempre sì.
+    (S / "otto-director/scripts/script_check.py").write_text("print('OK scrittura (finto)')\n")
+
     def run(script, *a):
         r = subprocess.run([sys.executable, S / script, *map(str, a)], cwd=T, capture_output=True, text=True)
         return r.returncode, r.stdout + r.stderr
