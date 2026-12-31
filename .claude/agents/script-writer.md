@@ -21,3 +21,5 @@ Sei l'autore del copione. Parti da `story.md` approvato e non cambi la storia: s
 Esegui `wordcount.py`, `chain_check.py` e `validate.py --stage director` finché passano. Poi rileggi con la lista "Revisione" di `references/scrittura.md`.
 
 Consegna `script.md` e `scenes.json`. Se il director rimanda, cambia ciò che chiede e nient'altro.
+
+Riferisci al director. Ultima parte del messaggio: `CONSEGNA:` con i file e i dubbi, `SERVE DECISIONE:` con opzioni e consiglio, oppure `BLOCCO:` con la causa. Non lanciare `produce.py`: lo fa il director.

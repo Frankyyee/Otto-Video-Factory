@@ -44,7 +44,7 @@ def write() -> Path:
                 msg = f"In corso: {name.lower()}"
             cells.append(f'<li class="{state.replace(" ", "-")}"><b>{MARK[state]} {name}</b>{who}</li>')
         if done:
-            msg = "Video consegnato"
+            msg = "Video consegnato" if (p.parent / "final/video.mp4").is_file() else "Consegnato, ma il file del video non è in questa copia"
         cards.append(f"<article><h2>{html.escape(p.parent.name)}</h2><ol>{''.join(cells)}</ol><p>{html.escape(msg)}</p>"
                      f"<p class=muted>Ultimo passo: {html.escape(st.get('updated', '')[:19].replace('T', ' '))} UTC</p></article>")
     out = o.root() / "ledger/board.html"

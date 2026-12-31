@@ -1,0 +1,42 @@
+[
+  {
+    "query": "Fammi il video di Otto sulla porta",
+    "should_trigger": true
+  },
+  {
+    "query": "A che punto è l'episodio door?",
+    "should_trigger": true
+  },
+  {
+    "query": "Riprendi la produzione di bed che si era interrotta",
+    "should_trigger": true
+  },
+  {
+    "query": "Quanto abbiamo speso questo mese?",
+    "should_trigger": true
+  },
+  {
+    "query": "Ok pubblicalo su TikTok",
+    "should_trigger": true
+  },
+  {
+    "query": "Fammi un video di compleanno per mia sorella",
+    "should_trigger": false
+  },
+  {
+    "query": "Migliora l'agente story-writer",
+    "should_trigger": false
+  },
+  {
+    "query": "Quanto costa un abbonamento a Kling?",
+    "should_trigger": false
+  },
+  {
+    "query": "Correggi lo script check.py",
+    "should_trigger": false
+  },
+  {
+    "query": "Spiegami come funziona GitHub",
+    "should_trigger": false
+  }
+]

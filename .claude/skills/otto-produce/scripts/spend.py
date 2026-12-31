@@ -17,6 +17,7 @@ import sys
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
+import consenso
 import ottolib as o
 
 HEAD = ["date", "episode", "service", "model", "credits", "outcome"]
@@ -37,13 +38,6 @@ def used(service, episode=None, month=None):
                and (episode is None or r["episode"] == episode) and (month is None or r["date"].startswith(month)))
 
 
-def approved(episode, service):
-    """Crediti a cui Francesco ha detto sì per questo episodio. Senza la sua frase, il sì non vale."""
-    p = o.episode_dir(episode) / "approvals.json"
-    s = json.loads(p.read_text("utf8")).get("spend", {}) if p.is_file() else {}
-    return float(s.get(service) or 0) if str(s.get("words") or "").strip() and s.get("date") else 0.0
-
-
 def guard(episode, service, model, credits):
     """Si ferma se la spesa non è autorizzata, supera i limiti o ripete una generazione fallita."""
     S = o.config()["spend"]
@@ -51,11 +45,11 @@ def guard(episode, service, model, credits):
         raise o.OttoError(f"Servizio sconosciuto: {service}. Ammessi: {', '.join(SERVICES)}")
     if credits <= 0:
         raise o.OttoError("Indica il costo in crediti letto sull'account, maggiore di zero.")
+    yes, left = consenso.spend_left(episode, service)
+    if credits > left:
+        raise o.OttoError(f"Spesa bloccata: Francesco ha approvato {yes:.0f} crediti {service} per '{episode}', ne restano {left:.0f} e ne servono {credits:.0f}. Termina con SERVE DECISIONE.")
     if not S["final_enabled"]:
         raise o.OttoError("Spesa bloccata: spend.final_enabled è false in config.json. Si accende solo dopo il sì di Francesco.")
-    yes, done = approved(episode, service), used(service, episode)
-    if done + credits > yes:
-        raise o.OttoError(f"Spesa bloccata: '{episode}' userebbe {done + credits:.0f} crediti {service}, Francesco ne ha approvati {yes:.0f}.")
     cap, month = S["monthly_credits"][service], used(service, month=dt.date.today().isoformat()[:7])
     if month + credits > cap:
         raise o.OttoError(f"Spesa bloccata: {month + credits:.0f} crediti {service} questo mese, tetto {cap}.")
@@ -112,7 +106,7 @@ def run():
     else:
         print("  Clip Higgsfield   nessuna prevista. Per aggiungerle: skill otto-clips")
     print("  Resto             0: disegni, montaggio, musica ed effetti sono locali")
-    print("Per procedere: il sì di Francesco in approvals.json con i crediti di ogni servizio, poi final_enabled=true in config.json.")
+    print("Per procedere: il capo registra il sì di Francesco per ogni servizio (capo.py si), poi final_enabled=true in config.json.")
 
 
 if __name__ == "__main__":

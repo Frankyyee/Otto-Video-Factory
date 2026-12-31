@@ -36,7 +36,7 @@ Leggi docs/brief_agenti.md: la Parte 1 e la sezione STORY-WRITER. Lavora solo su
 **Per produrre un video di prova, gratis:**
 
 ```
-Produci l'episodio bed-2150 in modalità gratuita.
+Continua bed-2150, in prova gratuita.
 ```
 
 **Per sapere a che punto siamo:**
@@ -73,7 +73,7 @@ Poi Claude installa il resto con `bash scripts/setup.sh`. Lo stesso comando prep
 ## Comandi utili
 
 ```bash
-python3 .claude/skills/otto-produce/scripts/produce.py status        # stato degli episodi
+python3 .claude/skills/otto-capo/scripts/capo.py stato               # stato vero, spese, avvisi
 python3 .claude/skills/otto-produce/scripts/produce.py resume <id>   # riprende un episodio
 python3 scripts/check.py                                             # controllo prima di salvare
 ```

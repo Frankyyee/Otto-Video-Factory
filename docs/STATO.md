@@ -8,6 +8,13 @@ Aggiornato: 31 dicembre 2026
 - Il controllo delle storie chiede anche curiosità, obiezione, stati dell'oggetto, prove e un perché per ogni forma.
 - `director` riscritto, con due skill nuove: `otto-occhio` (giudicare) e `otto-clip` (dove spendere, prompt, costi). Il gusto di Francesco è in `brand/gusto_francesco.md`.
 - Un video con voti sotto 4 non si consegna più da solo dopo due giri: decide Francesco. Il copione si approva solo con `production.md`.
+Aggiornato: 30 dicembre 2026
+
+## Fatto
+- Sei agenti in `.claude/agents/` e sette skill `otto-*`.
+- `capo` riscritto, con la skill `otto-capo`: stato letto dai file, decisioni e sì registrati, avvisi su crediti e lavori interrotti.
+- I sì di Francesco sono un blocco vero: senza, `spend.py guard` ferma le spese e `capo.py pubblicabile` ferma gli invii. Se video o testi cambiano, il sì decade.
+- Passaggi tra gli agenti allineati, con una prova automatica: `.claude/skills/otto-capo/scripts/prova_passaggi.py`.
 - Approvazioni del director, lavagna `ledger/board.html`, conferma prima delle spese.
 - Episodi di prova `bed` e `door`, con la struttura vecchia che partiva dalla storia antica.
 - `bed-2150`: storia e copione nuovi, con perché, tecnologia e vantaggio per ogni miglioria. Da giudicare. `bed-2050` è superato.
@@ -45,6 +52,8 @@ Aggiornato: 31 dicembre 2026
 - Il director è stato provato su immagini, storie, copioni e un piano, mai su un video finale né su una clip vera.
 - `brand/stile_otto.md` chiede un museo chiaro, ma le immagini approvate hanno toni medi: da chiarire con Francesco.
 - Gli agenti non hanno ancora lavorato insieme.
+- Nel cloud gli agenti non possono avviarne altri: il director lo chiede al capo con `AFFIDA:`. Funziona, ma il capo deve restare aperto finché il video non è finito.
+- Il blocco delle spese vale se l'agente lancia `spend.py guard`. In più ogni strumento a pagamento chiede conferma a Francesco.
 - Nei video c'è ancora l'Otto provvisorio, `brand/otto/otto.svg`. Quello definitivo va diviso in livelli per poterlo animare.
 - Il collegamento a ElevenLabs è provato con un servizio finto, non con l'account vero. Nessuna clip Higgsfield è ancora stata generata.
 - I social non sono ancora collegati.

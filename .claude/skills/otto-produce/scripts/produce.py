@@ -7,7 +7,7 @@
   produce.py batch <n>             prepara i prossimi n argomenti di topics.md
   produce.py retry <episodio>      azzera i tentativi di un passaggio fermo, dopo aver corretto la causa
   produce.py quote <episodio>      preventivo della modalità final
-  produce.py final <episodio>      passa alla versione finale, solo dopo il sì di Francesco in approvals.json
+  produce.py final <episodio>      passa alla versione finale, solo dopo il sì di Francesco registrato dal capo
   produce.py approve <episodio> story|script --note "…"   il director approva, e la produzione va avanti
   produce.py reject  <episodio> story|script --note "…"   il director rimanda, dicendo che cosa cambiare
   produce.py board                 riscrive la lavagna ledger/board.html
@@ -30,7 +30,7 @@ SK = HERE.parents[2]
 sys.path.insert(0, str(HERE.parent))
 import ottolib as o
 import board
-import spend
+import consenso
 import story_check
 
 STEPS = ["story", "director", "voice", "art", "hook", "animate", "qc", "delivery"]
@@ -194,9 +194,12 @@ def do_voice(ep):
     py(S["produce"] / "validate.py", ep, "--stage", "voice")
 
 
+def missing_art(ep):
+    return [n for n in [*(s["id"] for s in o.load_scenes(ep)["scenes"]), "object-2050"] if not (o.episode_dir(ep) / f"assets/{n}.svg").is_file()]
+
+
 def do_art(ep):
-    d, sc = o.episode_dir(ep) / "assets", o.load_scenes(ep)
-    miss = [n for n in [*(s["id"] for s in sc["scenes"]), "object-2050"] if not (d / f"{n}.svg").is_file()]
+    miss = missing_art(ep)
     if miss:
         raise NeedsAgent(f"editor: usa la skill otto-art per disegnare: {', '.join(m + '.svg' for m in miss)}")
     py(S["art"] / "library.py", "assign", ep)
@@ -236,9 +239,8 @@ def do_qc(ep):
         return
     if R.get("giro", 1) < 2:
         raise NeedsAgent(f"editor: voti sotto 4 ({', '.join(low)}): segui le note in da_correggere di review.json, poi il director riguarda il video e lo riscrive con \"giro\": 2")
-    ok = o.episode_dir(ep) / "approvals.json"
-    if not (ok.is_file() and json.loads(ok.read_text("utf8")).get("weak", {}).get("words")):
-        raise NeedsAgent(f"capo: dopo due giri restano deboli {', '.join(low)}. Decide Francesco: accettarlo così (la sua frase in approvals.json, \"weak\": {{\"words\": \"…\"}}), un altro giro o cambiare idea")
+    if not consenso.weak_ok(ep):
+        raise NeedsAgent(f"capo: dopo due giri restano deboli {', '.join(low)}. Decide Francesco: accettarlo così (capo.py si {ep} voti --parole \"…\"), un altro giro o cambiare idea")
 
 
 def do_delivery(ep):
@@ -268,13 +270,21 @@ def advance(ep, stop_after=None):
 
 def lost(ep, step):
     """Nel cloud i file pesanti non sono nel repository: se manca il risultato, il passaggio si rifà."""
-    f = {"voice": "audio/mix.wav", "hook": "hook/hook.html", "animate": "composition/renders/video.mp4"}.get(step)
+    if step == "art":
+        return bool(missing_art(ep))
+    f = {"voice": "audio/mix.wav", "hook": "hook/hook.html", "animate": "composition/renders/video.mp4", "delivery": "final/video.mp4"}.get(step)
     return bool(f) and not (o.episode_dir(ep) / f).is_file()
 
 
 def steps(ep, stop_after=None):
+    if consenso.video_ok(ep):
+        print(f"FATTO: episodes/{ep}/final/video.mp4 è già approvato da Francesco, non lo rifaccio. Se vuole cambiarlo, il capo lo riapre con capo.py riapri {ep}")
+        return 0
     st = load(ep)
     if o.episode_dir(ep).joinpath("scenes.json").is_file() and o.load_scenes(ep)["mode"] == "final":
+        if not consenso.load(ep).get("spend"):
+            print(f"PROSSIMO: capo: '{ep}' è in modalità final e non c'è un sì di Francesco alla spesa. Preventivo: produce.py quote {ep}")
+            return 0
         ready(ep)
     for step in STEPS:
         x = st["steps"].setdefault(step, {"state": "da fare", "tries": 0})
@@ -324,8 +334,8 @@ def ready(ep):
         raise o.OttoError("Versione finale spenta (spend.final_enabled in config.json). Mostra il preventivo con produce.py quote e aspetta il sì di Francesco.")
     if not cfg["voice"]["final"]["voice"]:
         raise o.OttoError("Manca la voce definitiva di Otto: voice.final.voice in config.json.")
-    if not spend.approved(ep, "elevenlabs"):
-        raise o.OttoError(f"Manca il sì di Francesco in episodes/{ep}/approvals.json, con i crediti ElevenLabs approvati e la sua frase.")
+    if not consenso.spend_left(ep, "elevenlabs")[0]:
+        raise o.OttoError(f"Manca il sì di Francesco ai crediti ElevenLabs per '{ep}'. Lo registra il capo: capo.py si {ep} spesa …")
 
 
 def final(ep):
@@ -360,7 +370,8 @@ def status(ep):
     for k in STEPS:
         x = st["steps"].get(k, {"state": "da fare"})
         changed = x["state"] == "fatto" and x.get("input") != fingerprint(ep, k)
-        note = "  file in ingresso cambiati: verrà rifatto" if changed else f"  {x['waiting']}" if x.get("waiting") else f"  {x['error'][:160]}" if x.get("error") else ""
+        gone = x["state"] == "fatto" and lost(ep, k)
+        note = "  il risultato non è qui: verrà rifatto" if gone else "  file in ingresso cambiati: verrà rifatto" if changed else f"  {x['waiting']}" if x.get("waiting") else f"  {x['error'][:160]}" if x.get("error") else ""
         print(f"  {k:9} {x['state']:9} {str(x.get('seconds', '')):>7}{'s' if x.get('seconds') is not None else ' '} eseguito {x.get('runs', 0)} volte{note}")
 
 
