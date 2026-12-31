@@ -44,7 +44,7 @@ Doubt left: if the bed can live your night without you, who is it moving for?
 
 ## Narration
 - hook: Nobody is in this bed. Watch it turn over.
-- s01: Last night, you slid a hand under your waist. Your bed needed help.
+- s01: Last night, you pushed a pillow under your waist. Your bed needed help.
 - s02: It is flat. You are not.
 - s03: Memory foam softens where you are warm, and fills the gap.
 - s04: You sink, and it never pushes back. Perfect for me. I have no bones.
@@ -58,7 +58,7 @@ Doubt left: if the bed can live your night without you, who is it moving for?
 - s12: Cool back. Warm feet. Your blanket retires.
 - s13: Nothing bothers you, so you stop turning. By morning, your arm is numb.
 - s14: While you still turned, each ring felt it. The bed remembers.
-- s15: So a slow wave rolls you over, as you once did.
+- s15: A wave rolls you over again, and only your arm wakes.
 - s16: You get up. The bed keeps turning.
 - closing: Nobody is in this bed. That was you, last night.
 
@@ -69,6 +69,7 @@ Doubt left: if the bed can live your night without you, who is it moving for?
 - s06 "nobody sleeps": che il rumore svegli è un'ipotesi. Nessuna fonte sul rumore di quel letto.
 - s13: nessuno studio trovato dimostra che chi sta comodo smette di girarsi. È nella parte immaginata.
 - s14 "each ring felt it": oggi un muscolo artificiale misura solo spostamenti molto piccoli (F9). Che un letto ricordi una notte è immaginato.
+- s15 "only your arm wakes": cambiare posizione può far tornare il sangue nelle zone schiacciate, ma il braccio addormentato dipende soprattutto dai nervi compressi (F8). Che il letto lo faccia senza svegliarti è immaginato.
 
 ## Post
 Description: An empty bed that turns over in its sleep. Follow it back to yours, one flaw at a time, and find out who is moving.

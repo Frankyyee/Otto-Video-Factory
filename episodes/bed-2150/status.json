@@ -1,0 +1,57 @@
+{
+  "episode": "bed-2150",
+  "created": "2026-12-31T11:50:54+00:00",
+  "steps": {
+    "story": {
+      "state": "fatto",
+      "tries": 0,
+      "started": "2026-12-31T11:51:39+00:00",
+      "seconds": 0.0,
+      "input": "49f628926bf8b394",
+      "finished": "2026-12-31T11:51:39+00:00",
+      "runs": 1
+    },
+    "director": {
+      "state": "fatto",
+      "tries": 0,
+      "started": "2026-12-31T11:55:58+00:00",
+      "seconds": 0.2,
+      "input": "697b1ce1af3c2e41",
+      "finished": "2026-12-31T11:55:58+00:00",
+      "runs": 1
+    },
+    "voice": {
+      "state": "fatto",
+      "tries": 0,
+      "started": "2026-12-31T11:55:58+00:00",
+      "input": "0b4801bb81bf86ba",
+      "seconds": 86.7,
+      "finished": "2026-12-31T11:57:25+00:00",
+      "runs": 1
+    },
+    "art": {
+      "state": "da fare",
+      "tries": 0,
+      "started": "2026-12-31T11:57:25+00:00",
+      "waiting": "editor: scrivi il film di 'bed-2150' in film/film.js, con immagini in film/assets e suoni in film/sounds.json (skill otto-art e otto-animate)",
+      "seconds": 0.0
+    },
+    "hook": {
+      "state": "da fare",
+      "tries": 0
+    },
+    "animate": {
+      "state": "da fare",
+      "tries": 0
+    },
+    "qc": {
+      "state": "da fare",
+      "tries": 0
+    },
+    "delivery": {
+      "state": "da fare",
+      "tries": 0
+    }
+  },
+  "updated": "2026-12-31T11:57:25+00:00"
+}

@@ -37,10 +37,56 @@
     "visual": "Otto's warm museum from brand/otto-reference.png: sand-coloured arches, round skylight, golden light, reflections on the polished floor. The bed of 2150 rests on the floor, empty, seen from slightly above. Its ivory columns hold the deep imprint of a person lying on one side, facing us: round head, shoulder, narrow waist, hip, two bent knees, feet. It fills most of the bed and its shadow is dark against the ivory, so it reads as a person even at thumbnail size. Otto stands behind it, looking down at the shape.",
     "variant": "auto",
     "clip": null,
-    "start": null,
-    "end": null,
-    "words": [],
-    "audio": null,
+    "start": 0.0,
+    "end": 5.0,
+    "words": [
+      {
+        "text": "Nobody",
+        "start": 0.3,
+        "end": 0.839
+      },
+      {
+        "text": "is",
+        "start": 0.839,
+        "end": 0.999
+      },
+      {
+        "text": "in",
+        "start": 0.999,
+        "end": 1.159
+      },
+      {
+        "text": "this",
+        "start": 1.159,
+        "end": 1.399
+      },
+      {
+        "text": "bed.",
+        "start": 1.399,
+        "end": 1.879
+      },
+      {
+        "text": "Watch",
+        "start": 1.879,
+        "end": 2.199
+      },
+      {
+        "text": "it",
+        "start": 2.199,
+        "end": 2.439
+      },
+      {
+        "text": "turn",
+        "start": 2.439,
+        "end": 2.759
+      },
+      {
+        "text": "over.",
+        "start": 2.759,
+        "end": 3.045
+      }
+    ],
+    "audio": "episodes/bed-2150/audio/assets/voice/hook.wav",
     "motion": "From the first instant a slow wave crosses the columns: the imprint rolls onto its other side, knees last, exactly as a sleeper would.",
     "pace": "slow",
     "importance": "alta"
@@ -50,10 +96,10 @@
       "id": "s01",
       "template": "object-build",
       "period": "present",
-      "narration": "Last night, you slid a hand under your waist. Your bed needed help.",
-      "key_word": "hand",
-      "visual": "A dark bedroom of today, seen from above. A sleeper lies on one side on a flat bed with a pillow and a blanket.",
-      "motion": "One hand slides into the empty space between waist and mattress, and stays there.",
+      "narration": "Last night, you pushed a pillow under your waist. Your bed needed help.",
+      "key_word": "pillow",
+      "visual": "A dark bedroom of today, the whole bed from the side. A sleeper lies on one side, facing us, on a flat mattress, a blanket over the legs. A thick spare pillow lies on the mattress in front of her waist.",
+      "motion": "On 'pillow' the waist lifts a little and the spare pillow slides into the empty space under it; then, on 'help', the body sags, the pillow is squeezed back out and the space is empty again.",
       "pace": "fast",
       "importance": "media",
       "on_screen_text": "TODAY",
@@ -63,10 +109,76 @@
       "assets": [],
       "sfx": null,
       "hold": false,
-      "start": null,
-      "end": null,
-      "words": [],
-      "audio": null
+      "start": 5.0,
+      "end": 9.1667,
+      "words": [
+        {
+          "text": "Last",
+          "start": 5.18,
+          "end": 5.467
+        },
+        {
+          "text": "night,",
+          "start": 5.467,
+          "end": 5.707
+        },
+        {
+          "text": "you",
+          "start": 5.707,
+          "end": 5.867
+        },
+        {
+          "text": "pushed",
+          "start": 5.867,
+          "end": 6.187
+        },
+        {
+          "text": "a",
+          "start": 6.187,
+          "end": 6.267
+        },
+        {
+          "text": "pillow",
+          "start": 6.267,
+          "end": 6.667
+        },
+        {
+          "text": "under",
+          "start": 6.667,
+          "end": 6.907
+        },
+        {
+          "text": "your",
+          "start": 6.907,
+          "end": 7.067
+        },
+        {
+          "text": "waist.",
+          "start": 7.067,
+          "end": 7.627
+        },
+        {
+          "text": "Your",
+          "start": 7.627,
+          "end": 7.867
+        },
+        {
+          "text": "bed",
+          "start": 7.867,
+          "end": 8.187
+        },
+        {
+          "text": "needed",
+          "start": 8.187,
+          "end": 8.587
+        },
+        {
+          "text": "help.",
+          "start": 8.587,
+          "end": 8.913
+        }
+      ],
+      "audio": "episodes/bed-2150/audio/assets/voice/s01.wav"
     },
     {
       "id": "s02",
@@ -85,10 +197,41 @@
       "assets": [],
       "sfx": "impact-bass-1",
       "hold": false,
-      "start": null,
-      "end": null,
-      "words": [],
-      "audio": null
+      "start": 9.1667,
+      "end": 11.1,
+      "words": [
+        {
+          "text": "It",
+          "start": 9.305,
+          "end": 9.465
+        },
+        {
+          "text": "is",
+          "start": 9.465,
+          "end": 9.625
+        },
+        {
+          "text": "flat.",
+          "start": 9.625,
+          "end": 9.945
+        },
+        {
+          "text": "You",
+          "start": 10.105,
+          "end": 10.345
+        },
+        {
+          "text": "are",
+          "start": 10.345,
+          "end": 10.505
+        },
+        {
+          "text": "not.",
+          "start": 10.505,
+          "end": 10.745
+        }
+      ],
+      "audio": "episodes/bed-2150/audio/assets/voice/s02.wav"
     },
     {
       "id": "s03",
@@ -115,10 +258,66 @@
       "assets": [],
       "sfx": "pop",
       "hold": false,
-      "start": null,
-      "end": null,
-      "words": [],
-      "audio": null
+      "start": 11.1,
+      "end": 14.8667,
+      "words": [
+        {
+          "text": "Memory",
+          "start": 11.227,
+          "end": 11.68
+        },
+        {
+          "text": "foam",
+          "start": 11.68,
+          "end": 12.08
+        },
+        {
+          "text": "softens",
+          "start": 12.08,
+          "end": 12.56
+        },
+        {
+          "text": "where",
+          "start": 12.56,
+          "end": 12.72
+        },
+        {
+          "text": "you",
+          "start": 12.72,
+          "end": 12.8
+        },
+        {
+          "text": "are",
+          "start": 12.8,
+          "end": 12.96
+        },
+        {
+          "text": "warm,",
+          "start": 12.96,
+          "end": 13.44
+        },
+        {
+          "text": "and",
+          "start": 13.44,
+          "end": 13.6
+        },
+        {
+          "text": "fills",
+          "start": 13.6,
+          "end": 14.08
+        },
+        {
+          "text": "the",
+          "start": 14.08,
+          "end": 14.24
+        },
+        {
+          "text": "gap.",
+          "start": 14.24,
+          "end": 14.612
+        }
+      ],
+      "audio": "episodes/bed-2150/audio/assets/voice/s03.wav"
     },
     {
       "id": "s04",
@@ -126,8 +325,8 @@
       "period": "present",
       "narration": "You sink, and it never pushes back. Perfect for me. I have no bones.",
       "key_word": "sink",
-      "visual": "From the foot of the bed: the sleeper lies at the bottom of a deep soft hollow, only the nose above the edge. In the dark doorway, one golden eye.",
-      "motion": "The body settles slowly deeper; then the golden eye in the doorway blinks once.",
+      "visual": "The whole bed from the side, foam cut open. The sleeper lies on one side at the bottom of a deep hollow, the foam standing higher than her shoulder at both ends. Behind the bed, a dark doorway with one large golden eye in it.",
+      "motion": "The whole body sinks slowly well below the top of the mattress, and the foam under it stays down; then the golden eye in the doorway blinks once.",
       "pace": "fast",
       "importance": "bassa",
       "on_screen_text": null,
@@ -137,10 +336,81 @@
       "assets": [],
       "sfx": null,
       "hold": false,
-      "start": null,
-      "end": null,
-      "words": [],
-      "audio": null
+      "start": 14.8667,
+      "end": 19.2333,
+      "words": [
+        {
+          "text": "You",
+          "start": 14.992,
+          "end": 15.047
+        },
+        {
+          "text": "sink,",
+          "start": 15.207,
+          "end": 15.367
+        },
+        {
+          "text": "and",
+          "start": 15.447,
+          "end": 15.607
+        },
+        {
+          "text": "it",
+          "start": 15.607,
+          "end": 15.767
+        },
+        {
+          "text": "never",
+          "start": 15.767,
+          "end": 16.007
+        },
+        {
+          "text": "pushes",
+          "start": 16.007,
+          "end": 16.407
+        },
+        {
+          "text": "back.",
+          "start": 16.407,
+          "end": 16.807
+        },
+        {
+          "text": "Perfect",
+          "start": 16.807,
+          "end": 17.207
+        },
+        {
+          "text": "for",
+          "start": 17.207,
+          "end": 17.367
+        },
+        {
+          "text": "me.",
+          "start": 17.367,
+          "end": 17.767
+        },
+        {
+          "text": "I",
+          "start": 17.767,
+          "end": 17.927
+        },
+        {
+          "text": "have",
+          "start": 17.927,
+          "end": 18.167
+        },
+        {
+          "text": "no",
+          "start": 18.167,
+          "end": 18.407
+        },
+        {
+          "text": "bones.",
+          "start": 18.407,
+          "end": 18.979
+        }
+      ],
+      "audio": "episodes/bed-2150/audio/assets/voice/s04.wav"
     },
     {
       "id": "s05",
@@ -167,10 +437,76 @@
       "assets": [],
       "sfx": "click-soft",
       "hold": false,
-      "start": null,
-      "end": null,
-      "words": [],
-      "audio": null
+      "start": 19.2333,
+      "end": 23.6,
+      "words": [
+        {
+          "text": "So",
+          "start": 19.359,
+          "end": 19.584
+        },
+        {
+          "text": "foam",
+          "start": 19.584,
+          "end": 19.984
+        },
+        {
+          "text": "became",
+          "start": 19.984,
+          "end": 20.384
+        },
+        {
+          "text": "columns.",
+          "start": 20.384,
+          "end": 21.024
+        },
+        {
+          "text": "A",
+          "start": 21.024,
+          "end": 21.184
+        },
+        {
+          "text": "motor",
+          "start": 21.184,
+          "end": 21.584
+        },
+        {
+          "text": "lifts",
+          "start": 21.584,
+          "end": 21.984
+        },
+        {
+          "text": "each",
+          "start": 21.984,
+          "end": 22.224
+        },
+        {
+          "text": "one",
+          "start": 22.224,
+          "end": 22.384
+        },
+        {
+          "text": "until",
+          "start": 22.384,
+          "end": 22.704
+        },
+        {
+          "text": "it",
+          "start": 22.704,
+          "end": 22.864
+        },
+        {
+          "text": "meets",
+          "start": 22.864,
+          "end": 23.184
+        },
+        {
+          "text": "you.",
+          "start": 23.184,
+          "end": 23.351
+        }
+      ],
+      "audio": "episodes/bed-2150/audio/assets/voice/s05.wav"
     },
     {
       "id": "s06",
@@ -178,8 +514,8 @@
       "period": "present",
       "narration": "Now nothing hangs, and nobody sleeps. A thousand motors hum.",
       "key_word": "hum",
-      "visual": "Inside the base, very close: a long row of small motors shaking on their mounts. Above them, through the columns, two open eyes.",
-      "motion": "The motors tremble out of step with each other, and the trembling climbs the columns up to the pillowless head.",
+      "visual": "The bed cut open from the side at night. Below, large, a row of small motors shaking on their mounts. Above, on the columns, a sleeper completely hidden under the blanket. Beside the bed, a lamp, switched off.",
+      "motion": "The motors shake out of step and the blanket shape shakes with them; on 'sleeps' the lamp snaps on and lights the whole room. Then, on 'hum', we drop inside the base, among the trembling motors.",
       "pace": "fast",
       "importance": "media",
       "on_screen_text": null,
@@ -189,10 +525,61 @@
       "assets": [],
       "sfx": null,
       "hold": false,
-      "start": null,
-      "end": null,
-      "words": [],
-      "audio": null
+      "start": 23.6,
+      "end": 27.7333,
+      "words": [
+        {
+          "text": "Now",
+          "start": 23.731,
+          "end": 24.018
+        },
+        {
+          "text": "nothing",
+          "start": 24.018,
+          "end": 24.338
+        },
+        {
+          "text": "hangs,",
+          "start": 24.338,
+          "end": 24.738
+        },
+        {
+          "text": "and",
+          "start": 24.818,
+          "end": 24.978
+        },
+        {
+          "text": "nobody",
+          "start": 24.978,
+          "end": 25.458
+        },
+        {
+          "text": "sleeps.",
+          "start": 25.458,
+          "end": 26.018
+        },
+        {
+          "text": "A",
+          "start": 26.018,
+          "end": 26.178
+        },
+        {
+          "text": "thousand",
+          "start": 26.178,
+          "end": 26.578
+        },
+        {
+          "text": "motors",
+          "start": 26.578,
+          "end": 27.138
+        },
+        {
+          "text": "hum.",
+          "start": 27.138,
+          "end": 27.481
+        }
+      ],
+      "audio": "episodes/bed-2150/audio/assets/voice/s06.wav"
     },
     {
       "id": "s07",
@@ -209,10 +596,66 @@
       "assets": [],
       "sfx": "whoosh",
       "hold": false,
-      "start": null,
-      "end": null,
-      "words": [],
-      "audio": null
+      "start": 27.7333,
+      "end": 31.4,
+      "words": [
+        {
+          "text": "I",
+          "start": 27.861,
+          "end": 27.974
+        },
+        {
+          "text": "guard",
+          "start": 27.974,
+          "end": 28.294
+        },
+        {
+          "text": "the",
+          "start": 28.294,
+          "end": 28.454
+        },
+        {
+          "text": "next",
+          "start": 28.454,
+          "end": 28.694
+        },
+        {
+          "text": "bed.",
+          "start": 28.694,
+          "end": 29.174
+        },
+        {
+          "text": "At",
+          "start": 29.174,
+          "end": 29.334
+        },
+        {
+          "text": "night,",
+          "start": 29.334,
+          "end": 29.654
+        },
+        {
+          "text": "it",
+          "start": 29.734,
+          "end": 29.974
+        },
+        {
+          "text": "turns",
+          "start": 29.974,
+          "end": 30.294
+        },
+        {
+          "text": "toward",
+          "start": 30.294,
+          "end": 30.774
+        },
+        {
+          "text": "me.",
+          "start": 30.774,
+          "end": 30.934
+        }
+      ],
+      "audio": "episodes/bed-2150/audio/assets/voice/s07.wav"
     },
     {
       "id": "s08",
@@ -237,10 +680,66 @@
       "assets": [],
       "sfx": "ping",
       "hold": false,
-      "start": null,
-      "end": null,
-      "words": [],
-      "audio": null
+      "start": 31.4,
+      "end": 36.2,
+      "words": [
+        {
+          "text": "Motors",
+          "start": 31.583,
+          "end": 32.063
+        },
+        {
+          "text": "became",
+          "start": 32.063,
+          "end": 32.463
+        },
+        {
+          "text": "muscles.",
+          "start": 32.463,
+          "end": 33.023
+        },
+        {
+          "text": "Electricity",
+          "start": 33.023,
+          "end": 33.663
+        },
+        {
+          "text": "tightens",
+          "start": 33.663,
+          "end": 34.223
+        },
+        {
+          "text": "a",
+          "start": 34.223,
+          "end": 34.303
+        },
+        {
+          "text": "ring,",
+          "start": 34.303,
+          "end": 34.623
+        },
+        {
+          "text": "and",
+          "start": 34.623,
+          "end": 34.783
+        },
+        {
+          "text": "gel",
+          "start": 34.783,
+          "end": 35.103
+        },
+        {
+          "text": "must",
+          "start": 35.263,
+          "end": 35.583
+        },
+        {
+          "text": "rise.",
+          "start": 35.583,
+          "end": 35.956
+        }
+      ],
+      "audio": "episodes/bed-2150/audio/assets/voice/s08.wav"
     },
     {
       "id": "s09",
@@ -259,10 +758,61 @@
       "assets": [],
       "sfx": null,
       "hold": false,
-      "start": null,
-      "end": null,
-      "words": [],
-      "audio": null
+      "start": 36.2,
+      "end": 39.8,
+      "words": [
+        {
+          "text": "My",
+          "start": 36.336,
+          "end": 36.556
+        },
+        {
+          "text": "arms",
+          "start": 36.556,
+          "end": 36.876
+        },
+        {
+          "text": "work",
+          "start": 36.876,
+          "end": 37.116
+        },
+        {
+          "text": "this",
+          "start": 37.116,
+          "end": 37.276
+        },
+        {
+          "text": "way.",
+          "start": 37.276,
+          "end": 37.676
+        },
+        {
+          "text": "Squeezed",
+          "start": 37.676,
+          "end": 38.236
+        },
+        {
+          "text": "thin,",
+          "start": 38.236,
+          "end": 38.636
+        },
+        {
+          "text": "they",
+          "start": 38.636,
+          "end": 38.876
+        },
+        {
+          "text": "grow",
+          "start": 38.876,
+          "end": 39.116
+        },
+        {
+          "text": "long.",
+          "start": 39.116,
+          "end": 39.516
+        }
+      ],
+      "audio": "episodes/bed-2150/audio/assets/voice/s09.wav"
     },
     {
       "id": "s10",
@@ -270,8 +820,8 @@
       "period": "future",
       "narration": "Silent columns follow every turn so closely, your back boils. Your feet never got the news.",
       "key_word": "boils",
-      "visual": "From the side at night, blanket on. A sleeper on ivory columns that touch the whole body, with no space left. At the far end, two bare feet stick out, pale blue.",
-      "motion": "The sleeper turns over and the columns close around the body at once; then dense amber heat gathers under the back with nowhere to go. On 'news' the pale toes curl, still cold.",
+      "visual": "From the side at night. A body completely hidden under the blanket, a high ridge at shoulder and hip, on ivory columns that touch it everywhere, with no space left.",
+      "motion": "The ridge under the blanket sinks flat, rolls toward us and rises again, and the columns close around it at once. The turn drags the blanket along: now the sleeper's face shows, facing us, and two bare feet stick out at the far end, pale blue. Then dense amber heat gathers under the back and, on 'news', stops well short of the feet, which stay pale blue.",
       "pace": "fast",
       "importance": "bassa",
       "on_screen_text": null,
@@ -279,10 +829,91 @@
       "assets": [],
       "sfx": null,
       "hold": false,
-      "start": null,
-      "end": null,
-      "words": [],
-      "audio": null
+      "start": 39.8,
+      "end": 45.5667,
+      "words": [
+        {
+          "text": "Silent",
+          "start": 39.929,
+          "end": 40.395
+        },
+        {
+          "text": "columns",
+          "start": 40.395,
+          "end": 40.955
+        },
+        {
+          "text": "follow",
+          "start": 40.955,
+          "end": 41.275
+        },
+        {
+          "text": "every",
+          "start": 41.275,
+          "end": 41.515
+        },
+        {
+          "text": "turn",
+          "start": 41.515,
+          "end": 41.835
+        },
+        {
+          "text": "so",
+          "start": 41.835,
+          "end": 42.075
+        },
+        {
+          "text": "closely,",
+          "start": 42.075,
+          "end": 42.555
+        },
+        {
+          "text": "your",
+          "start": 42.555,
+          "end": 42.635
+        },
+        {
+          "text": "back",
+          "start": 42.715,
+          "end": 43.035
+        },
+        {
+          "text": "boils.",
+          "start": 43.035,
+          "end": 43.675
+        },
+        {
+          "text": "Your",
+          "start": 43.675,
+          "end": 43.835
+        },
+        {
+          "text": "feet",
+          "start": 43.915,
+          "end": 44.235
+        },
+        {
+          "text": "never",
+          "start": 44.235,
+          "end": 44.475
+        },
+        {
+          "text": "got",
+          "start": 44.475,
+          "end": 44.715
+        },
+        {
+          "text": "the",
+          "start": 44.715,
+          "end": 44.875
+        },
+        {
+          "text": "news.",
+          "start": 44.875,
+          "end": 45.293
+        }
+      ],
+      "audio": "episodes/bed-2150/audio/assets/voice/s10.wav"
     },
     {
       "id": "s11",
@@ -291,7 +922,7 @@
       "narration": "A heat pump, like your fridge, carries that warmth to your feet.",
       "key_word": "carries",
       "visual": "The base cut open from the side. A loop of liquid runs under the columns, from the back to a smooth plate at the feet.",
-      "motion": "The liquid picks up the amber under the back, which turns cool blue, and lets it out through the plate; then the toes uncurl.",
+      "motion": "The liquid picks up the amber under the back, which turns cool blue, and lets it out through the plate; then the pale blue feet turn a warm skin colour, from heel to toe.",
       "pace": "steady",
       "importance": "media",
       "on_screen_text": "HEAT PUMP",
@@ -307,10 +938,71 @@
       "assets": [],
       "sfx": null,
       "hold": false,
-      "start": null,
-      "end": null,
-      "words": [],
-      "audio": null
+      "start": 45.5667,
+      "end": 49.1333,
+      "words": [
+        {
+          "text": "A",
+          "start": 45.673,
+          "end": 45.793
+        },
+        {
+          "text": "heat",
+          "start": 45.793,
+          "end": 46.033
+        },
+        {
+          "text": "pump,",
+          "start": 46.033,
+          "end": 46.273
+        },
+        {
+          "text": "like",
+          "start": 46.353,
+          "end": 46.513
+        },
+        {
+          "text": "your",
+          "start": 46.513,
+          "end": 46.673
+        },
+        {
+          "text": "fridge,",
+          "start": 46.673,
+          "end": 47.073
+        },
+        {
+          "text": "carries",
+          "start": 47.233,
+          "end": 47.633
+        },
+        {
+          "text": "that",
+          "start": 47.633,
+          "end": 47.793
+        },
+        {
+          "text": "warmth",
+          "start": 47.793,
+          "end": 48.273
+        },
+        {
+          "text": "to",
+          "start": 48.273,
+          "end": 48.433
+        },
+        {
+          "text": "your",
+          "start": 48.433,
+          "end": 48.673
+        },
+        {
+          "text": "feet.",
+          "start": 48.673,
+          "end": 48.882
+        }
+      ],
+      "audio": "episodes/bed-2150/audio/assets/voice/s11.wav"
     },
     {
       "id": "s12",
@@ -318,8 +1010,8 @@
       "period": "future",
       "narration": "Cool back. Warm feet. Your blanket retires.",
       "key_word": "blanket",
-      "visual": "The bed from the foot end: calm face far away, relaxed bare feet close, the blanket hanging over the edge.",
-      "motion": "The blanket slides off the edge, and lands softly on the floor.",
+      "visual": "Low, near the floor, from the side. The bed rises above us, the sleeper calm on her side, facing us, pale blue air at her back and amber air at her feet. The blanket covers her from shoulder to ankles and hangs over the near edge.",
+      "motion": "On 'blanket' the whole blanket slides off the near edge, uncovers her from shoulder to feet and lands softly on the floor in front of us. She does not move.",
       "pace": "fast",
       "importance": "bassa",
       "on_screen_text": null,
@@ -327,10 +1019,46 @@
       "assets": [],
       "sfx": "whoosh-short",
       "hold": false,
-      "start": null,
-      "end": null,
-      "words": [],
-      "audio": null
+      "start": 49.1333,
+      "end": 52.3,
+      "words": [
+        {
+          "text": "Cool",
+          "start": 49.32,
+          "end": 49.72
+        },
+        {
+          "text": "back.",
+          "start": 49.72,
+          "end": 49.96
+        },
+        {
+          "text": "Warm",
+          "start": 49.96,
+          "end": 50.28
+        },
+        {
+          "text": "feet.",
+          "start": 50.28,
+          "end": 50.6
+        },
+        {
+          "text": "Your",
+          "start": 50.68,
+          "end": 50.76
+        },
+        {
+          "text": "blanket",
+          "start": 50.84,
+          "end": 51.32
+        },
+        {
+          "text": "retires.",
+          "start": 51.32,
+          "end": 52.031
+        }
+      ],
+      "audio": "episodes/bed-2150/audio/assets/voice/s12.wav"
     },
     {
       "id": "s13",
@@ -338,8 +1066,8 @@
       "period": "future",
       "narration": "Nothing bothers you, so you stop turning. By morning, your arm is numb.",
       "key_word": "numb",
-      "visual": "From above, no blanket: the sleeper in exactly the same position, one arm trapped under the body. Dawn light is on the floor.",
-      "motion": "The only still moment of the film. Body and columns do not move at all, only the dawn light creeps across the floor; then the fingers of the trapped arm try to close, and fail.",
+      "visual": "Close from the side, no blanket: head, shoulder and the arm trapped underneath. She lies in exactly the same position as before. The columns under that arm are pressed down deepest of all. The gold rings below are dark.",
+      "motion": "The only still moment of the film. Body and columns do not move at all. Only the dawn light creeps along her, and everything it touches turns warm; then, on 'numb', it reaches the trapped arm, and the arm alone stays grey.",
       "pace": "slow",
       "importance": "media",
       "on_screen_text": null,
@@ -347,10 +1075,76 @@
       "assets": [],
       "sfx": null,
       "hold": true,
-      "start": null,
-      "end": null,
-      "words": [],
-      "audio": null
+      "start": 52.3,
+      "end": 56.7667,
+      "words": [
+        {
+          "text": "Nothing",
+          "start": 52.411,
+          "end": 52.861
+        },
+        {
+          "text": "bothers",
+          "start": 52.861,
+          "end": 53.261
+        },
+        {
+          "text": "you,",
+          "start": 53.261,
+          "end": 53.501
+        },
+        {
+          "text": "so",
+          "start": 53.501,
+          "end": 53.661
+        },
+        {
+          "text": "you",
+          "start": 53.661,
+          "end": 53.821
+        },
+        {
+          "text": "stop",
+          "start": 53.821,
+          "end": 53.981
+        },
+        {
+          "text": "turning.",
+          "start": 54.141,
+          "end": 54.781
+        },
+        {
+          "text": "By",
+          "start": 54.781,
+          "end": 54.941
+        },
+        {
+          "text": "morning,",
+          "start": 54.941,
+          "end": 55.341
+        },
+        {
+          "text": "your",
+          "start": 55.421,
+          "end": 55.581
+        },
+        {
+          "text": "arm",
+          "start": 55.581,
+          "end": 55.901
+        },
+        {
+          "text": "is",
+          "start": 55.901,
+          "end": 56.061
+        },
+        {
+          "text": "numb.",
+          "start": 56.061,
+          "end": 56.507
+        }
+      ],
+      "audio": "episodes/bed-2150/audio/assets/voice/s13.wav"
     },
     {
       "id": "s14",
@@ -358,8 +1152,8 @@
       "period": "future",
       "narration": "While you still turned, each ring felt it. The bed remembers.",
       "key_word": "felt",
-      "visual": "An earlier night, and the blanket is back: the same sleeper as in s10. Below, through the base window, the row of gold rings follows the outline of the body.",
-      "motion": "First the sleeper turns alone; then the rings under them light up one after another, copying that turn, and stay lit after the body has stopped.",
+      "visual": "An earlier night, and the blanket is back. From the side: above, the sleeper facing us, blanket up to her cheek. Below, large, the long base window with its row of dark gold rings.",
+      "motion": "First the body moves alone: she rolls away from us, the blanket is pulled right over her, and its ridge sinks flat and rises again on the far side. Then the rings copy that turn in gold light, in a clear order: hip, shoulder, head, knees last. They stay lit after the body has stopped.",
       "pace": "steady",
       "importance": "media",
       "on_screen_text": null,
@@ -368,26 +1162,82 @@
         "why": "a body that never turns presses on its own blood",
         "name": "a muscle that remembers",
         "how": "on the nights you still turned, the ring that squeezes the gel also measured how tall it stood, and the bed kept every height",
-        "better": "the bed can turn you later with your own movements",
+        "better": "the bed can turn you later with your own movements, and free the arm you lie on",
         "word": "ring",
         "status": "imagined"
       },
       "assets": [],
       "sfx": "sparkle",
       "hold": false,
-      "start": null,
-      "end": null,
-      "words": [],
-      "audio": null
+      "start": 56.7667,
+      "end": 60.3333,
+      "words": [
+        {
+          "text": "While",
+          "start": 56.887,
+          "end": 57.084
+        },
+        {
+          "text": "you",
+          "start": 57.084,
+          "end": 57.244
+        },
+        {
+          "text": "still",
+          "start": 57.244,
+          "end": 57.404
+        },
+        {
+          "text": "turned,",
+          "start": 57.404,
+          "end": 57.884
+        },
+        {
+          "text": "each",
+          "start": 57.884,
+          "end": 58.044
+        },
+        {
+          "text": "ring",
+          "start": 58.044,
+          "end": 58.364
+        },
+        {
+          "text": "felt",
+          "start": 58.364,
+          "end": 58.684
+        },
+        {
+          "text": "it.",
+          "start": 58.684,
+          "end": 58.924
+        },
+        {
+          "text": "The",
+          "start": 58.924,
+          "end": 59.084
+        },
+        {
+          "text": "bed",
+          "start": 59.084,
+          "end": 59.404
+        },
+        {
+          "text": "remembers.",
+          "start": 59.404,
+          "end": 60.044
+        }
+      ],
+      "audio": "episodes/bed-2150/audio/assets/voice/s14.wav"
     },
     {
       "id": "s15",
       "template": "future-2050",
       "period": "future",
-      "narration": "So a slow wave rolls you over, as you once did.",
-      "key_word": "wave",
-      "visual": "The finished bed whole, three-quarter view, resting on the floor, no blanket, the sleeper still on one side. Graphite base, ivory columns, gold rings in the window, blue air at the back, amber at the feet.",
-      "motion": "The order is reversed: first the gold rings light up in the same sequence as in s14, then the wave of columns rises and carries the sleeping body onto its other side.",
+      "narration": "A wave rolls you over again, and only your arm wakes.",
+      "key_word": "rolls",
+      "visual": "The finished bed whole, from the side and slightly above, resting on the floor, no blanket. The sleeper lies on her side, facing us, exactly as in s13, the trapped arm still grey. Graphite base, ivory columns, gold rings in the window, blue air at the back, amber at the feet.",
+      "motion": "The order is reversed. First, with the body still, the gold rings light up exactly as in s14: hip, shoulder, head, knees last. Then, on 'rolls', the near columns rise in the same order and tip her away from us. On 'arm' the trapped arm lifts clear of the columns and its colour floods back; right after, the crest of columns rises in front of her and hides her. The scene ends with the crest still high: the finished turn is seen in s16, in the imprint.",
       "pace": "fast",
       "importance": "alta",
       "on_screen_text": "2150 AD",
@@ -395,10 +1245,66 @@
       "assets": [],
       "sfx": null,
       "hold": false,
-      "start": null,
-      "end": null,
-      "words": [],
-      "audio": null
+      "start": 60.3333,
+      "end": 63.8,
+      "words": [
+        {
+          "text": "A",
+          "start": 60.457,
+          "end": 60.571
+        },
+        {
+          "text": "wave",
+          "start": 60.571,
+          "end": 60.971
+        },
+        {
+          "text": "rolls",
+          "start": 60.971,
+          "end": 61.291
+        },
+        {
+          "text": "you",
+          "start": 61.291,
+          "end": 61.451
+        },
+        {
+          "text": "over",
+          "start": 61.451,
+          "end": 61.611
+        },
+        {
+          "text": "again,",
+          "start": 61.611,
+          "end": 62.011
+        },
+        {
+          "text": "and",
+          "start": 62.011,
+          "end": 62.251
+        },
+        {
+          "text": "only",
+          "start": 62.251,
+          "end": 62.491
+        },
+        {
+          "text": "your",
+          "start": 62.491,
+          "end": 62.651
+        },
+        {
+          "text": "arm",
+          "start": 62.651,
+          "end": 62.971
+        },
+        {
+          "text": "wakes.",
+          "start": 62.971,
+          "end": 63.533
+        }
+      ],
+      "audio": "episodes/bed-2150/audio/assets/voice/s15.wav"
     },
     {
       "id": "s16",
@@ -406,8 +1312,8 @@
       "period": "future",
       "narration": "You get up. The bed keeps turning.",
       "key_word": "keeps",
-      "visual": "In Otto's warm museum from brand/otto-reference.png: sand-coloured arches, round skylight, golden light, reflections on the polished floor. The bed seen from slightly above, empty, with the deep imprint of a person lying on one side, facing us: round head, shoulder, narrow waist, hip, two bent knees, feet. It fills most of the bed and its shadow is dark against the ivory, so it reads as a person even at thumbnail size. At the edge of the image, the sleeper's bare feet walk away.",
-      "motion": "The feet leave, and in the empty bed the imprint begins to roll onto its other side.",
+      "visual": "In Otto's warm museum from brand/otto-reference.png: sand-coloured arches, round skylight, golden light, reflections on the polished floor. The bed seen from slightly above, empty, with the deep imprint of a person lying on one side, facing away from us, as s15 left it: round head, shoulder, narrow waist, hip, two bent knees, feet. It fills most of the bed and its shadow is dark against the ivory, so it reads as a person even at thumbnail size. The long shadow of a standing person falls across the bed and the bright floor.",
+      "motion": "On 'up' the standing shadow slides off the bed, across the floor and out of the image, and nobody is left. One beat of stillness; then, on 'keeps', the imprint begins to roll back toward us, with nobody in it.",
       "pace": "slow",
       "importance": "alta",
       "on_screen_text": null,
@@ -415,10 +1321,46 @@
       "assets": [],
       "sfx": null,
       "hold": false,
-      "start": null,
-      "end": null,
-      "words": [],
-      "audio": null
+      "start": 63.8,
+      "end": 66.3,
+      "words": [
+        {
+          "text": "You",
+          "start": 63.94,
+          "end": 64.1
+        },
+        {
+          "text": "get",
+          "start": 64.1,
+          "end": 64.26
+        },
+        {
+          "text": "up.",
+          "start": 64.26,
+          "end": 64.5
+        },
+        {
+          "text": "The",
+          "start": 64.5,
+          "end": 64.66
+        },
+        {
+          "text": "bed",
+          "start": 64.66,
+          "end": 64.98
+        },
+        {
+          "text": "keeps",
+          "start": 64.98,
+          "end": 65.3
+        },
+        {
+          "text": "turning.",
+          "start": 65.3,
+          "end": 65.78
+        }
+      ],
+      "audio": "episodes/bed-2150/audio/assets/voice/s16.wav"
     }
   ],
   "closing": {
@@ -426,10 +1368,61 @@
     "visual": "Same view as the first second, in Otto's warm museum from brand/otto-reference.png: sand-coloured arches, round skylight, golden light, reflections on the polished floor. The empty bed with the deep imprint of a person lying on one side, facing us: round head, shoulder, narrow waist, hip, two bent knees, feet. It fills most of the bed and its shadow is dark against the ivory, so it reads as a person even at thumbnail size. Otto behind it, his golden eye on the viewer.",
     "template": "end-loop",
     "assets": [],
-    "start": null,
-    "end": null,
-    "words": [],
-    "audio": null,
+    "start": 66.3,
+    "end": 70.8,
+    "words": [
+      {
+        "text": "Nobody",
+        "start": 66.494,
+        "end": 66.974
+      },
+      {
+        "text": "is",
+        "start": 66.974,
+        "end": 67.134
+      },
+      {
+        "text": "in",
+        "start": 67.134,
+        "end": 67.294
+      },
+      {
+        "text": "this",
+        "start": 67.294,
+        "end": 67.454
+      },
+      {
+        "text": "bed.",
+        "start": 67.454,
+        "end": 67.934
+      },
+      {
+        "text": "That",
+        "start": 67.934,
+        "end": 68.174
+      },
+      {
+        "text": "was",
+        "start": 68.174,
+        "end": 68.334
+      },
+      {
+        "text": "you,",
+        "start": 68.334,
+        "end": 68.574
+      },
+      {
+        "text": "last",
+        "start": 68.654,
+        "end": 68.974
+      },
+      {
+        "text": "night.",
+        "start": 68.974,
+        "end": 69.193
+      }
+    ],
+    "audio": "episodes/bed-2150/audio/assets/voice/closing.wav",
     "motion": "The imprint finishes its turn and settles into exactly the shape and place it had in the first second.",
     "pace": "slow",
     "importance": "media"
