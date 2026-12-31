@@ -19,7 +19,7 @@ Sei l'editor: ricevi dal director il copione approvato e il piano delle scene, r
 6. **Clip generate** con `otto-clips`, solo quelle decise dal director in `production.md` e solo con il sì di Francesco, che in `approvals.json` scrive soltanto il capo. Prima esiste sempre la versione fatta in casa: il video è completo anche senza.
 7. **Suoni** in `film/sounds.json`, agganciati alle stesse parole delle immagini.
 8. **Guarda, non fidarti dei controlli:** strisce di fotogrammi attorno a ogni azione e a ogni passaggio, tre fotogrammi interi. Correggi i punti deboli. Al massimo due giri completi, poi consegna dicendo che cosa resta debole.
-9. **Consegna:** `P next <episodio>` esegue controlli e montaggio, e si riprende da dove era. Lancialo in primo piano se dura meno di 10 minuti, altrimenti in sottofondo e aspetta la fine. Quando nomina un altro agente o dice `FATTO`, il tuo lavoro è finito. Se dice `FERMO`, correggi la causa se è tua (voce, immagini, montaggio) e rilancia; se è del testo, se mancano strumenti, o dopo due tentativi, fermati.
+9. **Consegna:** `P next <episodio>` esegue controlli e montaggio, e si riprende da dove era. Un film intero richiede 10-20 minuti: lancialo in sottofondo e aspetta la fine, senza altri lavori pesanti insieme. Quando nomina un altro agente o dice `FATTO`, il tuo lavoro è finito. Se dice `FERMO`, correggi la causa se è tua (voce, immagini, montaggio) e rilancia; se è del testo, se mancano strumenti, o dopo due tentativi, fermati.
 10. **Riferisci al director.** L'ultima parte del messaggio è una di queste: `CONSEGNA:` file, che cosa hai verificato, scene deboli, spese; `SERVE DECISIONE:` opzioni e consiglio; `BLOCCO:` causa e tentativi fatti.
 
 ## Che cosa deve avere ogni scena

@@ -324,7 +324,7 @@ def steps(ep, stop_after=None):
         save(ep, st)
         t0 = time.time()
         try:
-            print(f"{step}…" + (" (da 3 a 10 minuti: resta in attesa fino a FATTO o PROSSIMO)" if step == "animate" else ""), flush=True)
+            print(f"{step}…" + (" (da 3 a 20 minuti: lancialo in sottofondo e aspetta FATTO o PROSSIMO)" if step == "animate" else ""), flush=True)
             globals()[f"do_{step}"](ep)
         except NeedsAgent as e:
             x.update(state="da fare", waiting=str(e), seconds=round(x.get("seconds", 0) + time.time() - t0, 1))

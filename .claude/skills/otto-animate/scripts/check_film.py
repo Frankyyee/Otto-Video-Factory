@@ -48,7 +48,9 @@ def alive(video, sc, fps=30):
     bad = []
     k = int(1.5 * fps)
     calm = np.convolve(E, np.ones(k) / k, "valid")
-    slow = [i for i in range(0, len(calm), fps // 2) if calm[i] < 0.12]
+    still = [(s["start"], s["end"]) for s in sc["scenes"] if s.get("hold")]  # pause volute dal copione: "hold": true
+    meant = lambda i: any(min(b, i / fps + 1.5) - max(a, i / fps) > 0.5 for a, b in still)
+    slow = [i for i in range(0, len(calm), fps // 2) if calm[i] < 0.12 and not meant(i)]
     if slow:
         bad.append("quasi fermo per 1,5 s vicino a " + ", ".join(f"{i / fps:.1f}s" for i in slow[:6]))
     if E[: int(0.3 * fps)].mean() < 0.1:
@@ -65,7 +67,7 @@ def alive(video, sc, fps=30):
         i, a, b = int(t * fps), int(s["start"] * fps), int(s["end"] * fps)
         q = E[max(0, i - 12): i + 14].max() / (np.median(E[a:b]) + 0.05)
         table[s["id"]] = round(float(q), 1)
-        if q < 1.1:
+        if q < 1.1 and not s.get("hold"):
             weak.append(s["id"])
     if weak:
         bad.append(f"sulla parola chiave non succede nulla di visibile in: {', '.join(weak)}")
