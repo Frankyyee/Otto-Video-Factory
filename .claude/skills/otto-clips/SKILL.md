@@ -1,13 +1,13 @@
 ---
 name: otto-clips
-description: "Prepara, controlla e inserisce nel film di Otto le clip generate con Kling o Higgsfield, facendole sembrare lo stesso cartone. Da usare quando il director ha deciso una clip generata, per chiedere un preventivo o per valutare una clip arrivata."
+description: "Decide quali scene di un episodio di Otto fare in casa e quali generare con Higgsfield o Kling, scrive il piano di produzione con prompt, durata e costo, poi prepara, controlla e inserisce nel film le clip approvate. Da usare per production.md, per scrivere o correggere un prompt video, per un preventivo o per valutare una clip arrivata."
 ---
 
 # otto-clips
 
 Una clip generata serve solo dove un movimento organico è difficile da animare: Otto che nuota o si comprime, una persona che si alza. Oggetti che si trasformano, spaccati e spiegazioni si fanno in casa: lì servono precisione e continuità.
 
-Le scene le decide il director con `otto-clip`, che scrive il piano. Questa skill le prepara, le genera e le mette nel film.
+**Due momenti, due agenti.** Il `director` scrive il piano, `episodes/<id>/production.md`, con `references/piano.md`: scelta delle scene, prompt e costi. L'`editor` lo esegue con la procedura qui sotto. Modelli e costi letti: `references/modelli.md`.
 
 ## Collegamento
 Higgsfield si usa con il **connettore di Claude**, senza chiavi: spende i crediti del piano di Francesco e contiene anche i modelli Kling. Se gli strumenti `Higgsfield` non ci sono, chiudi con `BLOCCO:` e la soluzione per Francesco: in Claude, **Customize → Connectors**, connettore personalizzato `https://mcp.higgsfield.ai/mcp`, accesso, poi attivarlo in questa chat.
@@ -18,7 +18,7 @@ Prima esiste la versione fatta in casa, già nel film. La clip la copre soltanto
 ## Procedura
 `C` = `python3 .claude/skills/otto-clips/scripts/clips.py`
 
-1. **Piano.** Il director decide in `production.md`; tu scrivi `episodes/<id>/film/clips.json` con inizio e fine agganciati alle parole. Formato: `C --help`. `C status <id>` mostra tutto.
+1. **Piano.** Riporta le clip di `production.md` in `episodes/<id>/film/clips.json`, con inizio e fine agganciati alle parole. In `prompt` metti quello del director, senza cambiarlo: se non va, chiedi a lui. Formato: `C --help`. `C status <id>` mostra tutto.
 2. **Fotogrammi.** `C frames <id> <clip>` salva `first.png` e `last.png` dal nostro film, senza scritte. Guardali: se sono deboli, correggi prima il film.
 3. **Richiesta.** `C brief <id> <clip>`. Un solo soggetto, una sola azione, camera ferma o un solo movimento lento. Regole in `references/richieste.md`.
 4. **Preventivo.** Leggi il costo vero sull'account (`estimate_video_cost` non spende), mai a memoria, e scrivilo in `quote` nel piano. Riferisci al director una cifra unica per tutte le clip. **Fermati e aspetta il sì di Francesco.**

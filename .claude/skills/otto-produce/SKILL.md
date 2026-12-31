@@ -32,7 +32,7 @@ Dalla cartella principale. `P` indica `python3 .claude/skills/otto-produce/scrip
    - `FATTO: …` vai al punto 6.
    **Aspetta sempre l'ultima riga di `P`.** Il montaggio di un film può superare i 10 minuti, il limite di un comando in primo piano: in quel caso lancialo in sottofondo e resta in attesa della fine, senza chiudere il turno come se fosse pronto. Il lavoro è finito solo quando leggi `FATTO`: "il montaggio sta girando" non è una consegna.
 3. **Non fermarti a chiedere conferme** in modalità draft: è gratuita e tutto si può rifare. Fermati solo se serve una decisione di Francesco o se il blocco resta dopo due tentativi.
-4. **Approvazioni:** storia e copione vanno avanti solo dopo `P approve <episodio> story|script --note "…"`. Per il copione serve prima `production.md` (skill `otto-clip`). `P reject` li rimanda. Se il testo cambia dopo il sì, serve un nuovo giudizio. La lavagna `ledger/board.html` mostra tutto dal vivo.
+4. **Approvazioni:** storia e copione vanno avanti solo dopo `P approve <episodio> story|script --note "…"`. Per il copione serve prima `production.md` (skill `otto-clips`). `P reject` li rimanda. Se il testo cambia dopo il sì, serve un nuovo giudizio. La lavagna `ledger/board.html` mostra tutto dal vivo.
 5. **Giudizio visivo:** quando richiesto, segui `references/controllo-visivo.md`. Guarda davvero le tavole e vota. Sotto 4 correggi solo la parte responsabile. Massimo due giri: se resta debole decide Francesco, non si consegna da solo.
 6. **Consegna:** il director riferisce al capo `final/video.mp4`, `final/cover.png`, `final/post.md`, i voti e i punti deboli. Il capo verifica e li porta a Francesco. Un video già approvato da Francesco non viene rifatto.
 

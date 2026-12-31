@@ -11,6 +11,7 @@
 Non chiama mai un servizio a pagamento e non spende: prepara, controlla e registra.
 Piano in episodes/<id>/film/clips.json:
   {"clips":[{"id":"turn","start":"s07.turn-0.4","end":"s07.still","provider":"higgsfield","model":"…","action":"…","why":"…","quote":35}]}
+"prompt", se c'è, è quello del director e si usa così com'è; altrimenti la richiesta si compone da "action".
 "quote" è il costo letto sull'account: serve al preventivo di spend.py quote.
 """
 import argparse
@@ -92,7 +93,7 @@ Durata da chiedere: {sec} s (nel video ne servono {b - a:.1f}). Formato 9:16. Au
 Primo fotogramma: film/clips/{x['id']}/first.png · Ultimo fotogramma: film/clips/{x['id']}/last.png
 
 Richiesta:
-{x['action']} {x.get('camera', 'Locked camera, no zoom, no pan.')} {KEEP}
+{x.get('prompt') or ' '.join((x['action'], x.get('camera', 'Locked camera, no zoom, no pan.'), KEEP))}
 
 Da evitare:
 {NEGATIVE}

@@ -19,7 +19,8 @@ Registro dei suoi giudizi. Serve al director per decidere come deciderebbe lui, 
 
 ## Immagini approvate: il metro
 - `brand/otto-reference.png`: volume, pieghe, luce calda, riflessi sul pavimento, sfondo profondo ma calmo.
-- `brand/objects/letto-2150.jpg` (stile approvato; questa versione, che poggia a terra, è una proposta da confermare): una sola idea impossibile, fondo più scuro dell'oggetto, luce che racconta (azzurro e ambra).
+- `brand/objects/letto-2150.jpg`: **proposta, non ancora confermata.** Poggia a terra, e i meccanismi si vedono da una finestra laterale.
+- Superati nell'idea, perché sospesi senza motivo: i letti in `brand/objects/superati/`. Francesco ne aveva approvato l'aspetto: una sola idea impossibile, fondo più scuro dell'oggetto, luce che racconta (azzurro e ambra).
 
 Che cosa hanno in comune, ed è osservazione del director, non parole sue: fondo a mezzi toni e non bianco, una fonte di luce riconoscibile, materiali diversi, profondità su tre piani, un solo protagonista.
 

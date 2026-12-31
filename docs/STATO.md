@@ -3,23 +3,23 @@
 Aggiornato: 31 dicembre 2026
 
 ## Fatto
-- Tutti e sei gli agenti in `.claude/agents/` sono stati riscritti, con tredici skill `otto-*`. Ognuno è stato provato da solo, non ancora insieme agli altri.
+- Tutti e sei gli agenti in `.claude/agents/` sono stati riscritti, con dodici skill `otto-*`. Ognuno è stato provato da solo, non ancora insieme agli altri.
 - `story-writer`, con la skill `otto-story`. Provato su `umbrella-2150`, `shoe-2150`, `toilet-2150`, `glasses-2150`. Il controllo chiede anche curiosità, obiezione, stati dell'oggetto, prove e un perché per ogni forma.
 - `script-writer`, provato su tre storie. Copioni in `_archivio/prove-copioni/`, da approvare: sono precedenti alla regola del perché e della tecnologia, quindi valgono come esempi di tono.
-- `director`, con `otto-occhio` (giudicare) e `otto-clip` (dove spendere, prompt, costi). Il gusto di Francesco è in `brand/gusto_francesco.md`. Il copione si approva solo con `production.md`. Un video con voti sotto 4 dopo due giri lo decide Francesco.
-- `editor`. Ogni episodio nuovo è un solo film dentro HyperFrames: Otto approvato ritagliato e animato, oggetti 3D disegnati come il cartone, ogni azione agganciata a una parola. `otto-clips` mette nel film le clip di Higgsfield; `otto-voice` ha i suoni di scena e può importare una voce fatta altrove.
+- `director`, con `otto-occhio` (giudicare). Il piano di dove spendere, con prompt e costi, è dentro `otto-clips`. Il gusto di Francesco è in `brand/gusto_francesco.md`. Il copione si approva solo con `production.md`. Un video con voti sotto 4 dopo due giri lo decide Francesco.
+- `editor`. Ogni episodio nuovo è un solo film dentro HyperFrames: Otto approvato ritagliato e animato, oggetti 3D disegnati come il cartone, ogni azione agganciata a una parola. La stessa `otto-clips` mette nel film le clip di Higgsfield; `otto-voice` ha i suoni di scena e può importare una voce fatta altrove.
 - `social-manager`, con `otto-social` e `otto-results`: vedi sotto.
 - `capo`, con `otto-capo`: stato letto dai file, decisioni registrate, avvisi su crediti e lavori interrotti.
 - **I sì di Francesco stanno in un solo registro**, `approvals.json` di ogni episodio, e sono un blocco vero: senza, `spend.py guard` ferma le spese e `social.py begin` ferma gli invii. Se il video cambia, il sì decade.
 - Passaggi tra gli agenti allineati, con una prova automatica: `.claude/skills/otto-capo/scripts/prova_passaggi.py`.
 - `bed-2050`: video di prova gratuito fatto con il nuovo editor. Aspetta i commenti di Francesco. La sua storia è superata da `bed-2150`.
-- `bed-2150`: storia e copione con perché, tecnologia e vantaggio per ogni miglioria. Il copione non passa ancora `script_check.py`.
+- `bed-2150`: storia e copione con perché, tecnologia e vantaggio per ogni miglioria. Il copione non passa ancora `script_check.py`, e per il director anche la storia ha due punti deboli (`ledger/note_agenti.md`).
 - `bed` e `door`: prove vecchie, che partivano dalla storia antica.
 - Immagine approvata: Otto senza oggetti sullo sfondo. Letto del 2150 (`brand/objects/letto-2150.jpg`): proposta, da confermare.
 
 ## Prossimi passi, in ordine
 1. Commenti di Francesco sul video di prova `bed-2050` e sui copioni di prova
-2. Riscrivere il copione di `bed-2150` con le regole nuove dello `script-writer`
+2. Correggere i due punti deboli della storia di `bed-2150`, poi riscriverne il copione con le regole nuove
 3. Prova gratuita completa di `bed-2150`: è la prima volta che gli agenti lavorano insieme
 4. Prima prova a pagamento, con preventivo: voce finale e 2-3 clip con Higgsfield
 5. Collegare i social
@@ -40,6 +40,8 @@ Aggiornato: 31 dicembre 2026
 - Un solo museo per tutte le scene: quello caldo di Otto (proposto) o quello grigio-azzurro del letto. In `bed-2050` è provato così: caldo in apertura e chiusura, in penombra blu quando il letto lavora.
 - Quante clip generate per video. Proposta: 2-3.
 - Voce definitiva di Otto su ElevenLabs.
+- Letto del 2150: confermare o ritoccare l'immagine. Per il director l'impronta non si legge come una persona e la piastra ai piedi non ha un perché.
+- `brand/stile_otto.md`, sezione 10: il prompt principale chiede ancora teche e acqua sospese e una sedia su una punta, contro la regola della gravità.
 - Ufficio virtuale per vedere gli agenti: proposta da discutere.
 - Higgsfield o Kling. Kling si usa anche da dentro Higgsfield: può bastare un abbonamento.
 - Profili social e strumento per pubblicare.

@@ -50,7 +50,7 @@ def prompt_problems(p):
 def check(ep, spend=False):
     p = o.episode_dir(ep) / "production.md"
     if not p.is_file():
-        raise o.OttoError(f"Manca {o.rel(p)}: il director lo scrive con la skill otto-clip prima di approvare il copione.")
+        raise o.OttoError(f"Manca {o.rel(p)}: il director lo scrive con la skill otto-clips prima di approvare il copione.")
     t, bad, warn = p.read_text("utf8"), [], []
     if "TODO" in t:
         bad.append("ci sono ancora TODO")
@@ -124,6 +124,8 @@ def check(ep, spend=False):
             else:
                 cost(f"Immagine {i}", g.get("Costo", ""))
                 fresh(f"Immagine {i}", g)
+        elif start.upper().startswith("DAL FILM"):
+            pass  # il nostro fotogramma: lo ricava clips.py frames, non costa
         elif start and not (o.root() / start.split()[0].strip("`")).is_file():
             bad.append(f"Clip {i}: l'immagine di partenza '{start.split()[0]}' non esiste. Correggi il percorso o scrivi DA CREARE")
         elif start:
@@ -140,7 +142,10 @@ def check(ep, spend=False):
             warn.append(f"Clip {i}: dura {sec_:g} s ma la scena ne dura circa {need:.1f}. Prevedi {math.ceil(need)} s o scrivi come copri il resto")
     clips = [i for i, c in rows.items() if c[1].strip("`") == "clip"]
     if len(clips) > 3:
-        warn.append(f"{len(clips)} clip: la proposta è 2-3. Spiega perché, o togline")
+        bad.append(f"{len(clips)} clip: massimo 3 per episodio")
+    fixed = [i for i in clips if i in ("hook", ids[1], "closing")]
+    if fixed and not o.is_film(ep):
+        bad.append(f"{', '.join(fixed)}: negli episodi a disegni apertura, prima scena e chiusura non possono essere clip")
     lights = {c[3].lower() for c in rows.values()}
     if len(rows) > 6 and len(lights) < 3:
         bad.append(f"solo {len(lights)} luci diverse in tutto il video: ne servono almeno 3")
@@ -160,7 +165,7 @@ def run():
     a = ap.parse_args()
     clips, total, unread = check(a.episode, a.spesa)
     extra = f", più {len(unread)} costi da leggere" if unread else ""
-    print(f"OK piano: {len(clips)} clip ({', '.join(clips) or 'nessuna'}), {total:g} crediti, {total * 1.5:g} con le ripetizioni{extra}")
+    print(f"OK piano: {len(clips)} clip ({', '.join(clips) or 'nessuna'}), {total:g} crediti letti, {total * 1.5:g} con le ripetizioni{extra}{'. TOTALE NON ANCORA NOTO' if unread else ''}")
 
 
 if __name__ == "__main__":

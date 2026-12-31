@@ -34,7 +34,7 @@ import consenso
 import story_check
 
 STEPS = ["story", "director", "voice", "art", "hook", "animate", "qc", "delivery"]
-S = {k: SK / f"otto-{k}/scripts" for k in ("director", "voice", "art", "hook", "animate", "produce", "clip")}
+S = {k: SK / f"otto-{k}/scripts" for k in ("director", "voice", "art", "hook", "animate", "produce", "clips")}
 MAX_TRIES = 2
 
 
@@ -119,7 +119,7 @@ def decide(ep, name, verdict, note):
         py(S["director"] / "chain_check.py", ep)
         if verdict == "approvato":
             py(S["director"] / "script_check.py", ep)
-            py(S["clip"] / "plan_check.py", ep)
+            py(S["clips"] / "plan_check.py", ep)
     D = direction(ep)
     old = D.get(name, {})
     D[name] = {"verdict": verdict, "note": note, "hash": content(ep, name), "date": now(),

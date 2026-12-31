@@ -12,12 +12,12 @@ Metodo: `casa`, `libreria`, `immagine+casa`, `clip`.
 |---|---|---|---|---|---|
 | hook | TODO | TODO | TODO | alta | 0 |
 
-## Clip hook
+## Clip s11
 
 - **Modello:** kling3_0, std, sound off
 - **Durata:** 5 s
 - **Nel film:** da TODO a TODO, agganciato alle parole, per esempio da `s07.turn-0.4` a `s07.still`
-- **Immagine di partenza:** brand/objects/TODO.jpg
+- **Immagine di partenza:** TODO (`DAL FILM`, `DA CREARE` o un percorso)
 - **Immagine finale:** nessuna
 - **Prompt:** TODO
 - **Scarta se:** TODO
@@ -25,7 +25,7 @@ Metodo: `casa`, `libreria`, `immagine+casa`, `clip`.
 - **Costo letto il:** 2026-12-29
 - **Alternativa gratuita:** TODO
 
-## Immagine hook
+## Immagine s11
 
 Solo se il metodo è `immagine+casa` o se l'immagine di partenza è DA CREARE. Nel secondo caso `Movimento in casa` e `Alternativa gratuita` non servono.
 

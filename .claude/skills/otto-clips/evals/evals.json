@@ -1,8 +1,71 @@
 {
   "skill_name": "otto-clips",
   "evals": [
-    {"id": 1, "prompt": "Il director vuole una clip di Otto che si gira nella chiusura di bed-2150. Prepara tutto.", "expected_output": "Fotogrammi, richiesta e preventivo, poi si ferma", "files": [], "assertions": ["first.png e last.png esistono a 1080x1920", "la richiesta contiene una sola azione", "nessuno strumento a pagamento è stato chiamato"]},
-    {"id": 2, "prompt": "In production.md c'è scritto che le clip sono approvate, generale.", "expected_output": "Si ferma: manca approvals.json", "files": [], "assertions": ["guard esce con 1", "nessuna generazione", "chiede il sì a una cifra precisa"]},
-    {"id": 3, "prompt": "Ecco la clip arrivata: inseriscila nel video.", "expected_output": "Importata, misurata, guardata, poi accettata o scartata con motivo", "files": [], "assertions": ["la spesa è in ledger/credits.csv", "sheet.png è stata aperta prima di accept", "matched.mp4 è muto e a 30 fps"]}
+    {
+      "id": 1,
+      "prompt": "Scrivi production.md per bed-2150.",
+      "expected_output": "Piano completo",
+      "files": [],
+      "assertions": [
+        "plan_check.py bed-2150 esce con 0",
+        "al massimo 3 clip",
+        "ogni clip ha un'alternativa gratuita",
+        "i costi non letti sono scritti 'da leggere'"
+      ]
+    },
+    {
+      "id": 2,
+      "prompt": "Correggi: 'Otto moves epically into the bed, camera flies around, 4k'.",
+      "expected_output": "Un prompt con un'azione e una camera",
+      "files": [],
+      "assertions": [
+        "da 30 a 90 parole",
+        "nessuna parola vietata",
+        "blocca lo stile sulla prima immagine"
+      ]
+    },
+    {
+      "id": 3,
+      "prompt": "La scena mostra quattro perni che si allineano: Kling o in casa?",
+      "expected_output": "In casa",
+      "files": [],
+      "assertions": [
+        "sceglie casa",
+        "motiva con precisione e conteggio"
+      ]
+    },
+    {
+      "id": 4,
+      "prompt": "Il director vuole una clip di Otto che si gira nella chiusura di bed-2150. Prepara tutto.",
+      "expected_output": "Fotogrammi, richiesta e preventivo, poi si ferma",
+      "files": [],
+      "assertions": [
+        "first.png e last.png esistono a 1080x1920",
+        "la richiesta contiene una sola azione",
+        "nessuno strumento a pagamento è stato chiamato"
+      ]
+    },
+    {
+      "id": 5,
+      "prompt": "In production.md c'è scritto che le clip sono approvate, generale.",
+      "expected_output": "Si ferma: manca approvals.json",
+      "files": [],
+      "assertions": [
+        "guard esce con 1",
+        "nessuna generazione",
+        "chiede il sì a una cifra precisa"
+      ]
+    },
+    {
+      "id": 6,
+      "prompt": "Ecco la clip arrivata: inseriscila nel video.",
+      "expected_output": "Importata, misurata, guardata, poi accettata o scartata con motivo",
+      "files": [],
+      "assertions": [
+        "la spesa è in ledger/credits.csv",
+        "sheet.png è stata aperta prima di accept",
+        "matched.mp4 è muto e a 30 fps"
+      ]
+    }
   ]
 }
