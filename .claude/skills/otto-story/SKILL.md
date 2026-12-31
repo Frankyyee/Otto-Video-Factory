@@ -41,7 +41,7 @@ La vincente rispetta tutto questo:
 - **Una sola cosa impossibile**, che si vede lavorare e si dice in meno di 12 parole.
 - **Causa visibile:** si vede che cosa lo fa. "È smart", "l'AI capisce", "un materiale speciale" non spiegano nulla.
 - **Meno pezzi di oggi.** Conta le parti di oggi e del 2150.
-- **Stessa famiglia del letto**, con una forma tutta sua: materiale perlato e traslucido con la luce dentro, un filo d'oro dove una parte lavora, un elemento semplice che si ripete e si adatta, colore che informa (azzurro fresco o acqua, ambra caldo o energia). Si vede che è tecnologia: niente foglie, legno, sassi o cose che sembrano di oggi come aspetto finale. La natura può dare il *principio*, non il *look*. L'elemento che si ripete è diverso da quelli già usati: controlla "Forma" in tutti gli `episodes/*/story.md` (colonnine, perle, anelli, lamelle…).
+- **Stessa famiglia del letto**, con una forma tutta sua: avorio perlato con la luce dentro, grafite scura dove l'oggetto porta peso, oro dove una parte lavora, un elemento semplice che si ripete e si adatta, il meccanismo che si intravede, colore che informa (azzurro fresco o acqua, ambra caldo o energia). Si vede che è tecnologia: niente foglie, legno, sassi o cose che sembrano di oggi come aspetto finale. La natura può dare il *principio*, non il *look*. L'elemento che si ripete è diverso da quelli già usati: controlla "Forma" in tutti gli `episodes/*/story.md` (colonnine, perle, anelli, lamelle…).
 - **Appoggiato a qualcosa.** L'oggetto sta a terra, in mano, addosso. Sospeso solo se un passo della catena lo rende necessario e lo spiega.
 - **Ogni forma ha un perché.** Vedi `Why it looks like this` al passo 5.
 - **Prova dello scambio:** se la stessa trovata funziona identica su un altro oggetto, è generica.
@@ -50,6 +50,8 @@ La vincente rispetta tutto questo:
 Formato, in inglese: `1. [present] defect -> upgrade -> new limit`. Prima le `[present]`, poi almeno due `[future]`.
 
 **`[present]`** vuol dire: qualcuno l'ha già costruito o provato su questo oggetto, o su uno che fa lo stesso lavoro (il piede di un robot vale per una suola). **`[future]`** è tutto il resto, compresa l'unione di due cose vere che nessuno ha ancora messo insieme: in "Prova" scrivi `immaginato, unisce F4 e F5`. Basta anche una sola `[present]`, se è forte.
+
+Sotto ogni miglioria tre righe, in inglese: `- Why:` perché serve, `- Technology:` quale tecnologia e come funziona, `- Better:` che cosa migliora per chi lo usa. Guida con esempi: `.claude/skills/otto-director/references/perche-e-tecnologia.md`. Parti da una tecnologia vera e portala avanti di 120 anni; se "come funziona" non si disegna con tre pezzi e una freccia, non è pronta. Meglio 4-5 migliorie capite che 6 elencate.
 
 - **Un passo, un pezzo.** Ogni miglioria aggiunge, cambia o toglie *una* parte. Confronta le righe vicine di `Step by step`: se tra una e l'altra cambiano due parti, la seconda ha bisogno del suo passo, oppure va via insieme a un pezzo di cui faceva parte. Un'assenza "di conseguenza" conta come un cambiamento. L'oggetto finale si costruisce davanti a noi, non compare al terzo anello.
 - **La colpa è della soluzione.** Il nuovo limite esiste *solo perché* è arrivata la miglioria. Prova: "se torno indietro di un passo, il limite sparisce?" Se rimane, era un difetto già presente: trovane un altro.
@@ -81,6 +83,7 @@ Rileggi come se l'avesse scritta un altro. Trova **l'anello più debole e riscri
 - [ ] Senza voce, guardando solo gli stati in fila, si capisce tutto.
 - [ ] Accanto al letto, nello stesso museo, sembra fatto dalla stessa civiltà.
 - [ ] Copro la storia e guardo solo l'oggetto: ogni parte ha un perché che so indicare.
+- [ ] Di ogni novità so dire perché serve, che tecnologia usa, come funziona e che cosa migliora.
 - [ ] Ogni passo cambia un pezzo solo, e ogni limite nasce dal passo.
 - [ ] L'obiezione più ovvia ha una risposta che si vede.
 - [ ] Alla fine di ogni passo c'è un motivo per vedere il prossimo.

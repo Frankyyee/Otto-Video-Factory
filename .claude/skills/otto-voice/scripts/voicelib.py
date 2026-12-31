@@ -16,7 +16,7 @@ def _two(n):
 
 
 def year_words(m):
-    """2150 -> twenty one fifty. Senza, la voce può leggere 'two thousand one hundred and fifty', più lungo e piatto."""
+    """2150 -> twenty-one fifty. Senza, la voce può leggere 'two thousand one hundred and fifty'."""
     n = int(m.group(0))
     hi, lo = divmod(n, 100)
     if lo == 0:

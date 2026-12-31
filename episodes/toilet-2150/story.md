@@ -46,10 +46,25 @@ Scartata anche la foglia viva della versione precedente: stesso principio, ma se
 
 ## Evolution
 1. [present] water throws back whatever falls into it -> let a pull of air replace the water -> a dry wall holds on to what touches it
+   - Why: falling water sends a cold drop straight back at you
+   - Technology: vacuum flush, as on airplanes. A valve opens and air rushing into the pipe drags everything along
+   - Better: no pool, so nothing can splash
 2. [present] the dry wall holds on -> coat it with a film as slippery as a pitcher plant -> the film wears away, flush after flush
+   - Why: without water, everything sticks to the dry wall
+   - Technology: slippery film copied from the pitcher plant. A thin layer of oil stays on the surface, so nothing touches the wall itself
+   - Better: the bowl stays clean without a brush
 3. [future] the film wears away on a wall that stays still -> slice the wall into soft rings that ooze fresh film as they squeeze, one after another, like a throat -> all that squeezing makes them hungry for power
+   - Why: on a still wall the film is rubbed off in the same place
+   - Technology: soft ring muscles that squeeze in sequence, top to bottom, like a throat. Each squeeze presses fresh film out of the ring
+   - Better: it moves everything down and cleans itself in one motion
 4. [future] the rings are hungry -> swap the pipe for a closed foot that turns what you leave into their light -> the smell no longer leaves through the pipe, so it climbs back up to you
+   - Why: rings that move need power, every single time
+   - Technology: microbial fuel cell. Living bacteria eat what you leave and give off a small electric current
+   - Better: no pipe and no plug: the meal pays for the work
 5. [future] the smell climbs back up -> swap seat and lid for one last ring that your weight opens, and that squeezes shut when you stand -> nothing is left to flush, scrub or send away
+   - Why: the pipe used to carry the smell away too
+   - Technology: a ring that is closed when it rests. Your weight stretches it open; when you stand it springs shut
+   - Better: no lid to touch, and no smell in the room
 
 ## Step by step
 | Passo | Che cosa cambia | Che cosa si vede: tutto l'oggetto | Prova |

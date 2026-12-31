@@ -83,6 +83,17 @@ def check(ep: str, stage: str) -> list:
             bad.append(f"{s['id']}: key_word '{kw}' non compare nella narrazione")
     bad += [f"{f}: servono due fonti da siti diversi, trovate {len(h)}" for f, h in facts.items() if len(h) < 2]
 
+    if o.explained(sc):
+        T = [s for s in sc["scenes"] if s.get("tech")]
+        if len(T) < 4:
+            bad.append(f"{len(T)} scene con il campo tech: ne servono almeno 4, una per miglioria. Guida: otto-director/references/perche-e-tecnologia.md")
+        for s in T:
+            if o.norm(s["tech"]["word"]) not in [o.norm(w) for w in s["narration"].split()]:
+                bad.append(f"{s['id']}: la tecnologia '{s['tech']['name']}' non si sente. La parola '{s['tech']['word']}' non è nella narrazione")
+            if s["tech"]["status"] != "imagined" and not s.get("fact_refs"):
+                bad.append(f"{s['id']}: tecnologia dichiarata {s['tech']['status']} senza fact_refs")
+        bad += [f"{s['id']}: una scena fix-snap mostra una soluzione, quindi deve avere il campo tech" for s in sc["scenes"] if s["template"] == "fix-snap" and not s.get("tech")]
+
     future = {s["id"] for s in sc["scenes"] if s["period"] == "future"}
     for x in sc["future_object"]["strange_details"]:
         for r in x["explained_by"]:

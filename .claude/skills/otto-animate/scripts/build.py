@@ -21,6 +21,10 @@ def build(ep):
     cards, variant = c.plan(ep, sc), json.loads((d / "hook/hook.json").read_text())["variant"]
     c.shared_files(dst)
     shutil.copy(d / "audio/mix.wav", dst / "assets/mix.wav")
+    for s in sc["scenes"]:
+        if c.clip_file(ep, s["id"]):
+            (dst / "assets/clips").mkdir(exist_ok=True)
+            shutil.copy(c.clip_file(ep, s["id"]), dst / f"assets/clips/{s['id']}.mp4")
     c.write_if_changed(dst / "compositions/hook.html", (o.root() / clip).read_text("utf8"))
     for card in cards:
         c.write_if_changed(dst / "compositions" / f"{card['id']}.html", c.scene_html(ep, card, c.variants()[variant]))

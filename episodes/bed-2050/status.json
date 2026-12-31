@@ -1,12 +1,12 @@
 {
-  "episode": "bed-2150",
+  "episode": "bed-2050",
   "created": "2026-12-29T12:07:35+00:00",
   "steps": {
     "story": {
       "state": "da fare",
       "tries": 0,
       "started": "2026-12-29T12:56:41+00:00",
-      "waiting": "director: leggi e giudica story di 'bed-2150', poi produce.py approve oppure reject bed-2150 story --note \"…\"",
+      "waiting": "director: leggi e giudica story di 'bed-2050', poi produce.py approve oppure reject bed-2050 story --note \"…\"",
       "seconds": 0.0
     },
     "director": {

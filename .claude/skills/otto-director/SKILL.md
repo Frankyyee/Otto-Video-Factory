@@ -27,7 +27,7 @@ Tutti i comandi si lanciano dalla cartella principale.
 4. **Scrivi la catena prima delle frasi**, in `script.md` sotto `## Chain`: `1. [present] problem -> solution -> new problem (s01-s03)`, riprendendo gli anelli di `story.md` e aggiungendo le scene. Ogni problema deve nascere dalla soluzione precedente. Prova del nove: togli un anello. Se la catena regge, non serviva.
 5. **Scrivi cinque aperture** con meccanismi diversi (assenza, contraddizione, minaccia, domanda, promessa). Massimo 12 parole: devono stare in 5 secondi con una voce lenta. Segna `SCELTA` e il motivo.
 6. **Scrivi il testo** seguendo `references/scrittura.md`, 140-175 parole. Poi rileggilo con la lista "Revisione" della stessa guida. Massimo due revisioni.
-7. **Dividi in scene** e compila `scenes.json` seguendo `references/scene.md`: un cambio visivo ogni 2-4 secondi, un solo problema o una sola soluzione per scena.
+7. **Dividi in scene** e compila `scenes.json` seguendo `references/scene.md`: un cambio visivo ogni 2-4 secondi, un solo problema o una sola soluzione per scena. Nelle scene che presentano una miglioria compila `tech` (perché, tecnologia, come funziona, vantaggio) dalle righe `Why`, `Technology`, `Better` di `story.md`: `references/perche-e-tecnologia.md`.
 8. **Compila `## Post`** in `script.md`: descrizione e massimo cinque hashtag, in inglese.
 9. **Esegui i controlli** qui sotto e correggi finché passano.
 
@@ -42,6 +42,7 @@ python3 .claude/skills/otto-produce/scripts/validate.py <id> --stage director
 ```
 Poi, a occhio:
 - La prima frase funziona senza immagini.
+- Di ogni novità si sente perché serve, che tecnologia usa e che cosa migliora.
 - Nessuna frase resterebbe identica cambiando oggetto.
 - Ogni stranezza dell'oggetto è spiegata da una scena (`strange_details[].explained_by`).
 - Il passaggio al futuro è dichiarato con parole mai usate prima.

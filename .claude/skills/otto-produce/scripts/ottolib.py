@@ -126,8 +126,13 @@ def units(sc: dict):
 
 
 def today(sc: dict) -> bool:
-    """Vero per la struttura nuova: dall'oggetto di oggi a quello del 2150. Gli episodi senza il campo sono vecchi."""
-    return sc.get("structure") == "today-to-2050"
+    """Vero se la storia parte dall'oggetto di oggi. Gli episodi senza il campo sono vecchi."""
+    return sc.get("structure") in ("today-to-2050", "today-to-2150")
+
+
+def explained(sc: dict) -> bool:
+    """Vero per gli episodi del 2150: ogni miglioria deve dire perché, con quale tecnologia e che cosa migliora."""
+    return sc.get("structure") == "today-to-2150"
 
 
 def word_count(text: str) -> int:

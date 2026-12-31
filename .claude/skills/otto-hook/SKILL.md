@@ -42,8 +42,8 @@ A occhio: otto tentacoli, nessuno fuso; sguardo severo; oggetto riconoscibile in
 ## Nuove inquadrature
 Un file JSON in `assets/variants/`: posizione e scala di Otto (`otto`) e dell'oggetto (`object`), pedana (`dais`), chi sta davanti (`front`), camera (`cam`: tempo, scala, x, y del punto al centro). `tall` contiene i valori diversi per oggetti alti, come una porta: si attiva da solo quando l'oggetto supera y 760. Vale per tutti gli episodi, quindi provala con almeno due oggetti.
 
-## Kling, solo in final
-Spento. Leggi `references/kling-final.md` solo quando l'utente ha approvato un preventivo.
+## Clip generate
+Mai nell'apertura: il motivo è in `references/kling-final.md`. Per le altre scene c'è la skill `otto-clips`.
 
 ## Errori frequenti
 

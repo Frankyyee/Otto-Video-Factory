@@ -13,7 +13,7 @@ LINE = re.compile(r"^\s*\d+\.\s*\[(present|future)\]\s*(.+?)\s*(?:->|→)\s*(.+?
 PARTS = ["Idea", "Curiosity", "Defects", "2150 object", "Evolution", "Step by step", "Why it looks like this", "Strongest image"]
 CURIOSITY = ["Belief", "Question", "Clue", "Answer", "Turn", "Objection"]
 # Parole che nominano una magia invece di mostrare che cosa succede.
-EMPTY = re.compile(r"\b(smart|intelligent|ai|a\.i\.|algorithms?|nanotech\w*|nanobots?|high-tech|futuristic|advanced)\b", re.I)
+EMPTY = re.compile(r"\b(smart|intelligent|ai|a\.i\.|algorithms?|nano\w*|quantum|high-tech|futuristic|advanced)\b", re.I)
 STOP = set("the a an of to in on is are and your you it its that with no not by for from at too still again one".split())
 
 
@@ -70,7 +70,7 @@ def check(ep):
     p = o.episode_dir(ep) / "story.md"
     if not p.is_file():
         raise o.OttoError(f"Manca {o.rel(p)}: lo scrive l'agente story-writer.")
-    t, bad = p.read_text("utf8"), []
+    t, bad = re.sub(r"(?m)^## (?:2050 object|Future object)\s*$", "## 2150 object", p.read_text("utf8")), []
     sec = {m[1].strip(): m[2].strip() for m in re.finditer(r"(?ms)^## ([^\n]+)\n(.*?)(?=^## |\Z)", t)}
     bad += [f"manca la sezione '## {x}'" for x in PARTS if not sec.get(x)]
     n = len(re.findall(r"(?m)^\s*(?:-|\d+\.)\s+\S", sec.get("Defects", "")))
@@ -89,6 +89,13 @@ def check(ep):
         if re.match(r"^\s*\d+\.", line):
             g = LINE.match(line)
             links.append(g.groups()) if g else bad.append(f"riga non leggibile: '{line.strip()}'. Formato: 1. [present] difetto -> miglioria -> nuovo limite")
+    for i, block in enumerate(re.split(r"(?m)^\s*\d+\.\s*(?=\[)", sec.get("Evolution", ""))[1:], 1):
+        for name, ask in (("Why", "perché serve"), ("Technology", "quale tecnologia usa e come funziona"), ("Better", "che cosa migliora per chi lo usa")):
+            m = re.search(rf"(?m)^\s*-\s*{name}:\s*(.+)$", block)
+            if not m or len(m[1].split()) < (8 if name == "Technology" else 4):
+                bad.append(f"miglioria {i}: manca o è troppo breve la riga '- {name}: …' ({ask})")
+            elif w := EMPTY.search(m[1]):
+                bad.append(f"miglioria {i}, {name}: '{w[0]}' non spiega nulla. Scrivi come funziona")
     if not 4 <= len(links) <= 6:
         bad.append(f"{len(links)} migliorie in '## Evolution': ne servono da 4 a 6")
     if links and links[0][0] != "present":

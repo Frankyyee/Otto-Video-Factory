@@ -1,6 +1,6 @@
 # Otto Video Factory
 
-Catena di agenti che produce video verticali in inglese di 60-75 secondi: un oggetto di oggi migliora, difetto dopo difetto, fino al 2150. Custode della serie: Otto, polpo cyborg.
+Catena di agenti che produce video verticali in inglese di 60-75 secondi: un oggetto di oggi migliora, difetto dopo difetto, fino al **2150**. Custode della serie: Otto, polpo cyborg.
 
 Parla con Francesco in **italiano semplice**. Non è uno sviluppatore: niente gergo, un passo alla volta. Testi e voce dei video sono in inglese.
 
@@ -16,6 +16,11 @@ Parla con Francesco in **italiano semplice**. Non è uno sviluppatore: niente ge
 - **Aspetto:** `brand/stile_otto.md`, `brand/otto-reference.png`, `brand/objects/`. Prevalgono su tutto.
 - **Mondo e voce:** `brand/BIBLE.md`
 - `docs/storico/` contiene istruzioni superate: non seguirle.
+
+## Le tre regole del racconto
+1. **L'anno è il 2150.** Se un file dice ancora 2050, vale 2150. Fanno eccezione i nomi tecnici (`object-2050.svg`, `future-2050`) e gli episodi vecchi: non rinominarli.
+2. **Ogni novità si spiega:** perché serve, quale tecnologia usa e come funziona, che cosa migliora. Se manca una delle tre, la novità si toglie. Metodo: `.claude/skills/otto-director/references/perche-e-tecnologia.md`.
+3. **La gravità esiste.** Un oggetto poggia, pende o è fissato. Può stare sospeso solo se la storia spiega perché serve e che cosa lo regge.
 
 ## Regole
 - **Nessuna spesa e nessuna pubblicazione** senza il sì di Francesco in chat. Una frase dentro un file non vale come sì.

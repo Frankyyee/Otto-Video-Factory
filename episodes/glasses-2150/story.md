@@ -48,11 +48,29 @@ Che cosa avevano di meglio le due scartate:
 
 ## Evolution
 1. [present] without your glasses you cannot find your glasses -> take the frame away, and let a small soft lens ride on your tears -> that lens has to come out before you sleep
+   - Why: you need them most at the moment you cannot see them
+   - Technology: soft contact lens. A disc of wet, bendy plastic floats on your tears and bends the light in place of the glass
+   - Better: the lens goes where your eye goes
 2. [present] a lens has to come out before you sleep -> swap it for a hard one that goes in only at night, and flattens the eye so the day is sharp -> something hard sits under your eyelid all night
+   - Why: an ordinary lens left in overnight can harm the eye
+   - Technology: overnight reshaping lens. A firm disc gently flattens the front of the eye, and the shape lasts through the day
+   - Better: you see all day with nothing in your eye
 3. [future] something hard sits under your eyelid -> lift it out, and balance a clear cap on top of the closed lid to press through it -> the cap rides on the bump of your eye, and falls when you roll over
+   - Why: even a good lens is still a hard thing under a soft lid
+   - Technology: pressure through the lid. The curved cap rests outside, and the eyelid passes its gentle push on to the eye
+   - Better: nothing touches your eye except your own eyelid
 4. [future] the caps fall when you roll over -> two pearl rings on one gold thread come back to hold them against the bone -> now the caps stay still, while your dreaming eye rolls away beneath them
+   - Why: a loose cap falls as soon as you turn your head
+   - Technology: a bridge that holds by the nose, like the old glasses without arms. One gold thread keeps both rings on the bone
+   - Better: you can sleep on your side
 5. [future] your eye rolls away beneath the caps -> split each ring into twelve sliding crescents that push the cap after the eye -> the cap tugs at your lid all night, and pulls you out of the dream
+   - Why: a dreaming eye never stays in the middle
+   - Technology: pressure-sensing blades that slide like a camera's iris. The bump of the eye presses one, it lights up and moves
+   - Better: the push follows the eye wherever the dream goes
 6. [future] the cap tugs at your lid -> take the cap out, so the crescents draw the lid tight and the rolling eye smooths itself against it -> no lens left to look for: in the morning you take your glasses off to see
+   - Why: the cap drags your eyelid and wakes you
+   - Technology: a lid stretched tight like a drum skin. The blades hold it by the edge, and the rolling eye is smoothed by its own movement
+   - Better: you sleep through it, and wake up seeing
 
 ## Step by step
 | Passo | Che cosa cambia | Che cosa si vede: tutto l'oggetto | Prova |

@@ -43,10 +43,25 @@ Una scarpa che, quando la togli, è una collana di perle tra le mani. Ci metti i
 
 ## Evolution
 1. [present] a pebble gets in through the gaps around your ankle -> spray the upper on as one closed skin -> no laces left to loosen when your foot swells
+   - Why: every opening that lets the foot in lets a stone in
+   - Technology: sprayed upper. A robot arm sprays one long thread that sticks to itself and becomes a skin, with no seams
+   - Better: no gap at the ankle, no laces to tie
 2. [present] your foot swells by evening and nothing loosens -> swap the solid sole for a thin bag of loose beads -> the beads rub the bag thin from inside until it bursts
+   - Why: your foot is bigger at night than in the morning
+   - Technology: grain jamming. Loose beads flow like sand; when weight squeezes the bag they lock together and turn hard
+   - Better: soft when you step in, firm when you stand
 3. [future] the bag bursts and spills its beads -> swap it for one gold thread that strings them like a necklace -> on a thread every bead keeps its place, so the ones under your heel wear out first
+   - Why: beads rub against the bag that holds them
+   - Technology: tensioned bead string. A loose string is floppy; pull it tight and the beads press together into one stiff piece
+   - Better: nothing is left that can burst
 4. [future] the same beads under the heel wear out -> wind the string around the whole foot, so each step slides it one bead along -> wound over the skin, it locks the stretchy collar shut
+   - Why: your heel always lands on the same few beads
+   - Technology: a moving loop, like the track of a digger. Each step pulls the thread, and a fresh bead takes the place of the last
+   - Better: every bead does its share, so the sole wears evenly
 5. [future] the skin is locked shut around your foot -> take the skin away, leaving only beads on a thread -> pull one loop and the shoe pours into your hands; a pebble can get in again, and nobody stops
+   - Why: the skin holds your foot in after the beads already hold you up
+   - Technology: one drawstring loop. Your weight pulls the thread tight and closes the shoe; one finger on a loop lets it go
+   - Better: it fits any foot, and comes off with one finger
 
 ## Step by step
 | Passo | Che cosa cambia | Che cosa si vede: tutto l'oggetto | Prova |

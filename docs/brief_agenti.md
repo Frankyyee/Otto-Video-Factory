@@ -6,7 +6,7 @@ Per Claude Code, dentro il repository `Otto-Video-Factory`. Ogni chat lavora su 
 
 # PARTE 1. Uguale per tutti
 
-## Dove siamo (29 dicembre 2026)
+## Dove siamo (31 dicembre 2026)
 
 - Serie *The Museum of Ordinary Things*: video verticali in inglese di 60-75 secondi, cartone 2D di qualità. Custode: Otto, polpo cyborg serio e mistico.
 - Ogni video parte dall'**oggetto di oggi**, ne mostra i difetti e lo migliora pezzo per pezzo fino al 2150. Ogni soluzione crea il problema dopo.
@@ -16,10 +16,12 @@ Per Claude Code, dentro il repository `Otto-Video-Factory`. Ogni chat lavora su 
 ## Decisioni di Francesco
 
 - **Otto:** l'aspetto è quello di `brand/otto-reference.png`. Non cambiarlo.
-- **Letto del 2150:** onda di colonnine che fluttuano, senza arco, base né struttura. Copiano la schiena, azzurre e fresche alla testa, ambra e calde ai piedi. Niente coperta. Riferimenti in `brand/objects/`.
-- **Anno finale:** 2150.
-- **Stile degli oggetti:** futuristico come il letto, minimale ma incredibile. Ogni forma ha un perché nella storia. Sospesi solo se la storia lo spiega. No a bianco e comune, no a macchinari complicati.
-- **Il video finale userà clip generate** con Higgsfield o Kling, più animazione e montaggio fatti in casa.
+- **L'anno è il 2150**, non più il 2050.
+- **Ogni novità si spiega:** perché serve, quale tecnologia usa e come funziona, che cosa migliora. Vale soprattutto per story-writer e script-writer. Metodo: `.claude/skills/otto-director/references/perche-e-tecnologia.md`.
+- **Niente oggetti sospesi senza motivo.** La gravità esiste.
+- **Letto del 2150** (proposta, da confermare): poggia a terra. Mille colonnine morbide mosse da muscoli artificiali, calore portato dalla schiena ai piedi, impronta che resta. Riferimento: `brand/objects/letto-2150.jpg`.
+- **Stile degli oggetti:** futuristico come il letto, minimale ma incredibile. No a bianco e comune, no a macchinari complicati.
+- **Il video finale userà clip generate** con Higgsfield (skill `otto-clips`), più animazione e montaggio fatti in casa.
 - Nessuna spesa e nessuna pubblicazione senza il suo sì.
 
 ## Produzione in due tempi

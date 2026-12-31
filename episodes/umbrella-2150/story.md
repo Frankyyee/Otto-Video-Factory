@@ -45,11 +45,29 @@ Escluso anche l'ombrello a getto d'aria: esiste già come prototipo (F7) e ripet
 
 ## Evolution
 1. [present] you tilt it and it hides the street -> pull a clear dome down around your head -> raindrops cling to the dome, right before your eyes
+   - Why: you hide from the rain and lose the street
+   - Technology: clear plastic dome. Light passes through the sheet, so the deep shape that covers you no longer blocks the view
+   - Better: you see where you are walking
 2. [future] raindrops cling to the clear dome -> the tip becomes a spinning disc, like a ship's round window, and opens the rain into one sheet above the dome -> the rib tips tear the sheet open
+   - Why: drops on clear plastic bend the light, so the street turns to blur
+   - Technology: spinning disc, the idea ships use to keep a window clear. The spin throws every drop outward, and the drops join into one sheet
+   - Better: the rain never lands in front of your eyes
 3. [future] rib tips tear the sheet -> pull out the ribbed plastic dome, and rain alone is the roof -> with no ribs behind it, the wind bends the roof onto you
+   - Why: the ribs under the dome cut the water that already covers you
+   - Technology: water bell. Water thrown outward from one point holds together as a thin closed dome, because its surface pulls like a skin
+   - Better: six parts gone, and nothing left to break
 4. [future] wind bends the roof of water -> the disc splits into thin blades that open in a gust, spin faster and pull the water tight -> the tight roof closes in around the pole, and you stand beside the pole, one shoulder out
+   - Why: a sheet of water bends in the wind like a curtain
+   - Technology: blades that turn on their own axis, as on a wind turbine. A gust opens them, they spin faster, and faster water is pulled tighter
+   - Better: the wind now makes your roof stronger
 5. [future] one shoulder is out because the pole takes the middle -> pole and handle become one curve that passes your shoulder and puts you in the middle -> the slider cannot run along a curve, so the roof stays open at your door
+   - Why: the pole stands in the dry centre, where you should be
+   - Technology: one curved tube with a turning gold thread inside. The thread carries the push from your hand, around the bend, to the blades
+   - Better: both shoulders are dry for the first time
 6. [future] the roof stays open at your door -> the slider goes, and your open hand stops the blades -> the roof falls outside, and nothing wet is left to shake, dry or carry home
+   - Why: a wet roof cannot come indoors with you
+   - Technology: a grip that feels your hand. Closed fingers squeeze it and the thread turns; open fingers let go and it stops
+   - Better: you walk in dry, and there is nothing to dry
 
 ## Step by step
 | Passo | Che cosa cambia | Che cosa si vede: tutto l'oggetto | Prova |

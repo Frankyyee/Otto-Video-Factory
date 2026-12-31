@@ -80,7 +80,7 @@ python3 scripts/check.py                                             # controllo
 
 ## Regole sulle spese
 
-La modalità normale è gratuita. ElevenLabs, Higgsfield e Kling si usano solo dopo un preventivo e il tuo sì. Le chiavi vanno in `.env` (modello: `.env.example`) o nelle impostazioni dell'ambiente, **mai in chat né su GitHub**.
+La modalità normale è gratuita. ElevenLabs e Higgsfield si usano solo dopo un preventivo e il tuo sì. Le chiavi vanno in `.env` (modello: `.env.example`) o nelle impostazioni dell'ambiente, **mai in chat né su GitHub**.
 
 ## Sostituire l'Otto provvisorio
 
