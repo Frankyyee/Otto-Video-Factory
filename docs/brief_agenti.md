@@ -6,19 +6,22 @@ Per Claude Code, dentro il repository `Otto-Video-Factory`. Ogni chat lavora su 
 
 # PARTE 1. Uguale per tutti
 
-## Dove siamo (29 dicembre 2026)
+## Dove siamo (31 dicembre 2026)
 
 - Serie *The Museum of Ordinary Things*: video verticali in inglese di 60-75 secondi, cartone 2D di qualità. Custode: Otto, polpo cyborg serio e mistico.
-- Ogni video parte dall'**oggetto di oggi**, ne mostra i difetti e lo migliora pezzo per pezzo fino al 2050. Ogni soluzione crea il problema dopo.
-- Esistono sei agenti in `.claude/agents/`, le skill `otto-*`, due video vecchi (`bed`, `door`) e la storia con copione di `bed-2050`. Gli agenti non hanno ancora mai lavorato insieme.
+- Ogni video parte dall'**oggetto di oggi**, ne mostra i difetti e lo migliora pezzo per pezzo fino al 2150. Ogni soluzione crea il problema dopo.
+- Esistono sei agenti in `.claude/agents/`, le skill `otto-*`, due video vecchi (`bed`, `door`) e la storia con copione di `bed-2150`. Gli agenti non hanno ancora mai lavorato insieme.
 - Il difetto più grande finora: immagini troppo semplici, bianche e comuni.
 
 ## Decisioni di Francesco
 
 - **Otto:** l'aspetto è quello di `brand/otto-reference.png`. Non cambiarlo.
-- **Letto del 2050:** onda di colonnine che fluttuano, senza arco, base né struttura. Copiano la schiena, azzurre e fresche alla testa, ambra e calde ai piedi. Niente coperta. Riferimenti in `brand/objects/`.
+- **L'anno è il 2150**, non più il 2050.
+- **Ogni novità si spiega:** perché serve, quale tecnologia usa e come funziona, che cosa migliora. Vale soprattutto per story-writer e script-writer. Metodo: `.claude/skills/otto-director/references/perche-e-tecnologia.md`.
+- **Niente oggetti sospesi senza motivo.** La gravità esiste.
+- **Letto del 2150** (proposta, da confermare): poggia a terra. Mille colonnine morbide mosse da muscoli artificiali, calore portato dalla schiena ai piedi, impronta che resta. Riferimento: `brand/objects/letto-2150.jpg`.
 - **Stile degli oggetti:** minimale ma incredibile. No a bianco e comune, no a macchinari complicati.
-- **Il video finale userà clip generate** con Higgsfield o Kling, più animazione e montaggio fatti in casa.
+- **Il video finale userà clip generate** con Higgsfield (skill `otto-clips`), più animazione e montaggio fatti in casa.
 - Nessuna spesa e nessuna pubblicazione senza il suo sì.
 
 ## Produzione in due tempi
@@ -74,7 +77,7 @@ Istruzioni brevi e concrete: ogni regola si deve poter verificare. Parla con Fra
 
 **Errori da evitare:** tono da documentario, "but" ripetuto senza tensione, aperture simili tra episodi, chiusure morali.
 
-**Prova:** cinque aperture per `bed-2050` e per la storia scelta con lo story-writer. Poi un copione completo.
+**Prova:** cinque aperture per `bed-2150` e per la storia scelta con lo story-writer. Poi un copione completo.
 
 **Finito quando:** letto ad alta voce sta in 60-75 secondi, i controlli passano e Francesco non vuole saltare nessuna frase.
 
@@ -111,7 +114,7 @@ Istruzioni brevi e concrete: ogni regola si deve poter verificare. Parla con Fra
 
 **Errori da evitare:** forme da icona, scene vuote, tentacoli in più o fusi, stacchi in cui cambia lo stile, ripetere da solo una generazione a pagamento fallita.
 
-**Prova 1, gratuita:** produci `bed-2050` fino al video.
+**Prova 1, gratuita:** produci `bed-2150` fino al video.
 **Prova 2, a pagamento, solo dopo il sì:** una clip da 5 secondi con Otto e una con il letto, montate con una scena fatta in casa.
 
 **Finito quando:** Francesco non distingue a prima vista le scene generate da quelle fatte in casa, e il controllo qualità passa.
@@ -128,7 +131,7 @@ Istruzioni brevi e concrete: ogni regola si deve poter verificare. Parla con Fra
 
 **Prima di iniziare:** Francesco deve aprire i profili e scegliere lo strumento per pubblicare. Fino ad allora prepara soltanto i testi.
 
-**Prova:** testi per `bed-2050` su TikTok, Instagram e YouTube Shorts.
+**Prova:** testi per `bed-2150` su TikTok, Instagram e YouTube Shorts.
 
 **Finito quando:** Francesco pubblicherebbe quei testi senza modificarli.
 

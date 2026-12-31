@@ -4,7 +4,7 @@
     "should_trigger": true
   },
   {
-    "query": "Approveresti la storia di bed-2050?",
+    "query": "Approveresti la storia di bed-2150?",
     "should_trigger": true
   },
   {
@@ -20,7 +20,7 @@
     "should_trigger": true
   },
   {
-    "query": "Disegna il letto del 2050",
+    "query": "Disegna il letto del 2150",
     "should_trigger": false
   },
   {
@@ -36,7 +36,7 @@
     "should_trigger": false
   },
   {
-    "query": "A che punto siamo con bed-2050?",
+    "query": "A che punto siamo con bed-2150?",
     "should_trigger": false
   }
 ]

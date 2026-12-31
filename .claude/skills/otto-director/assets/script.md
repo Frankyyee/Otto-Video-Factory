@@ -1,6 +1,6 @@
 # Script: {{TOPIC}}
 
-## 2050 object
+## 2150 object
 Vedi `story.md`.
 
 ## Chain

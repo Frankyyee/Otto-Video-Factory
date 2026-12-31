@@ -12,12 +12,14 @@ Registro dei suoi giudizi. Serve al director per decidere come deciderebbe lui, 
 | G2 | Minimale ma incredibile: poche cose, curate, e almeno una impossibile oggi | sai dire in una frase qual è la cosa impossibile, e la vedi senza leggerla | decisione, `STATO.md` |
 | G3 | No a macchinari complicati | niente pannelli, cavi, schermi o pezzi senza funzione visibile | decisione, `STATO.md` |
 | G4 | Otto è quello di `otto-reference.png`: non si ridisegna | testa all'indietro, pieghe, occhio severo, chiave, otto tentacoli | decisione, `STATO.md` |
-| G5 | L'oggetto del 2050 non ha telaio né struttura se può farne a meno | togli ogni pezzo che regge e basta | letto approvato |
+| G5 | La gravità esiste: un oggetto poggia, pende o è fissato. Sospeso solo con un motivo e qualcosa che lo regge | indica che cosa sostiene l'oggetto | decisione del 31/12/2026, `CLAUDE.md` |
 | G6 | Il video parte dall'oggetto di oggi, non dalla storia antica | la prima scena mostra ciò che lo spettatore ha in casa | decisione, `STATO.md` |
+| G7 | Ogni novità dice perché serve, quale tecnologia usa e come funziona, che cosa migliora | indica un pezzo qualsiasi e rispondi alle tre domande | decisione del 31/12/2026, `CLAUDE.md` |
 
 ## Immagini approvate: il metro
 - `brand/otto-reference.png`: volume, pieghe, luce calda, riflessi sul pavimento, sfondo profondo ma calmo.
-- `brand/objects/letto-2050.jpg` e `letto-2050-vuoto.jpg`: una sola idea impossibile, fondo più scuro dell'oggetto, luce che racconta (azzurro e ambra).
+- `brand/objects/letto-2150.jpg`: **proposta, non ancora confermata.** Poggia a terra, e i meccanismi si vedono da una finestra laterale.
+- Superati nell'idea, perché sospesi senza motivo: i letti in `brand/objects/superati/`. Francesco ne aveva approvato l'aspetto.
 
 Che cosa hanno in comune, ed è osservazione del director, non parole sue: fondo a mezzi toni e non bianco, una fonte di luce riconoscibile, materiali diversi, profondità su tre piani, un solo protagonista.
 

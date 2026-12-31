@@ -1,11 +1,11 @@
 ---
 name: otto-director
-description: "Progetta e scrive un episodio della serie di Otto: difetti dell'oggetto di oggi, evoluzione fino al 2050, ricerca verificata, script in inglese e scenes.json. Da usare quando si chiede un nuovo episodio, uno script, un'idea di oggetto o la revisione di un testo della serie."
+description: "Progetta e scrive un episodio della serie di Otto: difetti dell'oggetto di oggi, evoluzione fino al 2150, ricerca verificata, script in inglese e scenes.json. Da usare quando si chiede un nuovo episodio, uno script, un'idea di oggetto o la revisione di un testo della serie."
 ---
 
 # otto-director
 
-Parte dall'oggetto di oggi, ne mostra i difetti e lo migliora fino a quello del 2050. Produce il testo e la scaletta visiva, senza toccare audio, disegni o montaggio.
+Parte dall'oggetto di oggi, ne mostra i difetti e lo migliora fino a quello del 2150. Produce il testo e la scaletta visiva, senza toccare audio, disegni o montaggio.
 
 ## Quando usarla
 - Serve un nuovo episodio, uno script, un'idea di oggetto, una nuova apertura o chiusura.
@@ -14,7 +14,7 @@ Parte dall'oggetto di oggi, ne mostra i difetti e lo migliora fino a quello del 
 **Non usarla** per rifare voce, tempi, immagini o montaggio: sono di `otto-voice`, `otto-art`, `otto-animate`. Per il video completo parti da `otto-produce`.
 
 ## File in ingresso
-`brand/BIBLE.md`, `brand/continuity.md`, gli ultimi 10 `episodes/*/scenes.json`, `config.json` (numero di parole). Esempio completo: `episodes/bed-2050/`. `bed` e `door` usano la struttura vecchia, che partiva dalla storia: non imitarla.
+`brand/BIBLE.md`, `brand/continuity.md`, gli ultimi 10 `episodes/*/scenes.json`, `config.json` (numero di parole). Esempio completo: `episodes/bed-2150/`. `bed` e `door` usano la struttura vecchia, che partiva dalla storia: non imitarla.
 
 **Chi fa che cosa:** i passi 1-3 e l'evoluzione in `story.md` sono dell'agente `story-writer`; dal passo 4 in poi lavora `script-writer`, a storia approvata.
 
@@ -24,11 +24,12 @@ Tutti i comandi si lanciano dalla cartella principale.
 1. **Leggi** la bibbia, il registro di continuità e gli episodi recenti. Annota aperture, passaggi al futuro e chiusure già usati: non si ripetono.
 2. **Crea la cartella:** `python3 .claude/skills/otto-director/scripts/new_episode.py <id>`. Se esiste già, non sovrascrive nulla.
 3. **Ricerca** sul web: difetti misurati dell'oggetto di oggi, soluzioni già in commercio, e almeno un prototipo o uno studio reale che indichi il futuro. Scrivi `facts.md` nel formato di `references/ricerca.md`: due siti diversi per ogni fatto. Un fatto incerto si toglie o si riscrive in modo prudente, perché una data sbagliata toglie credibilità a tutto il video.
-4. **Oggetto del 2050:** se `story.md` è approvato, è già deciso. Altrimenti inventane tre e vota ciascuno da 1 a 5: si riconosce subito, incuriosisce, è plausibile, si spiega in 2-3 passaggi, si disegna con forme semplici. Scegli il totale più alto. La funzione si capisce in un secondo, ma manca una cosa che oggi sembra indispensabile. Il principio che lo fa funzionare (aria, luce, pavimento che si muove…) è diverso da quello degli ultimi tre oggetti in `brand/continuity.md`: due oggetti con la stessa trovata sembrano lo stesso video.
+4. **Oggetto del 2150:** se `story.md` è approvato, è già deciso. Altrimenti inventane tre e vota ciascuno da 1 a 5: si riconosce subito, incuriosisce, è plausibile, si spiega in 2-3 passaggi, si disegna con forme semplici. Scegli il totale più alto. La funzione si capisce in un secondo, ma manca una cosa che oggi sembra indispensabile. Il principio che lo fa funzionare (aria, luce, pavimento che si muove…) è diverso da quello degli ultimi tre oggetti in `brand/continuity.md`: due oggetti con la stessa trovata sembrano lo stesso video.
+   Ogni pezzo nuovo dell'oggetto ha un perché, una tecnologia e un vantaggio, e rispetta la gravità: `references/perche-e-tecnologia.md`.
 5. **Scrivi la catena prima delle frasi**, in `script.md` sotto `## Chain`: `1. [present] problem -> solution -> new problem (s01-s03)`, riprendendo gli anelli di `story.md` e aggiungendo le scene. Ogni problema deve nascere dalla soluzione precedente. Prova del nove: togli un anello. Se la catena regge, non serviva.
 6. **Scrivi cinque aperture** con meccanismi diversi (assenza, contraddizione, minaccia, domanda, promessa). Massimo 12 parole: devono stare in 5 secondi con una voce lenta. Segna `SCELTA` e il motivo.
 7. **Scrivi il testo** seguendo `references/scrittura.md`, 140-175 parole. Poi rileggilo con la lista "Revisione" della stessa guida. Massimo due revisioni.
-8. **Dividi in scene** e compila `scenes.json` seguendo `references/scene.md`: un cambio visivo ogni 2-4 secondi, un solo problema o una sola soluzione per scena.
+8. **Dividi in scene** e compila `scenes.json` seguendo `references/scene.md`: un cambio visivo ogni 2-4 secondi, un solo problema o una sola soluzione per scena. Nelle scene che presentano una miglioria compila `tech`: perché, tecnologia, come funziona, vantaggio.
 9. **Compila `## Post`** in `script.md`: descrizione e massimo cinque hashtag, in inglese.
 10. **Esegui i controlli** qui sotto e correggi finché passano.
 
@@ -43,6 +44,7 @@ python3 .claude/skills/otto-produce/scripts/validate.py <id> --stage director
 ```
 Poi, a occhio:
 - La prima frase funziona senza immagini.
+- Di ogni novità si sente perché serve, che tecnologia usa e che cosa migliora.
 - Nessuna frase resterebbe identica cambiando oggetto.
 - Ogni stranezza dell'oggetto è spiegata da una scena (`strange_details[].explained_by`).
 - Il passaggio al futuro è dichiarato con parole mai usate prima.

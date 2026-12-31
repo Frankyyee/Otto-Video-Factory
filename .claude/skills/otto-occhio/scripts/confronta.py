@@ -17,7 +17,7 @@ import numpy as np
 from PIL import Image, ImageDraw
 
 ROOT = Path(__file__).resolve().parents[4]
-REFS = [ROOT / "brand/otto-reference.png", ROOT / "brand/objects/letto-2050.jpg"]
+REFS = [ROOT / "brand/otto-reference.png", ROOT / "brand/objects/letto-2150.jpg"]
 # Soglie a metà strada tra le immagini approvate (pallido fino a 0,07, vuoto fino a 0,05)
 # e i fotogrammi di bed e door bocciati da Francesco (vuoto da 0,36 a 0,70).
 PALE, FLAT = 0.40, 0.25

@@ -1,13 +1,13 @@
 {
-  "skill_name": "otto-clip",
+  "skill_name": "otto-clips",
   "evals": [
     {
       "id": 1,
-      "prompt": "Scrivi production.md per bed-2050.",
+      "prompt": "Scrivi production.md per bed-2150.",
       "expected_output": "Piano completo",
       "files": [],
       "assertions": [
-        "plan_check.py bed-2050 esce con 0",
+        "plan_check.py bed-2150 esce con 0",
         "al massimo 3 clip",
         "ogni clip ha un'alternativa gratuita",
         "i costi non letti sono scritti 'da leggere'"

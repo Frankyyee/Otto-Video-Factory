@@ -1,8 +1,8 @@
 # Otto Video Factory
 
-Una squadra di agenti che produce video brevi per i social. Ogni video prende un oggetto di oggi, ne mostra i difetti e lo migliora pezzo per pezzo, fino alla versione del 2050. Il custode della serie è **Otto**, un polpo cyborg.
+Una squadra di agenti che produce video brevi per i social. Ogni video prende un oggetto di oggi, ne mostra i difetti e lo migliora pezzo per pezzo, fino alla versione del 2150. Il custode della serie è **Otto**, un polpo cyborg.
 
-<img src="brand/otto-reference.png" width="260" alt="Otto nel museo"> <img src="brand/objects/letto-2050.jpg" width="220" alt="Il letto del 2050">
+<img src="brand/otto-reference.png" width="260" alt="Otto nel museo"> <img src="brand/objects/letto-2150.jpg" width="220" alt="Il letto del 2150">
 
 **A che punto siamo:** [docs/STATO.md](docs/STATO.md)
 
@@ -12,7 +12,7 @@ Una squadra di agenti che produce video brevi per i social. Ogni video prende un
 Francesco
 └─ capo                parla con te, tiene stato, budget e approvazioni
    ├─ director         giudica storia, copione e video
-   │  ├─ story-writer  difetti di oggi, migliorie, oggetto del 2050
+   │  ├─ story-writer  difetti di oggi, migliorie, oggetto del 2150
    │  ├─ script-writer copione in inglese e scene
    │  └─ editor        voce, disegni, animazione, montaggio
    └─ social-manager   prepara e pubblica, dopo il tuo sì
@@ -36,7 +36,7 @@ Leggi docs/brief_agenti.md: la Parte 1 e la sezione STORY-WRITER. Lavora solo su
 **Per produrre un video di prova, gratis:**
 
 ```
-Produci l'episodio bed-2050 in modalità gratuita.
+Produci l'episodio bed-2150 in modalità gratuita.
 ```
 
 **Per sapere a che punto siamo:**
@@ -80,7 +80,7 @@ python3 scripts/check.py                                             # controllo
 
 ## Regole sulle spese
 
-La modalità normale è gratuita. ElevenLabs, Higgsfield e Kling si usano solo dopo un preventivo e il tuo sì. Le chiavi vanno in `.env` (modello: `.env.example`) o nelle impostazioni dell'ambiente, **mai in chat né su GitHub**.
+La modalità normale è gratuita. ElevenLabs e Higgsfield si usano solo dopo un preventivo e il tuo sì. Le chiavi vanno in `.env` (modello: `.env.example`) o nelle impostazioni dell'ambiente, **mai in chat né su GitHub**.
 
 ## Sostituire l'Otto provvisorio
 

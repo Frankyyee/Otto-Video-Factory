@@ -35,7 +35,7 @@ def check(ep, sheet=True):
     files = c.shots(comp, times, d / "hook/preview/frames")
     move, seam, key = diff(files[0], files[1]), diff(files[-2], files[-1]), diff(files[3], files[4])
     if move < 0.25:
-        bad.append(f"movimento quasi invisibile nei primi 0,3 s ({move:.2f}, minimo 0,25): controlla data-act nell'oggetto del 2050 e la camera della variante")
+        bad.append(f"movimento quasi invisibile nei primi 0,3 s ({move:.2f}, minimo 0,25): controlla data-act nell'oggetto del 2150 e la camera della variante")
     if seam > 1.0:
         bad.append(f"salto nell'aggancio con {first['id']} ({seam:.2f}, massimo 1,0): riesegui build_hook.py dopo aver modificato la scena")
     if key < 0.3:

@@ -1,5 +1,7 @@
 # Story: bed 2050
 
+> Superato il 31 dicembre 2026: la serie è nel 2150. Usa `episodes/bed-2150/` come esempio.
+
 ## Idea
 Il tuo letto è una tavola uguale per tutti: miglioria dopo miglioria impara la forma delle tue ossa, si muove con te, respira, e alla fine la coperta non serve più.
 
@@ -25,7 +27,7 @@ Il tuo letto è una tavola uguale per tutti: miglioria dopo miglioria impara la 
 - **Parti sparite:** coperta, cuscino, materasso.
 - **Super-funzione visibile:** le colonnine si alzano una per una e formano un'onda che copia la schiena. Aria azzurra in alto, ambra ai piedi.
 - **Perché:** un corpo non è piatto, non sta fermo e non ha una sola temperatura.
-- **Forma:** solo colonnine separate, sospese sopra un anello di luce. Niente arco, base o struttura. Riferimenti: `brand/objects/letto-2050.jpg` e `letto-2050-vuoto.jpg`, da usare per la chiusura.
+- **Forma:** solo colonnine separate, sospese sopra un anello di luce. Niente arco, base o struttura. Riferimenti: `brand/objects/superati/letto-2050.jpg` e `letto-2050-vuoto.jpg`, da usare per la chiusura.
 
 ## Evolution
 1. [present] a flat bed under a curved body -> pour foam that melts around you -> foam gives way and never lifts

@@ -12,7 +12,9 @@ Metodo: `casa`, `libreria`, `immagine+casa`, `clip`.
 |---|---|---|---|---|---|
 | hook | TODO | TODO | TODO | alta | 0 |
 
-## Clip hook
+Apertura, prima scena e chiusura non possono essere `clip`.
+
+## Clip s11
 
 - **Modello:** kling3_0, std, sound off
 - **Durata:** 5 s
@@ -24,7 +26,7 @@ Metodo: `casa`, `libreria`, `immagine+casa`, `clip`.
 - **Costo letto il:** 2026-12-29
 - **Alternativa gratuita:** TODO
 
-## Immagine hook
+## Immagine s11
 
 Solo se il metodo è `immagine+casa` o se l'immagine di partenza è DA CREARE. Nel secondo caso `Movimento in casa` e `Alternativa gratuita` non servono.
 
