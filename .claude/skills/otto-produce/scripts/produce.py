@@ -34,7 +34,7 @@ import spend
 import story_check
 
 STEPS = ["story", "director", "voice", "art", "hook", "animate", "qc", "delivery"]
-S = {k: SK / f"otto-{k}/scripts" for k in ("director", "voice", "art", "hook", "animate", "produce")}
+S = {k: SK / f"otto-{k}/scripts" for k in ("director", "voice", "art", "hook", "animate", "produce", "clip")}
 MAX_TRIES = 2
 
 
@@ -117,6 +117,8 @@ def decide(ep, name, verdict, note):
     else:
         py(S["produce"] / "validate.py", ep, "--stage", "director")
         py(S["director"] / "chain_check.py", ep)
+        if verdict == "approvato":
+            py(S["clip"] / "plan_check.py", ep)
     D = direction(ep)
     old = D.get(name, {})
     D[name] = {"verdict": verdict, "note": note, "hash": content(ep, name), "date": now(),
@@ -222,8 +224,21 @@ def do_qc(ep):
         raise NeedsAgent(f"director: guarda episodes/{ep}/composition/review/*.png e scrivi episodes/{ep}/review.json (guida: otto-produce/references/controllo-visivo.md)")
     R = json.loads(rv.read_text())
     low = [k for k, v in R["voti"].items() if v["voto"] < 4]
-    if low and R.get("giro", 1) < 2:
-        raise NeedsAgent(f"editor: voti sotto 4 ({', '.join(low)}): correggi solo la scena o la skill responsabile, poi il director riguarda il video e riscrive review.json con \"giro\": 2")
+    if legacy(ep):
+        if low and R.get("giro", 1) < 2:
+            raise NeedsAgent(f"editor: voti sotto 4 ({', '.join(low)}): correggi solo la scena responsabile, poi il director riguarda il video e riscrive review.json con \"giro\": 2")
+        return
+    if R.get("fase") not in ("prova", "finale") or len(R.get("fotogrammi", [])) < 5:
+        raise NeedsAgent(f"director: review.json di '{ep}' è incompleto: servono \"fase\" (prova o finale) e almeno 5 \"fotogrammi\" aperti a grandezza piena, con che cosa hai visto")
+    if R["fase"] == "prova":  # la prova gratuita verifica storia e ritmo: la bellezza si vota lo stesso, ma non la blocca
+        low = [k for k in low if k not in ("bellezza", "coerenza di stile")]
+    if not low:
+        return
+    if R.get("giro", 1) < 2:
+        raise NeedsAgent(f"editor: voti sotto 4 ({', '.join(low)}): segui le note in da_correggere di review.json, poi il director riguarda il video e lo riscrive con \"giro\": 2")
+    ok = o.episode_dir(ep) / "approvals.json"
+    if not (ok.is_file() and json.loads(ok.read_text("utf8")).get("weak", {}).get("words")):
+        raise NeedsAgent(f"capo: dopo due giri restano deboli {', '.join(low)}. Decide Francesco: accettarlo così (la sua frase in approvals.json, \"weak\": {{\"words\": \"…\"}}), un altro giro o cambiare idea")
 
 
 def do_delivery(ep):

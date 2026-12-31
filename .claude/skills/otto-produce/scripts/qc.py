@@ -151,6 +151,8 @@ def write_md(ep, d, sections, sc):
         L += ["| Aspetto | Voto | Perché |", "|---|---|---|"] + [f"| {a} | {R['voti'][a]['voto']}/5 | {R['voti'][a]['perche']} |" for a in AREAS]
         low = [a for a in AREAS if R["voti"][a]["voto"] < 4]
         visual = not low or R.get("giro", 1) >= 2
+        if R.get("fase") == "prova":
+            L += ["", "**Prova gratuita: non pubblicare.** Serve a controllare storia e ritmo, le immagini non sono definitive."]
         L += ["", f"Giro {R.get('giro', 1)} di 2. " + (f"Restano deboli: {', '.join(low)}." if low else "Nessun aspetto sotto 4.")]
         if R.get("da_correggere"):
             L += ["", "**Cosa resta debole**", ""] + [f"- {x}" for x in R["da_correggere"]]

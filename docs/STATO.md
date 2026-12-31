@@ -6,6 +6,8 @@ Aggiornato: 31 dicembre 2026
 - Sei agenti in `.claude/agents/` e otto skill `otto-*`.
 - `story-writer` rifatto, con la nuova skill `otto-story`. Provato su `umbrella-2150`, `shoe-2150`, `toilet-2150`, `glasses-2150`.
 - Il controllo delle storie chiede anche curiosità, obiezione, stati dell'oggetto, prove e un perché per ogni forma.
+- `director` riscritto, con due skill nuove: `otto-occhio` (giudicare) e `otto-clip` (dove spendere, prompt, costi). Il gusto di Francesco è in `brand/gusto_francesco.md`.
+- Un video con voti sotto 4 non si consegna più da solo dopo due giri: decide Francesco. Il copione si approva solo con `production.md`.
 - Approvazioni del director, lavagna `ledger/board.html`, conferma prima delle spese.
 - Episodi di prova `bed` e `door`, con la struttura vecchia che partiva dalla storia antica.
 - `bed-2150`: storia e copione nuovi, con perché, tecnologia e vantaggio per ogni miglioria. Da giudicare. `bed-2050` è superato.
@@ -36,9 +38,12 @@ Aggiornato: 31 dicembre 2026
 - Quante clip generate per video. Proposta: 2-3.
 - Voce definitiva di Otto su ElevenLabs.
 - Ufficio virtuale per vedere gli agenti: proposta da discutere.
+- Higgsfield o Kling. Kling si usa anche da dentro Higgsfield: può bastare un abbonamento.
 - Profili social e strumento per pubblicare.
 
 ## Limiti conosciuti
+- Il director è stato provato su immagini, storie, copioni e un piano, mai su un video finale né su una clip vera.
+- `brand/stile_otto.md` chiede un museo chiaro, ma le immagini approvate hanno toni medi: da chiarire con Francesco.
 - Gli agenti non hanno ancora lavorato insieme.
 - Nei video c'è ancora l'Otto provvisorio, `brand/otto/otto.svg`. Quello definitivo va diviso in livelli per poterlo animare.
 - Il collegamento a ElevenLabs è provato con un servizio finto, non con l'account vero. Nessuna clip Higgsfield è ancora stata generata.
