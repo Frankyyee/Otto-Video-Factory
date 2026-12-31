@@ -1,58 +1,74 @@
 # Script: bed 2150
 
 ## 2150 object
-Vedi `story.md`. Riferimento: `brand/objects/letto-2150.jpg`.
+Vedi `story.md`. Riferimento per l'aspetto: `brand/objects/letto-2150.jpg`.
 
 ## Chain
-1. [present] a flat bed under a curved body -> foam that softens with your warmth -> foam gives way and never pushes back (s02-s04)
-2. [present] foam never pushes back -> a thousand columns, each with its own motor -> a thousand motors hum all night (s04-s07)
-3. [future] motors hum and wake you -> artificial muscles lift every column -> a bed this close traps your heat (s07-s11)
-4. [future] trapped heat under your back -> a heat pump carries it to your feet -> you curl up, and the heat goes where your feet used to be (s11-s14)
-5. [future] the heat goes where your feet used to be -> pressure sensors find you and remember -> the bed keeps your shape when you are gone (s14-s16)
+1. [present] a flat bed under a curved body -> foam that softens with your warmth -> foam gives way and never pushes back (s01-s04)
+2. [present] foam never pushes back -> a thousand columns, each with its own motor -> a thousand motors hum all night (s04-s06)
+3. [future] motors hum all night and wake you -> artificial muscles lift every column -> silent columns follow you all night, leave no gap and hold your heat (s06-s10)
+4. [future] your heat has no gap to escape through -> a heat pump carries it to your feet and replaces the blanket -> nothing bothers you, so you stop turning over (s10-s13)
+5. [future] you stop turning over and your arm goes numb -> the gold rings feel and repeat your own turns -> you get up and the bed keeps turning (s13-s16)
 
 ## Last lines
-1. "No one is asleep in this bed. It is keeping your place." SCELTA: ribalta l'apertura con le sue stesse parole. È tenera e inquieta insieme, e s15-s16 l'hanno già preparata.
-2. "No one is asleep in this bed. It is learning to be you." Più inquietante, ma il letto qui ricorda, non imita: prometterebbe una cosa che il video non mostra.
-3. "The bed is empty. It has not given up on you." Bella, ma ha più di un significato al primo ascolto.
+1. "That was you, last night." SCELTA: il fantasma dell'apertura eri tu. Riprende anche "Last night" di s01.
+2. "It turns the way you turned." Dice la stessa cosa, ma la spiega.
+3. "Sleep well. It already knows how." Ironica, e il finale non deve scherzare.
 
 ## Openings
-1. Voce contro immagine: "Someone is asleep in this bed. You know them." SCELTA: la voce dice che c'è qualcuno, il letto è vuoto. "Chi è?" trova risposta solo nell'ultima frase. Meccanismo mai usato.
-2. Assenza: "No blanket. No mattress. And it still holds someone's shape." Troppo simile a `bed` e `bed-2050`.
-3. Contraddizione: "This bed is empty. It is still warm." Forte, ma il calore si spiega a metà video.
-4. Minaccia: "Your bed has been wrong about you for years." Diverte, ma la risposta arriva subito.
-5. Domanda: "Who slept here last?" Corta, ma non contiene nulla di impossibile.
+1. Presenza invisibile: "Nobody is in this bed. Watch it turn over." SCELTA: una cosa concreta e una impossibile, visibile dal primo secondo. "Chi si gira?" trova risposta solo nell'ultima frase.
+2. Minaccia: "Your bed has started moving without you." Buona, ma svela s16.
+3. Domanda: "Who is turning over in an empty bed?" La domanda nasce già da sola guardando.
+4. Promessa: "In one minute, you will know who sleeps here." Meno concreta.
+5. Assenza: "No mattress. No blanket. Nobody. And it still moves." Meccanismo già usato in `bed`.
 
 ## Turn
-Heard first: a sleeper you cannot see is lying there, and it is someone close to you
-Heard last: the sleeper is you; the bed holds the shape you left and waits for you to come back
-Doubt left: how long will it wait, the night you do not come back?
+Heard first: a ghost is sleeping in an empty bed
+Heard last: there is no ghost; the bed is repeating the way you moved last night
+Doubt left: if the bed can live your night without you, who is it moving for?
 
 ## Tension
-1. [2] s02 your waist hangs over nothing while you sleep
-2. [2] s04 you sink, and nothing pushes you back
-3. [3] s07 the thing that holds you will not let you sleep
-4. [3] s11 it holds you everywhere, and your own heat cannot leave
-5. [4] s14 it takes care of a place, and not of you
-6. [5] s16 you leave, and your shape goes on without you
+1. [2] s02 your waist hangs over nothing
+2. [2] s04 you sink and nothing brings you back up
+3. [3] s06 the bed that holds you keeps you awake
+4. [3] s10 your own heat cannot leave you
+5. [4] s13 you lie so well that a part of you goes missing
+6. [5] s16 your night goes on without you
 
 ## Wit
-- s01 "You chose your bed in two minutes, wearing shoes." Logica portata in fondo: ecco perché il letto è sbagliato.
-- s04 "But foam is far too polite. You sink, and it agrees." Colpo in coda: è il difetto della schiuma.
-- s07 "You lie there, perfectly supported, wide awake." Understatement: la soluzione perfetta ha tolto il sonno.
-- s10 "I have eight arms that work this way." Sguardo del polpo: spiega il muscolo con un fatto vero.
-- s12 "Your back is boiling, and your feet never got the news." Logica portata in fondo: è il problema del calore.
+- s01 "Your bed needed help." Understatement: è il gesto di rimedio, visto da fuori.
+- s04 "Perfect for me. I have no bones." Sguardo del polpo: dice perché la schiuma non basta a chi le ossa le ha.
+- s06 "Now nothing hangs, and nobody sleeps." Logica portata in fondo: la soluzione è peggio del difetto.
+- s09 "My eight arms work this way." Sguardo del polpo: spiega il muscolo con un fatto vero.
+- s10 "Your feet never got the news." Logica portata in fondo: è il difetto stesso, il calore non arriva ai piedi.
 
 ## Narration
-Versione finale in `scenes.json`.
+- hook: Nobody is in this bed. Watch it turn over.
+- s01: Last night, you slid a hand under your waist. Your bed needed help.
+- s02: It is flat. You are not.
+- s03: Memory foam softens where you are warm, and fills the gap.
+- s04: You sink, and it never pushes back. Perfect for me. I have no bones.
+- s05: So foam became columns. A motor lifts each one until it meets you.
+- s06: Now nothing hangs, and nobody sleeps. A thousand motors hum.
+- s07: I guard the next bed. At night, it turns toward me.
+- s08: Motors became muscles. Electricity tightens a gold ring, and soft gel grows.
+- s09: My eight arms work this way. Silent columns follow you, and leave no gap.
+- s10: No gap, no air. Your back boils. Your feet never got the news.
+- s11: A heat pump, like your fridge, carries that warmth to your feet.
+- s12: Cool back. Warm feet. No blanket.
+- s13: Nothing bothers you, so you stop turning. By morning, your arm is numb.
+- s14: Each ring feels its column rise. The bed remembers every turn.
+- s15: Forget to move, and a slow wave rolls you over.
+- s16: You get up. The bed keeps turning.
+- closing: Nobody is in this bed. That was you, last night.
 
 ## Facts to check
-- s01: scegliere il letto in pochi minuti con le scarpe è un'esperienza comune detta per scherzo. Nessuna fonte.
-- s05: F3 prova un letto con più di mille attuatori, non schiuma tagliata a colonne.
-- s06: che ogni colonna si fermi al contatto è una semplificazione, F3 non lo dice.
-- s07: nessuna fonte dice che il prototipo faccia rumore. È un'ipotesi della storia.
-- s08: "I have slept" è finzione, ma i polpi dormono davvero. Manca in `facts.md`.
-- s09: l'anello d'oro è una semplificazione, vedi F4. s13 e s15 sono immaginate, partono da F6 e F8.
+- s09 "My eight arms work this way": stesso principio, stringere per allungare, non lo stesso materiale (F10).
+- s04 "I have no bones": i polpi non hanno ossa. Vero, ma manca in `facts.md`.
+- s05 "until it meets you", s06 "a thousand": unisce due letti di prova diversi (F3).
+- s06 "nobody sleeps": che il rumore svegli è un'ipotesi. Nessuna fonte sul rumore di quel letto.
+- s13: nessuno studio trovato dimostra che chi sta comodo smette di girarsi. È nella parte immaginata.
 
 ## Post
-Description: You chose your bed in two minutes. By 2150 it has muscles, a pipe full of your own heat, and a very good memory.
+Description: An empty bed that turns over in its sleep. Follow it back to yours, one flaw at a time, and find out who is moving.
 Hashtags: #bed #sleep #future #octopus #storytelling

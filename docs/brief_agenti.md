@@ -19,7 +19,7 @@ Per Claude Code, dentro il repository `Otto-Video-Factory`. Ogni chat lavora su 
 - **L'anno è il 2150**, non più il 2050.
 - **Ogni novità si spiega:** perché serve, quale tecnologia usa e come funziona, che cosa migliora. Vale soprattutto per story-writer e script-writer. Metodo: `.claude/skills/otto-director/references/perche-e-tecnologia.md`.
 - **Niente oggetti sospesi senza motivo.** La gravità esiste.
-- **Letto del 2150** (proposta, da confermare): poggia a terra. Mille colonnine morbide mosse da muscoli artificiali, calore portato dalla schiena ai piedi, impronta che resta. Riferimento: `brand/objects/letto-2150.jpg`.
+- **Letto del 2150** (proposta, da confermare): poggia a terra. Mille colonnine morbide mosse da muscoli artificiali, calore portato dalla schiena ai piedi, impronta che si gira da sola, perché il letto ripete i tuoi movimenti. Riferimento: `brand/objects/letto-2150.jpg`.
 - **Stile degli oggetti:** futuristico come il letto, minimale ma incredibile. No a bianco e comune, no a macchinari complicati.
 - **Il video finale userà clip generate** con Higgsfield (skill `otto-clips`), più animazione e montaggio fatti in casa.
 - Nessuna spesa e nessuna pubblicazione senza il suo sì.

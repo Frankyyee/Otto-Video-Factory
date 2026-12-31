@@ -101,7 +101,8 @@ Immenso, bianco, tranquillo e pulito. Deve sembrare un luogo dove si respira ben
 | Mille colonnine morbide | Il corpo ha curve, il materasso è piatto | Ogni colonnina si alza da sola | Fianchi e vita sono sostenuti insieme |
 | Anelli d'oro nella finestra | I motori ronzano e svegliano | Muscoli artificiali: la corrente stringe l'anello e il gel si allunga | Si muove in silenzio |
 | Aria azzurra in alto, ambra ai piedi | Il calore resta intrappolato sotto il corpo | Pompa di calore: lo prende dalla schiena e lo porta ai piedi | La coperta non serve più |
-| Impronta che resta | Il corpo cambia ogni anno | Sensori di pressione che ricordano ogni notte | Il letto è già pronto prima di te |
+| Impronta che si gira da sola | Chi sta troppo comodo non si muove più, e un braccio si addormenta | Gli stessi anelli sentono quanto è alta ogni colonnina: il letto ripete i tuoi movimenti | Ti gira senza svegliarti |
+| Piastra liscia ai piedi | Il calore deve uscire da qualche parte | È il punto in cui la pompa di calore lo rilascia | Piedi caldi |
 | Base a terra | Contiene muscoli e pompa di calore | Struttura portante | È stabile e silenzioso |
 
 Ogni episodio inventa il suo oggetto con lo stesso metodo.

@@ -7,6 +7,7 @@ Cose da sistemare quando si migliorerà l'agente indicato. Chi risolve una nota 
 
 ## script-writer
 - `chain_check.py` accetta immagini che non si possono disegnare ("comfort improves", "Technology wins").
+- `bed-2150`: la parola "numb" (s13) parla di nervi compressi, i fatti (F8) di sangue. Da rivedere se si trova una fonte migliore.
 - I modelli delle scene (`object-build`, `problem-hit`…) servono solo ai vecchi episodi. Per i film contano parola chiave e azione visibile.
 
 ## editor

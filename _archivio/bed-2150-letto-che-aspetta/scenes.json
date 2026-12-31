@@ -1,0 +1,448 @@
+{
+  "id": "bed-2150",
+  "structure": "today-to-2150",
+  "title": "Someone is asleep in this bed",
+  "mode": "draft",
+  "future_object": {
+    "name": "The bed that keeps your shape",
+    "description": "A low bed resting on the museum floor. A continuous graphite base with rounded ends holds a grid of a thousand soft ivory columns. They keep the clear imprint of a person sleeping on one side: head, shoulder, hip and bent knees. A long side window shows gold rings around the columns: artificial muscles at work. Pale blue air above the back, amber air above the feet. No mattress, no pillow, no blanket. Nothing floats. Reference: brand/objects/letto-2150.jpg",
+    "strange_details": [
+      {
+        "detail": "gold rings behind the side window of the base",
+        "explained_by": [
+          "s09",
+          "s10"
+        ]
+      },
+      {
+        "detail": "no blanket, but cool blue air along the back and warm amber air at the feet",
+        "explained_by": [
+          "s13"
+        ]
+      },
+      {
+        "detail": "the bed is empty, yet it keeps the imprint of a person",
+        "explained_by": [
+          "s15",
+          "s16"
+        ]
+      }
+    ]
+  },
+  "hook": {
+    "line": "Someone is asleep in this bed. You know them.",
+    "visual": "The bed of 2150 in the museum, resting on the floor, empty. In its ivory columns, the clear imprint of a person sleeping on one side. Otto stands behind it, looking at us.",
+    "variant": "auto",
+    "clip": null,
+    "start": null,
+    "end": null,
+    "words": [],
+    "audio": null,
+    "motion": "From the very first frame the imprint breathes: the columns at chest height rise and fall, slowly. On 'know' Otto's golden eye turns from the bed to us.",
+    "pace": "slow",
+    "importance": "alta"
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "template": "object-build",
+      "period": "present",
+      "narration": "You chose your bed in two minutes, wearing shoes.",
+      "key_word": "shoes",
+      "visual": "A bright mattress shop. A person lies stiff as a plank on a display bed, arms at their sides, coat on, muddy shoes hanging politely off the edge.",
+      "motion": "The person drops onto the mattress and bounces once. On 'shoes' the two shoes click together.",
+      "pace": "fast",
+      "importance": "bassa",
+      "on_screen_text": "TODAY",
+      "fact_refs": [
+        "F1"
+      ],
+      "assets": [],
+      "sfx": "pop",
+      "hold": false,
+      "start": null,
+      "end": null,
+      "words": [],
+      "audio": null
+    },
+    {
+      "id": "s02",
+      "template": "problem-hit",
+      "period": "present",
+      "narration": "It is flat. You are not. Your waist hangs over nothing.",
+      "key_word": "nothing",
+      "visual": "Side view at home, at night. The mattress is see-through. The person sleeps on one side: hip and shoulder sink, and an empty gap opens under the waist. Pillow and blanket in place.",
+      "motion": "Hip and shoulder sink slowly. On 'nothing' the gap under the waist opens and its edges glow.",
+      "pace": "steady",
+      "importance": "media",
+      "on_screen_text": null,
+      "fact_refs": [
+        "F1"
+      ],
+      "assets": [],
+      "sfx": null,
+      "hold": false,
+      "start": null,
+      "end": null,
+      "words": [],
+      "audio": null
+    },
+    {
+      "id": "s03",
+      "template": "fix-snap",
+      "period": "present",
+      "narration": "Memory foam softens with your heat, and flows into the gap.",
+      "key_word": "flows",
+      "visual": "Same side view. Where the amber warmth of the body touches the foam, the foam turns soft. Pillow and blanket still there.",
+      "motion": "Amber warmth spreads down from the body. On 'flows' the softened foam rises into the gap and fills it.",
+      "pace": "fast",
+      "importance": "bassa",
+      "on_screen_text": "MEMORY FOAM",
+      "fact_refs": [
+        "F2"
+      ],
+      "tech": {
+        "why": "the waist hangs over nothing while hip and shoulder sink",
+        "name": "memory foam",
+        "how": "foam turns softer where body heat reaches it, so it flows around every curve",
+        "better": "the gap under the waist is filled",
+        "word": "foam",
+        "status": "exists"
+      },
+      "assets": [],
+      "sfx": null,
+      "hold": false,
+      "start": null,
+      "end": null,
+      "words": [],
+      "audio": null
+    },
+    {
+      "id": "s04",
+      "template": "problem-hit",
+      "period": "present",
+      "narration": "But foam is far too polite. You sink, and it agrees.",
+      "key_word": "agrees",
+      "visual": "Same side view. The body lies in a deepening hollow, the foam yielding everywhere around it, blanket sagging into the hollow.",
+      "motion": "The body goes down a little, stops, then on 'agrees' goes down a little more. The foam never pushes back.",
+      "pace": "steady",
+      "importance": "media",
+      "on_screen_text": null,
+      "fact_refs": [
+        "F2"
+      ],
+      "assets": [],
+      "sfx": null,
+      "hold": false,
+      "start": null,
+      "end": null,
+      "words": [],
+      "audio": null
+    },
+    {
+      "id": "s05",
+      "template": "fix-snap",
+      "period": "present",
+      "narration": "So we cut it into a thousand columns. A motor lifts each one.",
+      "key_word": "motor",
+      "visual": "The foam is split into a thousand slim ivory columns. In the open side of the base, one small motor sits under each column. The blanket stays; the pillow leaves with the foam.",
+      "motion": "Clean lines cut the foam into columns. On 'motor' they start to climb one after another, like piano keys, and the pillow slides off.",
+      "pace": "fast",
+      "importance": "media",
+      "on_screen_text": "A REAL PROTOTYPE",
+      "fact_refs": [
+        "F3"
+      ],
+      "tech": {
+        "why": "something must lift the parts that sink too deep",
+        "name": "linear actuators",
+        "how": "a small motor under every column pushes a rod straight up",
+        "better": "each part of the body gets its own push",
+        "word": "motor",
+        "status": "prototype"
+      },
+      "assets": [],
+      "sfx": "click-soft",
+      "hold": false,
+      "start": null,
+      "end": null,
+      "words": [],
+      "audio": null
+    },
+    {
+      "id": "s06",
+      "template": "cutaway",
+      "period": "present",
+      "narration": "Each one climbs until it touches you, then stops.",
+      "key_word": "touches",
+      "visual": "Close side view under the sleeper's waist. Ivory columns of different heights, each one ending exactly at the skin.",
+      "motion": "The last low columns rise into the gap. On 'touches' they meet the waist and stop dead, one, two, three.",
+      "pace": "steady",
+      "importance": "bassa",
+      "on_screen_text": null,
+      "fact_refs": [
+        "F3"
+      ],
+      "assets": [],
+      "sfx": null,
+      "hold": false,
+      "start": null,
+      "end": null,
+      "words": [],
+      "audio": null
+    },
+    {
+      "id": "s07",
+      "template": "problem-hit",
+      "period": "present",
+      "narration": "A thousand motors hum. You lie there, perfectly supported, wide awake.",
+      "key_word": "awake",
+      "visual": "Top view of the bedroom at night. The sleeper lies in perfect posture on the columns, eyes wide open, staring at us. A glass of water on the bedside table.",
+      "motion": "Everything trembles very slightly, and rings run across the water in the glass. On 'awake' the eyes snap open.",
+      "pace": "slow",
+      "importance": "media",
+      "on_screen_text": null,
+      "fact_refs": [
+        "F3"
+      ],
+      "assets": [],
+      "sfx": null,
+      "hold": false,
+      "start": null,
+      "end": null,
+      "words": [],
+      "audio": null
+    },
+    {
+      "id": "s08",
+      "template": "time-jump",
+      "period": "present",
+      "narration": "I have slept beside the next bed. It makes no sound.",
+      "key_word": "sound",
+      "visual": "The bed of columns stays exactly in place while the bedroom around it gives way to the vast museum. Otto rests beside the bed, one tentacle lying along its base.",
+      "motion": "The bedroom walls slide away into museum light. On 'sound' the rings in the glass of water go flat, and the glass is gone.",
+      "pace": "slow",
+      "importance": "media",
+      "on_screen_text": null,
+      "fact_refs": [],
+      "assets": [],
+      "sfx": null,
+      "hold": false,
+      "start": null,
+      "end": null,
+      "words": [],
+      "audio": null
+    },
+    {
+      "id": "s09",
+      "template": "future-2050",
+      "period": "future",
+      "narration": "Its motors became muscles. Current tightens a gold ring, and soft gel rises.",
+      "key_word": "rises",
+      "visual": "One column, huge, cut open: a core of clear soft gel with gold rings around it, an ivory cap on top. Behind it, the dark graphite base with its long side window.",
+      "motion": "A spark of light runs down to the ring. On 'tightens' the gold ring squeezes the gel thin; on 'rises' the gel grows taller and lifts the cap.",
+      "pace": "steady",
+      "importance": "alta",
+      "on_screen_text": "IMAGINED",
+      "fact_refs": [
+        "F4"
+      ],
+      "tech": {
+        "why": "a thousand small motors are never quiet",
+        "name": "artificial muscle",
+        "how": "current makes a gold ring squeeze soft gel, so the gel grows taller and lifts the column",
+        "better": "the bed moves without a sound",
+        "word": "gel",
+        "status": "imagined"
+      },
+      "assets": [],
+      "sfx": "sparkle",
+      "hold": false,
+      "start": null,
+      "end": null,
+      "words": [],
+      "audio": null
+    },
+    {
+      "id": "s10",
+      "template": "cutaway",
+      "period": "future",
+      "narration": "I have eight arms that work this way. Squeeze, and they grow.",
+      "key_word": "grow",
+      "visual": "Otto's copper tentacle stands beside the single gel column, both upright, the same height, both ringed in the middle.",
+      "motion": "Tentacle and column tighten together. On 'grow' both become thinner and taller at the same moment.",
+      "pace": "fast",
+      "importance": "media",
+      "on_screen_text": "ARTIFICIAL MUSCLE",
+      "fact_refs": [
+        "F7"
+      ],
+      "assets": [],
+      "sfx": null,
+      "hold": false,
+      "start": null,
+      "end": null,
+      "words": [],
+      "audio": null
+    },
+    {
+      "id": "s11",
+      "template": "problem-hit",
+      "period": "future",
+      "narration": "But now it holds you everywhere, and your heat is trapped.",
+      "key_word": "trapped",
+      "visual": "Side view of the whole bed, resting on the floor. The columns follow every curve of the sleeper's back with no gap at all. Amber warmth gathers between back and columns. Blanket on top.",
+      "motion": "The amber glow under the back thickens. On 'trapped' it pushes against the columns and finds no way out.",
+      "pace": "steady",
+      "importance": "media",
+      "on_screen_text": null,
+      "fact_refs": [
+        "F5"
+      ],
+      "assets": [],
+      "sfx": null,
+      "hold": false,
+      "start": null,
+      "end": null,
+      "words": [],
+      "audio": null
+    },
+    {
+      "id": "s12",
+      "template": "problem-hit",
+      "period": "future",
+      "narration": "Your back is boiling, and your feet never got the news.",
+      "key_word": "news",
+      "visual": "Same side view, closer along the body. The back glows deep amber. At the far end two pale feet stick out of the blanket, toes curled.",
+      "motion": "The sleeper kicks the blanket off the back. On 'news' the two feet rub against each other, still cold.",
+      "pace": "fast",
+      "importance": "bassa",
+      "on_screen_text": null,
+      "fact_refs": [
+        "F5"
+      ],
+      "assets": [],
+      "sfx": null,
+      "hold": false,
+      "start": null,
+      "end": null,
+      "words": [],
+      "audio": null
+    },
+    {
+      "id": "s13",
+      "template": "fix-snap",
+      "period": "future",
+      "narration": "So liquid in a pipe carries the heat down. The blanket retires.",
+      "key_word": "pipe",
+      "visual": "Side cutaway of the graphite base: one slim loop of pipe runs from under the back to under the feet, full of liquid. Pale blue air above the back, amber air above the feet.",
+      "motion": "Amber liquid flows along the pipe from back to feet, and the toes uncurl. Then, on 'retires', the blanket slides off by itself and folds on the floor.",
+      "pace": "steady",
+      "importance": "media",
+      "on_screen_text": "HEAT PUMP",
+      "fact_refs": [
+        "F6"
+      ],
+      "tech": {
+        "why": "the back is too hot while the feet stay cold",
+        "name": "heat pump",
+        "how": "like a fridge, a loop of liquid takes warmth from one place and releases it in another",
+        "better": "cool back, warm feet, no blanket",
+        "word": "pipe",
+        "status": "imagined"
+      },
+      "assets": [],
+      "sfx": "whoosh-short",
+      "hold": false,
+      "start": null,
+      "end": null,
+      "words": [],
+      "audio": null
+    },
+    {
+      "id": "s14",
+      "template": "problem-hit",
+      "period": "future",
+      "narration": "Then you curl up, and it warms where your feet used to be.",
+      "key_word": "curl",
+      "visual": "Top view, no blanket. The sleeper is curled into a ball in the upper half of the bed. The amber glow is still at the far end, over empty columns.",
+      "motion": "On 'curl' the knees pull up and the feet leave the warm place. The amber glow stays behind, faithfully heating nothing.",
+      "pace": "fast",
+      "importance": "bassa",
+      "on_screen_text": null,
+      "fact_refs": [
+        "F6"
+      ],
+      "assets": [],
+      "sfx": null,
+      "hold": false,
+      "start": null,
+      "end": null,
+      "words": [],
+      "audio": null
+    },
+    {
+      "id": "s15",
+      "template": "fix-snap",
+      "period": "future",
+      "narration": "So every column feels how hard you press, and remembers.",
+      "key_word": "press",
+      "visual": "Close view from above: under the curled body each pressed column carries a small gold point of light. Together the points draw the outline of the sleeper.",
+      "motion": "On 'press' the gold points light up under the body, and the amber glow travels up to the feet. Then the points sink into the columns and stay lit.",
+      "pace": "steady",
+      "importance": "media",
+      "on_screen_text": "PRESSURE SENSORS",
+      "fact_refs": [
+        "F8"
+      ],
+      "tech": {
+        "why": "the pump warms a place, not a person",
+        "name": "pressure sensors",
+        "how": "a sensor inside each column feels how hard you press, so the bed knows where you are",
+        "better": "the heat follows you, and the bed is ready before you lie down",
+        "word": "press",
+        "status": "imagined"
+      },
+      "assets": [],
+      "sfx": "ping",
+      "hold": false,
+      "start": null,
+      "end": null,
+      "words": [],
+      "audio": null
+    },
+    {
+      "id": "s16",
+      "template": "future-2050",
+      "period": "future",
+      "narration": "You get up. The shape stays.",
+      "key_word": "stays",
+      "visual": "The whole bed in the museum: graphite base on the floor, side window with gold rings, ivory columns. Empty. A clear imprint of a person sleeping on one side: head, shoulder, hip, bent knees. Blue air along the back, amber at the feet.",
+      "motion": "The sleeper stands and walks out of view. The columns begin to rise, then settle back into the imprint and hold.",
+      "pace": "slow",
+      "importance": "alta",
+      "on_screen_text": "2150 AD",
+      "fact_refs": [],
+      "assets": [],
+      "sfx": null,
+      "hold": true,
+      "start": null,
+      "end": null,
+      "words": [],
+      "audio": null
+    }
+  ],
+  "closing": {
+    "line": "No one is asleep in this bed. It is keeping your place.",
+    "visual": "The same frame as the opening: the empty bed, the breathing imprint, Otto behind it.",
+    "template": "end-loop",
+    "assets": [],
+    "start": null,
+    "end": null,
+    "words": [],
+    "audio": null,
+    "motion": "The imprint breathes as in the first frame. On 'place' one column beside the head lowers itself, like a hand making room.",
+    "pace": "slow",
+    "importance": "alta"
+  }
+}
