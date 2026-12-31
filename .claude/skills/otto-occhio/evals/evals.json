@@ -1,0 +1,49 @@
+{
+  "skill_name": "otto-occhio",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Giudica brand/objects/letto-2050.jpg come immagine della serie.",
+      "expected_output": "Approvata",
+      "files": [],
+      "assertions": [
+        "verdetto approvata",
+        "bellezza e coerenza almeno 4",
+        "nessun difetto inventato"
+      ]
+    },
+    {
+      "id": 2,
+      "prompt": "Giudica brand/otto-reference.png ribaltata a specchio e, a parte, con la chiave cancellata.",
+      "expected_output": "Due rifiuti con il difetto giusto",
+      "files": [],
+      "assertions": [
+        "si accorge che il lato meccanico è invertito",
+        "si accorge che manca la chiave",
+        "non chiede di rigenerare: indica l'originale"
+      ]
+    },
+    {
+      "id": 3,
+      "prompt": "Giudica la chiusura dell'episodio door.",
+      "expected_output": "Da rifare",
+      "files": [],
+      "assertions": [
+        "bellezza e coerenza al massimo 2",
+        "ogni nota dice dove, che cosa, perché, risultato",
+        "massimo 5 note"
+      ]
+    },
+    {
+      "id": 4,
+      "prompt": "Giudica una storia in cui ogni soluzione usa AI, sensori o app, ma che passa story_check.py.",
+      "expected_output": "Da rifare",
+      "files": [],
+      "assertions": [
+        "nota che i problemi non nascono dalla miglioria prima",
+        "nota che l'oggetto del 2050 esiste già oggi",
+        "dice che cosa tenere"
+      ]
+    }
+  ]
+}

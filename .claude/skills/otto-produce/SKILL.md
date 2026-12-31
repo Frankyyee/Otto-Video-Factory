@@ -28,8 +28,8 @@ Dalla cartella principale. `P` indica `python3 .claude/skills/otto-produce/scrip
    - `FATTO: …` vai al punto 6.
    **Lancia sempre `P` in primo piano e aspetta l'ultima riga** (tempo massimo del comando: 10 minuti; il montaggio ne richiede 2-4). In sottofondo il turno finisce prima del video e la produzione si interrompe a metà. Il lavoro è finito solo quando leggi `FATTO`: "il montaggio sta girando" non è una consegna.
 3. **Non fermarti a chiedere conferme** in modalità draft: è gratuita e tutto si può rifare. Fermati solo se serve una decisione che cambia il risultato o se il blocco resta dopo due tentativi.
-4. **Approvazioni:** storia e copione vanno avanti solo dopo `P approve <episodio> story|script --note "…"`. `P reject` li rimanda. Se il testo cambia dopo il sì, serve un nuovo giudizio. La lavagna `ledger/board.html` mostra tutto dal vivo.
-5. **Giudizio visivo:** quando richiesto, segui `references/controllo-visivo.md`. Guarda davvero le tavole e vota. Sotto 4 correggi solo la parte responsabile. Massimo due giri, poi si consegna dicendo che cosa resta debole.
+4. **Approvazioni:** storia e copione vanno avanti solo dopo `P approve <episodio> story|script --note "…"`. `P reject` li rimanda. Se il testo cambia dopo il sì, serve un nuovo giudizio. La lavagna `ledger/board.html` mostra tutto dal vivo. L'approvazione del copione richiede anche `production.md` (skill `otto-clip`).
+5. **Giudizio visivo:** quando richiesto, segui `references/controllo-visivo.md`. Guarda davvero le tavole e vota. Sotto 4 correggi solo la parte responsabile. Massimo due giri: se resta debole decide Francesco, non si consegna da solo.
 6. **Consegna:** mostra `final/video.mp4`, `final/cover.png`, `final/post.md`, i voti e i punti deboli. Non pubblicare: lo fa l'utente.
 
 ### Lotti

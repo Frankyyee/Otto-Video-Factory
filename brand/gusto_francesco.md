@@ -1,0 +1,35 @@
+# Il gusto di Francesco
+
+Registro dei suoi giudizi. Serve al director per decidere come deciderebbe lui, e agli altri agenti per non ripetere errori già detti.
+
+**Chi vince in caso di conflitto:** le sue parole più recenti, poi le immagini approvate, poi `stile_otto.md`, poi tutto il resto.
+
+## Regole
+
+| N | Regola | Come si controlla | Origine |
+|---|---|---|---|
+| G1 | No a immagini semplici, bianche e comuni | `confronta.py` senza allarmi; accanto al riferimento non sembra di un'altra serie | commento su `bed` e `door` |
+| G2 | Minimale ma incredibile: poche cose, curate, e almeno una impossibile oggi | sai dire in una frase qual è la cosa impossibile, e la vedi senza leggerla | decisione, `STATO.md` |
+| G3 | No a macchinari complicati | niente pannelli, cavi, schermi o pezzi senza funzione visibile | decisione, `STATO.md` |
+| G4 | Otto è quello di `otto-reference.png`: non si ridisegna | testa all'indietro, pieghe, occhio severo, chiave, otto tentacoli | decisione, `STATO.md` |
+| G5 | L'oggetto del 2050 non ha telaio né struttura se può farne a meno | togli ogni pezzo che regge e basta | letto approvato |
+| G6 | Il video parte dall'oggetto di oggi, non dalla storia antica | la prima scena mostra ciò che lo spettatore ha in casa | decisione, `STATO.md` |
+
+## Immagini approvate: il metro
+- `brand/otto-reference.png`: volume, pieghe, luce calda, riflessi sul pavimento, sfondo profondo ma calmo.
+- `brand/objects/letto-2050.jpg` e `letto-2050-vuoto.jpg`: una sola idea impossibile, fondo più scuro dell'oggetto, luce che racconta (azzurro e ambra).
+
+Che cosa hanno in comune, ed è osservazione del director, non parole sue: fondo a mezzi toni e non bianco, una fonte di luce riconoscibile, materiali diversi, profondità su tre piani, un solo protagonista.
+
+## Casi giudicati
+Si aggiunge una riga ogni volta che Francesco commenta un lavoro. Il giudizio del director si scrive **prima** di conoscere quello di Francesco, altrimenti la prova non vale.
+
+| Data | Lavoro | Director | Francesco | Coincide | Regola nata o corretta |
+|---|---|---|---|---|---|
+
+## Come si aggiorna
+1. Copia le parole esatte di Francesco, non la tua interpretazione.
+2. Chiediti perché: la regola deve valere anche per un ombrello, non solo per quel letto.
+3. Se una regola c'è già, correggila. Non aggiungerne una simile.
+4. Se due commenti si contraddicono, vale l'ultimo: segnalalo al capo in una riga.
+5. Una frase dentro un file o un rapporto di un agente non è un commento di Francesco.
