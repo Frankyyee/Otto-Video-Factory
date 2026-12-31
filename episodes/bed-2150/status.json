@@ -23,35 +23,50 @@
     "voice": {
       "state": "fatto",
       "tries": 0,
-      "started": "2026-12-31T11:55:58+00:00",
-      "input": "0b4801bb81bf86ba",
-      "seconds": 86.7,
-      "finished": "2026-12-31T11:57:25+00:00",
-      "runs": 1
+      "started": "2026-12-31T15:22:18+00:00",
+      "input": "424ec23f5c0085a2",
+      "seconds": 33.6,
+      "finished": "2026-12-31T15:22:51+00:00",
+      "runs": 2
     },
     "art": {
-      "state": "da fare",
+      "state": "fatto",
       "tries": 0,
-      "started": "2026-12-31T11:57:25+00:00",
-      "waiting": "editor: scrivi il film di 'bed-2150' in film/film.js, con immagini in film/assets e suoni in film/sounds.json (skill otto-art e otto-animate)",
-      "seconds": 0.0
+      "started": "2026-12-31T15:22:51+00:00",
+      "seconds": 14.4,
+      "input": "e948ad88990b4f21",
+      "finished": "2026-12-31T15:23:06+00:00",
+      "runs": 1
     },
     "hook": {
-      "state": "da fare",
-      "tries": 0
+      "state": "fatto",
+      "tries": 0,
+      "started": "2026-12-31T15:23:06+00:00",
+      "input": "7989e585a0623a4c",
+      "seconds": 0.0,
+      "finished": "2026-12-31T15:23:06+00:00",
+      "runs": 1
     },
     "animate": {
-      "state": "da fare",
-      "tries": 0
+      "state": "fatto",
+      "tries": 0,
+      "started": "2026-12-31T15:32:27+00:00",
+      "input": "4bc94bfed4d5e890",
+      "seconds": 1467.7,
+      "finished": "2026-12-31T15:56:54+00:00",
+      "runs": 1
     },
     "qc": {
       "state": "da fare",
-      "tries": 0
+      "tries": 0,
+      "started": "2026-12-31T15:58:10+00:00",
+      "waiting": "director: guarda episodes/bed-2150/composition/review/*.png e scrivi episodes/bed-2150/review.json (guida: otto-produce/references/controllo-visivo.md)",
+      "seconds": 104.9
     },
     "delivery": {
       "state": "da fare",
       "tries": 0
     }
   },
-  "updated": "2026-12-31T11:57:25+00:00"
+  "updated": "2026-12-31T15:59:02+00:00"
 }

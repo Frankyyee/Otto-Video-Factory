@@ -1,0 +1,38 @@
+{
+  "giro": 1,
+  "fase": "prova",
+  "racconto_muto": "In un museo caldo un polpo guarda un letto vuoto dove l'impronta di una persona si gira da sola. Una donna dorme male: vuoto sotto la vita, cuscino, schiuma che sale col calore e poi la fa affondare, colonnine a motore che tremano, tubi di gel stretti da anelli d'oro. Poi la schiena scotta, un circuito porta il calore ai piedi, la coperta cade, un braccio resta grigio, gli anelli si accendono. Qui mi perdo: un muro di colonnine copre la donna, passa una macchia scura e il letto e' di nuovo vuoto. Che il letto l'abbia girata e le abbia liberato il braccio lo so solo dalla voce.",
+  "fotogrammi": [
+    "0,1 s: l'impronta si legge subito come una persona su un fianco, il museo e' quello approvato",
+    "14 s: la schiuma arancione sale nel vuoto dove arriva il calore, si capisce senza voce",
+    "34,6 s: due anelli stretti e colonne alte, il terzo ancora largo e basso: spiegazione chiarissima",
+    "48,2 s: il circuito arancione e azzurro si legge; il cartello HEAT PUMP copre il collo e l'attacco della catena di Otto",
+    "56,2 s: il corpo e' scaldato dall'alba e solo il braccio resta grigio",
+    "62,75 s: il braccio e' sbiadito e semitrasparente, dietro si vede una ventosa; la donna e' ancora nella posizione di prima",
+    "64,4 s: l'ombra e' un fungo scuro sopra l'impronta, spezzata tra letto e pavimento",
+    "68,4 s: l'impronta torna alla posa dell'inizio"
+  ],
+  "voti": {
+    "apertura": {"voto": 4, "perche": "Al primo fotogramma si riconosce una persona scavata nel letto vuoto e gia' a 1 s l'impronta si gira. Non 5: sabbia su sabbia, il letto stacca meno di Otto, che attira l'occhio per primo."},
+    "chiarezza della catena": {"voto": 3, "perche": "Schiuma (11-15 s), anelli e gel (33-36 s) e calore (46-49 s) si capiscono muti. Non si capisce l'ultima novita': a 60,5-63 s la donna non si gira e il braccio diventa trasparente invece di riprendere colore."},
+    "tensione": {"voto": 3, "perche": "Buoni i motori in primo piano (27 s) e il braccio grigio (56 s). Ma da 40 a 63 s, per sei scene, si vede quasi sempre lo stesso letto di lato con Otto fermo dietro nella stessa posa: i colpi si assomigliano."},
+    "bellezza": {"voto": 4, "perche": "A 34,6 e 56,2 s regge accanto a otto-reference.png: volume, luce calda, materiali diversi. Non 5 per la macchia d'ombra a 64 s e il muro di colonnine a 63 s."},
+    "coerenza di stile": {"voto": 4, "perche": "Otto e il museo sono quelli approvati, contorni uguali su letto, coperta e gel. Difetto da cercare: la donna ha tratti piu' morbidi e sbavature chiare sul bordo del corpo."},
+    "sincronizzazione": {"voto": 4, "perche": "Misurata su tempi e fotogrammi, non ascoltata. Cuscino, 'fills', 'tightens', 'thin', 'blanket' e 'numb' cadono sulla parola. In s15 'rolls' non ha un giro visibile."}
+  },
+  "non_toccare": [
+    "hook, s07 e closing: impronta e giro",
+    "s01-s06, compreso il passaggio al museo",
+    "s08 da 'Electricity' in poi e s09",
+    "s11: circuito e colore dei piedi",
+    "s13: la camera che si avvicina al braccio resta. Il corpo e' fermo, e l'avvicinamento rende leggibile il braccio",
+    "s14: ordine degli anelli"
+  ],
+  "da_correggere": [
+    "s15, 60,4-63,8 s. Che cosa non va: gli anelli si accendono, ma la donna resta com'era; il braccio diventa pallido e semitrasparente (si vede una ventosa di Otto attraverso) e subito un muro alto di colonnine la copre. Perche' conta: e' l'ultima novita' e senza questo il finale non ha causa. Risultato da ottenere: a video muto si vede il letto che la spinge e la inclina in modo evidente gia' da 'rolls', e il braccio che torna opaco e di colore caldo come il resto del corpo, visibile almeno 0,7 secondi prima di essere coperto. La cresta puo' essere piu' bassa, tardiva o sparire.",
+    "s16, 63,8-65 s. Che cosa non va: l'ombra e' una macchia a fungo senza testa ne' gambe riconoscibili, spezzata tra letto e pavimento, e sporca l'impronta. Perche' conta: deve dire 'la persona si e' alzata e se ne va', e copre l'immagine piu' forte del film. Risultato: a 200 pixel si riconosce una persona in piedi che esce, e l'impronta resta leggibile. Una strada: ombra intera sul solo pavimento accanto al letto.",
+    "s08, 32-32,6 s. Che cosa non va: anelli e cappucci restano sospesi, aste e motori spuntano sotto la mensola. Perche' conta: Francesco non vuole oggetti sospesi senza motivo, ed e' il momento in cui nasce la tecnologia chiave. Risultato: in ogni fotogramma ogni pezzo poggia su un altro e nulla attraversa la mensola.",
+    "s10-s12 e s14, 40-52 e 57-60 s. Che cosa non va: quasi sempre letto di lato con Otto intero dietro, nella stessa posa. Perche' conta: e' il tratto dove si rischia di cambiare video, e il copione chiedeva s12 dal pavimento. Risultato: almeno due inquadrature chiaramente diverse in questo tratto, con s12 vista dal basso e la coperta che cade verso di noi. s14 puo' stringere sugli anelli dopo il giro.",
+    "s11 e s15, cartelli HEAT PUMP e 2150 AD. Che cosa non va: coprono il collo e il tentacolo alzato di Otto. Perche' conta: Otto e' il segno della serie e il cartello sembra incollato sopra. Risultato: cartello leggibile che non copre ne' il viso ne' il tentacolo, dentro la zona sicura."
+  ]
+}
