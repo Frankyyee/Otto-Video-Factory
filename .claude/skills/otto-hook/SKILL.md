@@ -1,15 +1,15 @@
 ---
 name: otto-hook
-description: "Crea l'apertura di 5 secondi di un episodio di Otto: oggetto del 2050, chiave che si accende, ingresso nell'oggetto e ritorno indietro nel tempo. Da usare per generare o rifare l'inizio di un video."
+description: "Crea l'apertura di 5 secondi di un episodio di Otto: oggetto del 2150, chiave che si accende, ingresso nell'oggetto e ritorno indietro nel tempo. Da usare per generare o rifare l'inizio di un video."
 ---
 
 # otto-hook
 
-Costruisce i primi 5 secondi: l'oggetto del 2050 già in movimento, la chiave che si accende, Otto che si comprime ed entra. L'ultimo fotogramma è identico al primo della scena seguente.
+Costruisce i primi 5 secondi: l'oggetto del 2150 già in movimento, la chiave che si accende, Otto che si comprime ed entra. L'ultimo fotogramma è identico al primo della scena seguente.
 
 ## Quando usarla
 - Serve l'apertura di un episodio, o va rifatta con un'altra inquadratura.
-- È cambiato l'oggetto del 2050 o la prima scena.
+- È cambiato l'oggetto del 2150 o la prima scena.
 
 **Non usarla** per cambiare la frase (`otto-director`), il disegno dell'oggetto (`otto-art`) o altre scene (`otto-animate`).
 

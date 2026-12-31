@@ -16,7 +16,7 @@ def _two(n):
 
 
 def year_words(m):
-    """2050 -> twenty fifty. Senza, la voce può leggere 'two thousand and fifty', più lungo e piatto."""
+    """2150 -> twenty one fifty. Senza, la voce può leggere 'two thousand one hundred and fifty', più lungo e piatto."""
     n = int(m.group(0))
     hi, lo = divmod(n, 100)
     if lo == 0:
@@ -27,7 +27,7 @@ def year_words(m):
 
 
 def spoken(text):
-    return re.sub(r"\b(1[1-9]|20)\d\d\b", year_words, text)
+    return re.sub(r"\b(1[1-9]|2[01])\d\d\b", year_words, text)
 
 
 def tokens(words):

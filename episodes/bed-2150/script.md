@@ -1,6 +1,6 @@
-# Script: bed 2050
+# Script: bed 2150
 
-## 2050 object
+## 2150 object
 Vedi `story.md`.
 
 ## Chain
@@ -21,5 +21,5 @@ Vedi `story.md`.
 Versione finale in `scenes.json`. Passaggio al futuro dichiarato in s06: "This much exists. From here, only I remember."
 
 ## Post
-Description: Your bed is one flat shape for every body. Fix one flaw at a time, and by 2050 it no longer needs a blanket.
+Description: Your bed is one flat shape for every body. Fix one flaw at a time, and by 2150 it no longer needs a blanket.
 Hashtags: #design #future #sleep #invention #storytelling

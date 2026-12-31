@@ -5,7 +5,7 @@ Legge la sezione '## Chain', una riga per anello:
   1. [past] cold ground -> raise it on legs -> hard wood (s01-s04)
 Il problema che apre un anello deve riprendere almeno una parola del problema che chiude il precedente:
 se non succede, l'anello si può togliere senza rompere la storia, quindi va tolto o riscritto.
-Controlla anche che l'oggetto del 2050 non usi lo stesso principio degli ultimi tre episodi consegnati.
+Controlla anche che l'oggetto del 2150 non usi lo stesso principio degli ultimi tre episodi consegnati.
 """
 import argparse
 import re
@@ -18,7 +18,7 @@ import ottolib as o
 LINK = re.compile(r"^\s*\d+\.\s*\[(past|present|future)\]\s*(.+?)\s*(?:->|→)\s*(.+?)\s*(?:->|→)\s*(.+?)\s*\((s\d\d(?:\s*-\s*s\d\d)?)\)\s*$")
 STOP = set("the a an of to in on is are and your you it its that with no not by for from at too still again".split())
 
-GENERIC = {"object", "future", "living", "smart", "new", "last", "without", "has", "wa", "2050"}
+GENERIC = {"object", "future", "living", "smart", "new", "last", "without", "has", "wa", "2050", "2150"}
 
 
 def keys(t):
@@ -85,7 +85,7 @@ def run():
     for name, old in o.history(a.episode)[:3]:
         same = mine & (keys(old["future_object"]["name"] or "") - GENERIC)
         if same:
-            bad.append(f"oggetto del 2050 simile a '{name}': \"{old['future_object']['name']}\" e \"{sc['future_object']['name']}\" hanno in comune '{', '.join(sorted(same))}'. Cambia il principio, non solo il nome")
+            bad.append(f"oggetto del 2150 simile a '{name}': \"{old['future_object']['name']}\" e \"{sc['future_object']['name']}\" hanno in comune '{', '.join(sorted(same))}'. Cambia il principio, non solo il nome")
     if bad:
         print(f"CATENA DA SISTEMARE: {len(bad)} problemi", file=sys.stderr)
         for b in bad:

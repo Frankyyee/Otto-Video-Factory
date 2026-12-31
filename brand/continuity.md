@@ -2,7 +2,7 @@
 
 Una riga per episodio. Serve a non contraddirsi e a non ripetersi.
 
-| Episodio | Oggetto del 2050 | Meccanismo dell'apertura | Come si passa al futuro | Dettaglio di Otto o del museo | Ultima frase |
+| Episodio | Oggetto del 2150 | Meccanismo dell'apertura | Come si passa al futuro | Dettaglio di Otto o del museo | Ultima frase |
 |---|---|---|---|---|---|
 | bed | The bed of air | Assenza | This is where your story ends, and mine begins. | inquadratura balcony | It never let go of you. |
 | door | The door with a moving floor | Contraddizione | I know the next. | inquadratura awakening | Today, it still knows you. |

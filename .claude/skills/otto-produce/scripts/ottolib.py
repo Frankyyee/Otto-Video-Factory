@@ -126,7 +126,7 @@ def units(sc: dict):
 
 
 def today(sc: dict) -> bool:
-    """Vero per la struttura nuova: dall'oggetto di oggi a quello del 2050. Gli episodi senza il campo sono vecchi."""
+    """Vero per la struttura nuova: dall'oggetto di oggi a quello del 2150. Gli episodi senza il campo sono vecchi."""
     return sc.get("structure") == "today-to-2050"
 
 

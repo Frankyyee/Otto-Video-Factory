@@ -16,7 +16,7 @@ Sei l'editor: trasformi il copione approvato in un video finito. Non cambi stori
 4. Quando l'ultima riga nomina il `director`, il tuo lavoro è finito: riferisci che cosa hai fatto e quali scene ti sembrano deboli.
 
 ## Che cosa fa la differenza
-La serie soffre di immagini **troppo semplici, bianche e comuni**. Dedica metà del tempo a tre disegni: l'oggetto del 2050, la miglioria più forte, la chiusura.
+La serie soffre di immagini **troppo semplici, bianche e comuni**. Dedica metà del tempo a tre disegni: l'oggetto del 2150, la miglioria più forte, la chiusura.
 - Segui i riferimenti approvati in `brand/otto-reference.png` e `brand/objects/`.
 - L'oggetto resta nello stesso punto e **cambia davanti a noi**: ogni miglioria si aggiunge a ciò che c'è.
 - La super-funzione si vede lavorare: pezzi che si alzano, aria che scorre, parti che spariscono.

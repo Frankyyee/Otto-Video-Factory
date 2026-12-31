@@ -1,11 +1,11 @@
 {
-  "id": "bed-2050",
+  "id": "bed-2150",
   "structure": "today-to-2050",
   "title": "Your bed was never made for you",
   "mode": "draft",
   "future_object": {
     "name": "The bed of a thousand columns",
-    "description": "A floating wave of separate pearly capsule columns, attached to nothing, above a ring of light. Each hovers at its own height and copies the sleeper's spine. Ice blue at the head, warm amber at the feet. No frame, no mattress, no pillow, no blanket. Reference: brand/objects/letto-2050.jpg",
+    "description": "A floating wave of separate pearly capsule columns, attached to nothing, above a ring of light. Each hovers at its own height and copies the sleeper's spine. Ice blue at the head, warm amber at the feet. No frame, no mattress, no pillow, no blanket. Reference: brand/objects/letto-2150.jpg",
     "strange_details": [
       {
         "detail": "no mattress, only columns that copy the spine",
@@ -26,7 +26,7 @@
   },
   "hook": {
     "line": "No blanket. No mattress. And it knows your bones.",
-    "visual": "The bed of 2050 floats above its ring of light. The wave of columns is already moving under a sleeping body. Otto watches from behind.",
+    "visual": "The bed of 2150 floats above its ring of light. The wave of columns is already moving under a sleeping body. Otto watches from behind.",
     "variant": "auto",
     "clip": null,
     "start": null,
@@ -136,7 +136,7 @@
       "period": "present",
       "narration": "This much exists. From here, only I remember.",
       "key_word": "remember",
-      "visual": "The bed of columns stays perfectly still. The bedroom around it dissolves into the bright museum of 2050. Otto's eye glows for an instant in the distance.",
+      "visual": "The bed of columns stays perfectly still. The bedroom around it dissolves into the bright museum of 2150. Otto's eye glows for an instant in the distance.",
       "on_screen_text": null,
       "fact_refs": [],
       "assets": [],
@@ -274,7 +274,7 @@
     }
   ],
   "closing": {
-    "line": "All your life, you shaped yourself to the bed. In 2050, it shapes itself to you. It never forgets a bone.",
+    "line": "All your life, you shaped yourself to the bed. In 2150, it shapes itself to you. It never forgets a bone.",
     "visual": "Back in the museum. The sleeper is gone, but the columns still hold the exact shape of the body.",
     "template": "end-loop",
     "assets": [],

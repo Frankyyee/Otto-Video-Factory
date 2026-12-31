@@ -1,6 +1,6 @@
 # Otto Video Factory
 
-Catena di agenti che produce video verticali in inglese di 60-75 secondi: un oggetto di oggi migliora, difetto dopo difetto, fino al 2050. Custode della serie: Otto, polpo cyborg.
+Catena di agenti che produce video verticali in inglese di 60-75 secondi: un oggetto di oggi migliora, difetto dopo difetto, fino al 2150. Custode della serie: Otto, polpo cyborg.
 
 Parla con Francesco in **italiano semplice**. Non è uno sviluppatore: niente gergo, un passo alla volta. Testi e voce dei video sono in inglese.
 

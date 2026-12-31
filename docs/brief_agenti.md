@@ -9,15 +9,16 @@ Per Claude Code, dentro il repository `Otto-Video-Factory`. Ogni chat lavora su 
 ## Dove siamo (29 dicembre 2026)
 
 - Serie *The Museum of Ordinary Things*: video verticali in inglese di 60-75 secondi, cartone 2D di qualità. Custode: Otto, polpo cyborg serio e mistico.
-- Ogni video parte dall'**oggetto di oggi**, ne mostra i difetti e lo migliora pezzo per pezzo fino al 2050. Ogni soluzione crea il problema dopo.
-- Esistono sei agenti in `.claude/agents/`, le skill `otto-*`, due video vecchi (`bed`, `door`) e la storia con copione di `bed-2050`. Gli agenti non hanno ancora mai lavorato insieme.
+- Ogni video parte dall'**oggetto di oggi**, ne mostra i difetti e lo migliora pezzo per pezzo fino al 2150. Ogni soluzione crea il problema dopo.
+- Esistono sei agenti in `.claude/agents/`, le skill `otto-*`, due video vecchi (`bed`, `door`) e la storia con copione di `bed-2150`. Gli agenti non hanno ancora mai lavorato insieme.
 - Il difetto più grande finora: immagini troppo semplici, bianche e comuni.
 
 ## Decisioni di Francesco
 
 - **Otto:** l'aspetto è quello di `brand/otto-reference.png`. Non cambiarlo.
-- **Letto del 2050:** onda di colonnine che fluttuano, senza arco, base né struttura. Copiano la schiena, azzurre e fresche alla testa, ambra e calde ai piedi. Niente coperta. Riferimenti in `brand/objects/`.
-- **Stile degli oggetti:** minimale ma incredibile. No a bianco e comune, no a macchinari complicati.
+- **Letto del 2150:** onda di colonnine che fluttuano, senza arco, base né struttura. Copiano la schiena, azzurre e fresche alla testa, ambra e calde ai piedi. Niente coperta. Riferimenti in `brand/objects/`.
+- **Anno finale:** 2150.
+- **Stile degli oggetti:** futuristico come il letto, minimale ma incredibile. Ogni forma ha un perché nella storia. Sospesi solo se la storia lo spiega. No a bianco e comune, no a macchinari complicati.
 - **Il video finale userà clip generate** con Higgsfield o Kling, più animazione e montaggio fatti in casa.
 - Nessuna spesa e nessuna pubblicazione senza il suo sì.
 
@@ -45,22 +46,20 @@ Istruzioni brevi e concrete: ogni regola si deve poter verificare. Parla con Fra
 
 # PARTE 2. Un agente per volta
 
-## STORY-WRITER
+## STORY-WRITER (rifatto il 29 dicembre 2026)
 
-**Che cosa fa:** inventa la storia. Consegna `story.md` e `facts.md`.
+**Che cosa fa:** riceve un oggetto dal director e inventa la storia. Consegna `story.md` e `facts.md`, che dopo l'ok del director passano allo script-writer. Il metodo è nella skill `otto-story`.
 
 **Come deve essere:** un inventore curioso che nota i difetti che nessuno vede più.
-- Parte da fastidi provati da tutti, non da dati tecnici.
-- Per ogni episodio propone **tre idee diverse** a Francesco, in due righe ciascuna, prima di svilupparne una.
-- La sua migliore qualità: la soluzione stessa crea il problema dopo.
-- L'oggetto finale ha una sola idea impossibile, che si capisce in un secondo.
+- Parte dai piccoli gesti che facciamo per rimediare a un difetto, non da dati tecnici.
+- Confronta da solo tre versioni dell'oggetto finale e ne sviluppa una. Non propone idee a Francesco: passa dal director.
+- La soluzione stessa crea il problema dopo. Un passo cambia un solo pezzo.
+- Tiene una domanda aperta fino alla fine e risponde all'obiezione più ovvia.
 - Separa ciò che esiste da ciò che è immaginato, con due fonti per fatto.
 
-**Errori da evitare:** migliorie scollegate, elenchi di funzioni, "smart" e "AI" come spiegazione, oggetti che sembrano solo mobili eleganti.
+**Errori da evitare:** migliorie scollegate, elenchi di funzioni, "smart" e "AI" come spiegazione, mobili eleganti. Non scrive il copione, non decide le clip, non monta.
 
-**Prova:** tre idee ciascuno per `shoe`, `umbrella`, `toilet`. Francesco sceglie una e l'agente la sviluppa.
-
-**Finito quando:** Francesco dice "questo lo guarderei" per almeno un'idea su tre in ogni argomento, e `story_check.py` passa.
+**Finito quando:** Francesco dice "questo lo guarderei" e `story_check.py` passa.
 
 ## SCRIPT-WRITER
 
@@ -74,7 +73,7 @@ Istruzioni brevi e concrete: ogni regola si deve poter verificare. Parla con Fra
 
 **Errori da evitare:** tono da documentario, "but" ripetuto senza tensione, aperture simili tra episodi, chiusure morali.
 
-**Prova:** cinque aperture per `bed-2050` e per la storia scelta con lo story-writer. Poi un copione completo.
+**Prova:** cinque aperture per `bed-2150` e per la storia scelta con lo story-writer. Poi un copione completo.
 
 **Finito quando:** letto ad alta voce sta in 60-75 secondi, i controlli passano e Francesco non vuole saltare nessuna frase.
 
@@ -111,7 +110,7 @@ Istruzioni brevi e concrete: ogni regola si deve poter verificare. Parla con Fra
 
 **Errori da evitare:** forme da icona, scene vuote, tentacoli in più o fusi, stacchi in cui cambia lo stile, ripetere da solo una generazione a pagamento fallita.
 
-**Prova 1, gratuita:** produci `bed-2050` fino al video.
+**Prova 1, gratuita:** produci `bed-2150` fino al video.
 **Prova 2, a pagamento, solo dopo il sì:** una clip da 5 secondi con Otto e una con il letto, montate con una scena fatta in casa.
 
 **Finito quando:** Francesco non distingue a prima vista le scene generate da quelle fatte in casa, e il controllo qualità passa.
@@ -128,7 +127,7 @@ Istruzioni brevi e concrete: ogni regola si deve poter verificare. Parla con Fra
 
 **Prima di iniziare:** Francesco deve aprire i profili e scegliere lo strumento per pubblicare. Fino ad allora prepara soltanto i testi.
 
-**Prova:** testi per `bed-2050` su TikTok, Instagram e YouTube Shorts.
+**Prova:** testi per `bed-2150` su TikTok, Instagram e YouTube Shorts.
 
 **Finito quando:** Francesco pubblicherebbe quei testi senza modificarli.
 

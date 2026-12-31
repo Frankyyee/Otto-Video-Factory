@@ -69,7 +69,7 @@ Concentralo in tre punti. Tutto il resto resta calmo.
 
 ## 5. Il museo
 
-**Il concetto, regola principale.** Il museo espone **oggetti di uso comune del 2050**, non oggetti del passato. Ogni video mostra un oggetto del futuro e spiega come ci si è arrivati, partendo dalla sua prima versione. Gli oggetti antichi e di oggi si vedono solo **durante il racconto**, mai nelle teche.
+**Il concetto, regola principale.** Il museo espone **oggetti di uso comune del 2150**, non oggetti del passato. Ogni video mostra un oggetto del futuro e spiega come ci si è arrivati, partendo dalla sua prima versione. Gli oggetti antichi e di oggi si vedono solo **durante il racconto**, mai nelle teche.
 
 Immenso, bianco, tranquillo e pulito. Deve sembrare un luogo dove si respira bene.
 
@@ -86,11 +86,19 @@ Immenso, bianco, tranquillo e pulito. Deve sembrare un luogo dove si respira ben
 3. *Lontano:* museo con linee sottili o assenti e colori più chiari
 
 **Gli oggetti nelle teche**
-**La regola dell'oggetto del 2050: reinventato, non ridisegnato.** Non basta la forma moderna di un oggetto di oggi. È lo stesso bisogno risolto da un'ingegneria così avanzata che alcune parti di oggi non servono più.
+**La regola dell'oggetto del 2150: reinventato, non ridisegnato.** Non basta la forma moderna di un oggetto di oggi. È lo stesso bisogno risolto da un'ingegneria così avanzata che alcune parti di oggi non servono più.
 1. **Funzione intatta:** si capisce in un secondo a cosa serve.
 2. **Una parte sparita:** qualcosa che oggi sembra indispensabile non c'è più.
 3. **Una super-funzione visibile:** ciò che l'ha sostituita si vede lavorare, senza schermi né scritte.
-4. **Un perché:** la super-funzione risolve un problema reale di oggi.
+4. **Un perché per ogni forma:** ogni parte che si vede è lì a causa di un difetto risolto. Guardando l'oggetto si deve poter ricostruire come ci è arrivato. Ciò che è solo decorazione si toglie.
+5. **Appoggiato, se non c'è un motivo:** l'oggetto sta su qualcosa, come le cose vere. Sospeso solo quando un passo della storia lo richiede e lo spiega.
+
+**Il riferimento per tutti gli oggetti è l'immagine del letto,** `brand/objects/letto-2150.jpg`. Che cosa prendere da lì, senza copiare le colonnine:
+- pochi elementi semplici, uno dei quali si ripete e si adatta al corpo o al gesto;
+- materiale perlato e traslucido con la luce *dentro*, non sopra;
+- un filo d'oro sottile dove una parte lavora;
+- colore che informa: azzurro per il fresco o l'acqua, ambra per il caldo o l'energia;
+- niente schermi, pulsanti, viti, cavi. Si capisce che è tecnologia, non un oggetto naturale o artigianale.
 
 | Oggetto | Cosa è sparito | Cosa lo sostituisce, e si vede |
 |---|---|---|
@@ -110,7 +118,7 @@ Sono esempi: ogni episodio inventa il suo oggetto con la stessa regola.
 
 Stesso cartone, ma più semplice e grafico: è la parte che spiega.
 - Fondo avorio, pochi pezzi grandi, contorni puliti.
-- L'oggetto si trasforma davanti a noi, sempre nella stessa posizione: prima versione, oggi, 2050.
+- L'oggetto si trasforma davanti a noi, sempre nella stessa posizione: prima versione, oggi, 2150.
 - Passato in toni caldi e materiali naturali, presente neutro, futuro chiaro e luminoso.
 - Un solo problema o una sola soluzione per scena.
 - Blu per acqua e indizi, rame per l'elemento attivo, oro per la soluzione.
@@ -161,7 +169,7 @@ Stesso cartone, ma più semplice e grafico: è la parte che spiega.
 
 ### Immagine principale
 
-> Premium modern 2D animated series for adults, clean confident dark-brown outlines, thicker on the silhouette, simple strong shapes, smooth cel shading with one highlight and two soft shadow tones, calm cinematic lighting, polished. OTTO, exactly as in the reference image: a wise, stern, mystical cyborg octopus guardian, 2.5 metres tall, unmistakably an octopus, three-quarter view. Large bulbous head sweeping back; copper-orange skin with big irregular lighter patches; the right side of the image is dark graphite ceramic with thin gold edges running from head to base. Living eye golden with a horizontal slit pupil under a heavy severe lid, alert and piercing, not sleepy; mechanical eye a dark lens with a ring of white light. A short anatomical octopus siphon on the side of the head with a faint wisp of vapour. No mouth. Wide soft body, skin falling in folds, webbing between the tentacles at the base. Exactly eight tentacles, one raised like an arm, seven on the floor, three mechanical and five of skin, neat large pale suckers. A gold key pendant with a glowing crystal hangs on a chain fixed by two gold studs. Setting: vast, bright, clean, airy futuristic museum in ivory and pale sage, tall smooth arches, round glass skylight, polished floor with simple reflections, at most three floating glass cubes, each holding an everyday object redesigned for 2050: recognisable function, completely reinvented by extraordinary engineering, white ceramic and glass with fine gold joints, one familiar part gone and a visible super-function in its place (a kettle that is only a handle and spout around an open ring with a sphere of boiling water suspended inside; a chair that is one thin ribbon balanced on a point, its seat and back made of fine slats following the spine; a mug with only a handle and a rim, the hot drink standing in shape by itself); no antique or present-day objects, lots of empty space, background lighter and softer than the character. Serious, silent, magnetic. Vertical 9:16.
+> Premium modern 2D animated series for adults, clean confident dark-brown outlines, thicker on the silhouette, simple strong shapes, smooth cel shading with one highlight and two soft shadow tones, calm cinematic lighting, polished. OTTO, exactly as in the reference image: a wise, stern, mystical cyborg octopus guardian, 2.5 metres tall, unmistakably an octopus, three-quarter view. Large bulbous head sweeping back; copper-orange skin with big irregular lighter patches; the right side of the image is dark graphite ceramic with thin gold edges running from head to base. Living eye golden with a horizontal slit pupil under a heavy severe lid, alert and piercing, not sleepy; mechanical eye a dark lens with a ring of white light. A short anatomical octopus siphon on the side of the head with a faint wisp of vapour. No mouth. Wide soft body, skin falling in folds, webbing between the tentacles at the base. Exactly eight tentacles, one raised like an arm, seven on the floor, three mechanical and five of skin, neat large pale suckers. A gold key pendant with a glowing crystal hangs on a chain fixed by two gold studs. Setting: vast, bright, clean, airy futuristic museum in ivory and pale sage, tall smooth arches, round glass skylight, polished floor with simple reflections, at most three floating glass cubes, each holding an everyday object redesigned for 2150: recognisable function, completely reinvented by extraordinary engineering, white ceramic and glass with fine gold joints, one familiar part gone and a visible super-function in its place (a kettle that is only a handle and spout around an open ring with a sphere of boiling water suspended inside; a chair that is one thin ribbon balanced on a point, its seat and back made of fine slats following the spine; a mug with only a handle and a rim, the hot drink standing in shape by itself); no antique or present-day objects, lots of empty space, background lighter and softer than the character. Serious, silent, magnetic. Vertical 9:16.
 
 ### Da evitare, da aggiungere in fondo
 
@@ -203,5 +211,5 @@ Le immagini precedenti fatte con ElevenLabs non vanno più usate.
 - [ ] Chiave e anello di luce si vedono anche in piccolo
 - [ ] Il museo è chiaro, vuoto e profondo
 - [ ] Il dettaglio è concentrato su occhi, chiave e parti meccaniche in primo piano
-- [ ] Nelle teche ci sono solo oggetti del 2050
+- [ ] Nelle teche ci sono solo oggetti del 2150
 - [ ] I colori sono quelli della tabella

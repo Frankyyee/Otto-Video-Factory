@@ -93,10 +93,10 @@ def plan(ep, sc):
 
 
 def closing_key(c):
-    """Il momento in cui la chiave pulsa: l'inizio dell'ultima frase che nomina il 2050, o metà del testo."""
+    """Il momento in cui la chiave pulsa: l'inizio dell'ultima frase che nomina l'anno finale (2150, o 2050 nei vecchi episodi), o metà del testo."""
     W = c["words"]
     for w in W:
-        if "2050" in w["text"]:
+        if re.search("2[01]50", w["text"]):
             return round(w["start"] - c["start"] + LAG, 3)
     return round(W[len(W) // 2]["start"] - c["start"], 3)
 
