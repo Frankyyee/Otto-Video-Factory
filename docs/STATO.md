@@ -13,7 +13,7 @@ Aggiornato: 31 dicembre 2026
 - **I sì di Francesco stanno in un solo registro**, `approvals.json` di ogni episodio, e sono un blocco vero: senza, `spend.py guard` ferma le spese e `social.py begin` ferma gli invii. Se il video cambia, il sì decade.
 - Passaggi tra gli agenti allineati, con una prova automatica: `.claude/skills/otto-capo/scripts/prova_passaggi.py`.
 - `bed-2050`: video di prova gratuito fatto con il nuovo editor. Aspetta i commenti di Francesco. La sua storia è superata da `bed-2150`.
-- `bed-2150`: storia corretta e copione riscritto (31 dicembre 2026). Un letto vuoto che si gira da solo: ripete come ti sei mosso la notte prima. Scelto da Francesco il 31 dicembre 2026 rispetto a "il letto che ti aspetta" (`_archivio/bed-2150-letto-che-aspetta/`). Aggiunte due battute. Passa tutti i controlli di testo. Manca il giudizio del director, con `production.md`.
+- `bed-2150`: storia corretta e copione riscritto (31 dicembre 2026). Un letto vuoto che si gira da solo: ripete come ti sei mosso la notte prima. Scelto da Francesco il 31 dicembre 2026 rispetto a "il letto che ti aspetta" (`_archivio/bed-2150-letto-che-aspetta/`). Corretto con le note del director: il letto impara mentre ti giri ancora, poi ripete. Passa tutti i controlli di testo. Manca il giudizio del director, con `production.md`.
 - `bed` e `door`: prove vecchie, che partivano dalla storia antica.
 - Immagine approvata: Otto senza oggetti sullo sfondo. Letto del 2150 (`brand/objects/letto-2150.jpg`): proposta, da confermare.
 

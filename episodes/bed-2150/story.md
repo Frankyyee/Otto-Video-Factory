@@ -1,13 +1,13 @@
 # Story: bed 2150
 
 ## Idea
-Un letto vuoto che si gira nel sonno. Mille colonnine silenziose hanno imparato i tuoi movimenti e li ripetono, anche quando ti sei alzato.
+Un letto vuoto che si gira nel sonno. Mille colonnine silenziose hanno imparato i tuoi movimenti quando ti giravi ancora, e li ripetono anche se ti sei alzato.
 
 ## Curiosity
 - **Belief:** nel letto ti muovi tu, il letto sta fermo.
 - **Question:** il letto è vuoto: chi si sta girando?
 - **Clue:** l'impronta di una persona sul fianco che, nei primi secondi, si gira dall'altra parte da sola.
-- **Answer:** sei tu: il letto ripete come ti sei girato la notte prima.
+- **Answer:** sei tu, la notte scorsa. Il letto ha imparato i tuoi giri quando li facevi da solo; la notte scorsa te li ha fatti rifare, e ora li ripete senza di te.
 - **Turn:** all'inizio infili una mano sotto il fianco per aiutare il letto. Alla fine è il letto che si muove al posto tuo.
 - **Objection:** "e se siamo in due?" Ogni colonnina si muove da sola: due corpi lasciano due impronte, e se ne gira una sola.
 
@@ -46,18 +46,18 @@ Un letto vuoto che si gira nel sonno. Mille colonnine silenziose hanno imparato 
    - Why: something must lift the parts of you that sink too deep
    - Technology: linear actuators, small motors that push a rod straight up. Each one stops when it meets your body
    - Better: every part of you is held at its own height
-3. [future] motors hum all night and wake you -> artificial muscles lift every column -> silent columns follow you all night, leave no gap and hold your heat
+3. [future] motors hum all night and wake you -> artificial muscles lift every column -> silent columns follow every turn you make, leave no gap and hold your heat
    - Why: motors can only move before you fall asleep, because the noise wakes you
-   - Technology: artificial muscle, a soft gel inside a gold ring. Electricity tightens the ring, and the gel can only grow taller
-   - Better: the bed can follow you all night without a sound
+   - Technology: artificial muscle, a soft gel inside a gold ring. Electricity tightens the ring, and the gel can only grow taller. The same ring feels how tall its gel stands, so each column follows you when you turn, and the bed keeps every height
+   - Better: the bed follows you all night without a sound. You still turn by yourself, and each turn teaches it how you move
 4. [future] your heat has no gap to escape through -> a heat pump carries it to your feet and replaces the blanket -> nothing bothers you, so you stop turning over
    - Why: your back burns while your feet stay cold
    - Technology: heat pump, the same idea as a fridge. A liquid takes warmth from your back and releases it in a plate at your feet
    - Better: cool back, warm feet, no blanket to fight with
-5. [future] you stop turning over and your arm goes numb -> the gold rings feel and repeat your own turns -> you get up and the bed keeps turning
+5. [future] you stop turning over and your arm goes numb -> the gold rings replay the turns they learned while you still moved -> you get up and the bed keeps turning
    - Why: a body pressed on one side for hours stops its own blood
-   - Technology: a muscle that feels itself. The ring that squeezes the gel also measures how tall it stands, so the bed can replay every height
-   - Better: a slow wave turns you over, and you never wake
+   - Technology: a muscle that remembers. On the nights you still turned, each ring felt how tall its gel stood. Now electricity tightens the rings in that same order, and the columns rise as they did then
+   - Better: lie still too long, and a slow wave turns you over the way you used to turn. You never wake
 
 ## Step by step
 | Passo | Che cosa cambia | Che cosa si vede: tutto l'oggetto | Prova |
@@ -65,20 +65,20 @@ Un letto vuoto che si gira nel sonno. Mille colonnine silenziose hanno imparato 
 | 0 | Oggi | Base, materasso piatto, cuscino, coperta. Fianchi e spalle affondano, sotto la vita resta un vuoto | F1 |
 | 1 | Il materasso diventa schiuma che si ammorbidisce col calore | Stessa base, cuscino e coperta. La schiuma riempie il vuoto sotto la vita, poi il corpo sprofonda piano | F2 |
 | 2 | La schiuma, cuscino compreso, si divide in mille colonnine con un motore ciascuna | Stessa base e coperta. Le colonnine d'avorio si alzano una per una e si fermano quando toccano il corpo, anche sotto la testa; sotto, i motori vibrano | F3 |
-| 3 | I motori diventano muscoli artificiali | Stesse colonnine e coperta. Nella finestra della base, anelli d'oro stringono un gel che si allunga. Le colonnine seguono il corpo senza lasciare vuoti e sotto la schiena si raccoglie calore ambra | immaginato, parte da F4 |
-| 4 | La pompa di calore prende il posto della coperta | Nella base un tubo porta l'ambra dalla schiena alla piastra dei piedi. La coperta scivola via. Chi dorme non si muove più | immaginato, unisce F5 e F6 |
-| 5 | Gli anelli d'oro sentono l'altezza delle colonnine e la ripetono | Stesso letto. Un'onda gira chi dorme sull'altro fianco. Poi si alza: il letto è vuoto, e l'impronta continua a girarsi | immaginato, unisce F7, F8 e F9 |
+| 3 | I motori diventano muscoli artificiali | Stesse colonnine e coperta. Nella finestra della base, anelli d'oro stringono un gel che si allunga. **Il letto impara:** sotto la coperta chi dorme ha caldo e si gira da solo. Prima si muove il corpo, poi le colonnine lo seguono senza lasciare vuoti; nella finestra gli anelli si accendono in un'onda d'oro e restano accesi un momento dopo il giro. Sotto la schiena si raccoglie calore ambra | immaginato, unisce F4 e F9 |
+| 4 | La pompa di calore prende il posto della coperta | Nella base un tubo porta l'ambra dalla schiena alla piastra dei piedi. La coperta scivola via. Chi dorme non si muove più: nella finestra nessuna onda d'oro | immaginato, unisce F5 e F6 |
+| 5 | Gli anelli d'oro non seguono più: ripetono i giri imparati al passo 3 | Stesso letto, senza coperta. **Il letto ripete:** chi dorme è fermo. Prima si accende la stessa onda d'oro del passo 3, poi le colonnine si alzano e girano il corpo sull'altro fianco. Poi la persona si alza: il letto è vuoto, e l'impronta continua a girarsi | immaginato, unisce F7, F8 e F9 |
 
 ## Why it looks like this
 | Che cosa si vede | Nato al passo | È così perché |
 |---|---|---|
 | Appoggio: base di grafite posata a terra | 3 e 4 | Contiene i muscoli e la pompa di calore, e regge il peso |
 | Mille colonnine separate | 2 | Un blocco unico cede e basta: pezzi separati spingono un punto alla volta |
-| Finestra con anelli d'oro | 3 e 5 | Sono i muscoli: stringono il gel e sentono quanto è alto |
+| Finestra con anelli d'oro | 3 e 5 | Sono i muscoli: stringono il gel e sentono quanto è alto. Si accendono quando lavorano: dopo il corpo mentre imparano, prima del corpo mentre ripetono |
 | Azzurro alla schiena, ambra ai piedi | 4 | È lo stesso calore, tolto da una parte e portato dall'altra |
 | Piastra liscia ai piedi | 4 | È il punto in cui la pompa di calore lo rilascia |
 | Nessuna coperta | 4 | Il calore arriva già dove serve |
-| Impronta che si gira da sola | 5 | Il letto ripete i movimenti dell'ultima notte |
+| Impronta che si gira da sola | 3 e 5 | I giri sono tuoi, imparati al passo 3. Il letto ripete quelli dell'ultima notte |
 
 ## Strongest image
 Un letto vuoto nel museo. L'impronta di una persona che dormiva su un fianco si gira lentamente dall'altra parte, senza nessuno dentro.
