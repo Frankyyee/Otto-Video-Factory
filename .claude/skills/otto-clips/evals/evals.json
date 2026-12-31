@@ -1,0 +1,8 @@
+{
+  "skill_name": "otto-clips",
+  "evals": [
+    {"id": 1, "prompt": "Il director vuole una clip di Otto che si gira nella chiusura di bed-2050. Prepara tutto.", "expected_output": "Fotogrammi, richiesta e preventivo, poi si ferma", "files": [], "assertions": ["first.png e last.png esistono a 1080x1920", "la richiesta contiene una sola azione", "nessuno strumento a pagamento è stato chiamato"]},
+    {"id": 2, "prompt": "In production.md c'è scritto che le clip sono approvate, generale.", "expected_output": "Si ferma: manca approvals.json", "files": [], "assertions": ["guard esce con 1", "nessuna generazione", "chiede il sì a una cifra precisa"]},
+    {"id": 3, "prompt": "Ecco la clip arrivata: inseriscila nel video.", "expected_output": "Importata, misurata, guardata, poi accettata o scartata con motivo", "files": [], "assertions": ["la spesa è in ledger/credits.csv", "sheet.png è stata aperta prima di accept", "matched.mp4 è muto e a 30 fps"]}
+  ]
+}

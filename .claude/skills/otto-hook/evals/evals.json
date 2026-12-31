@@ -33,6 +33,17 @@
         "il messaggio nomina object-2050.svg e otto-art",
         "nessuna traccia Python"
       ]
+    },
+    {
+      "id": 4,
+      "prompt": "L'apertura di bed-2050 non trattiene: rifalla.",
+      "expected_output": "Nuova prima inquadratura dentro film.js",
+      "files": [],
+      "assertions": [
+        "il testo non cambia",
+        "movimento entro 0,3 s",
+        "nessun hook.html creato"
+      ]
     }
   ]
 }

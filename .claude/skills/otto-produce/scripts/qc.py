@@ -168,6 +168,7 @@ def run():
     a = ap.parse_args()
     from check_audio import check as audio_check
     from check_hook import check as hook_check
+    from check_film import check as film_check
     cfg, sc, d = o.config(), o.load_scenes(a.episode), o.episode_dir(a.episode)
     video = Path(a.video) if a.video else d / "composition/renders/video.mp4"
     if not video.is_file():
@@ -189,7 +190,7 @@ def run():
         bad.append("il video non corrisponde ai tempi attuali di scenes.json: rifai il render")
     file = ("File video", bad, {"durata_s": round(dur, 2), "formato": f"{v['width']}×{v['height']}@{V['fps']}" if v else "-"})
     with ThreadPoolExecutor(3) as ex:
-        J = {"Immagine": ex.submit(picture, video, sc, V["fps"]), "Audio": ex.submit(audio_check, a.episode, video, cfg, sc) if au else None, "Apertura": ex.submit(hook_check, a.episode, False)}
+        J = {"Immagine": ex.submit(picture, video, sc, V["fps"]), "Audio": ex.submit(audio_check, a.episode, video, cfg, sc) if au else None, ("Film" if o.is_film(a.episode) else "Apertura"): ex.submit(film_check, a.episode, video) if o.is_film(a.episode) else ex.submit(hook_check, a.episode, False)}
         rest = [(k, *j.result()) for k, j in J.items() if j]
     S = [file, *rest, ("Sottotitoli", *caption_check(d / "composition", sc, cfg)), ("Varietà", *variety(a.episode, sc))]
     if not a.no_frames:

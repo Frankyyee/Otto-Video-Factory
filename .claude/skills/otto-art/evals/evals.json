@@ -35,6 +35,17 @@
         "library.py search viene eseguito prima di disegnare",
         "il nuovo file è in library/index.json con etichette e licenza"
       ]
+    },
+    {
+      "id": 4,
+      "prompt": "Prendi Otto dall'immagine approvata e preparalo per essere animato.",
+      "expected_output": "Ritaglio con trasparenza, provato su fondo verde",
+      "files": [],
+      "assertions": [
+        "cutout.py cut esce con 0",
+        "i tentacoli sono otto e separati dallo sfondo",
+        "la prova è stata guardata"
+      ]
     }
   ]
 }

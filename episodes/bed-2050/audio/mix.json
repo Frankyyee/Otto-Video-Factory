@@ -1,0 +1,165 @@
+{
+  "lufs": -14.2,
+  "true_peak_db": -2.0,
+  "seconds": 66.433,
+  "sfx": [
+    {
+      "at": 0.0,
+      "sfx": "hum"
+    },
+    {
+      "at": 2.407,
+      "sfx": "shimmer"
+    },
+    {
+      "at": 4.25,
+      "sfx": "whoosh-cinematic"
+    },
+    {
+      "at": 5.121,
+      "sfx": "whoosh-short"
+    },
+    {
+      "at": 5.871,
+      "sfx": "impact-bass-2"
+    },
+    {
+      "at": 7.841,
+      "sfx": "cloth"
+    },
+    {
+      "at": 9.883,
+      "sfx": "whoosh-short"
+    },
+    {
+      "at": 11.143,
+      "sfx": "sink"
+    },
+    {
+      "at": 12.423,
+      "sfx": "sink"
+    },
+    {
+      "at": 13.986,
+      "sfx": "pour"
+    },
+    {
+      "at": 15.946,
+      "sfx": "sparkle"
+    },
+    {
+      "at": 17.858,
+      "sfx": "sink"
+    },
+    {
+      "at": 19.578,
+      "sfx": "sink"
+    },
+    {
+      "at": 21.636,
+      "sfx": "ticks"
+    },
+    {
+      "at": 23.596,
+      "sfx": "ticks"
+    },
+    {
+      "at": 24.896,
+      "sfx": "chime"
+    },
+    {
+      "at": 26.751,
+      "sfx": "air"
+    },
+    {
+      "at": 28.551,
+      "sfx": "ping"
+    },
+    {
+      "at": 30.018,
+      "sfx": "cloth"
+    },
+    {
+      "at": 30.328,
+      "sfx": "cloth"
+    },
+    {
+      "at": 31.128,
+      "sfx": "cloth"
+    },
+    {
+      "at": 32.248,
+      "sfx": "cloth"
+    },
+    {
+      "at": 32.698,
+      "sfx": "sink"
+    },
+    {
+      "at": 33.769,
+      "sfx": "shimmer"
+    },
+    {
+      "at": 35.349,
+      "sfx": "ticks"
+    },
+    {
+      "at": 38.871,
+      "sfx": "air"
+    },
+    {
+      "at": 41.878,
+      "sfx": "ticks"
+    },
+    {
+      "at": 41.978,
+      "sfx": "pop"
+    },
+    {
+      "at": 42.578,
+      "sfx": "air"
+    },
+    {
+      "at": 45.716,
+      "sfx": "cloth"
+    },
+    {
+      "at": 46.596,
+      "sfx": "ping"
+    },
+    {
+      "at": 47.886,
+      "sfx": "air"
+    },
+    {
+      "at": 51.176,
+      "sfx": "shimmer"
+    },
+    {
+      "at": 51.176,
+      "sfx": "impact-bass-2"
+    },
+    {
+      "at": 55.508,
+      "sfx": "cloth"
+    },
+    {
+      "at": 56.518,
+      "sfx": "whoosh"
+    },
+    {
+      "at": 57.1,
+      "sfx": "hum"
+    },
+    {
+      "at": 59.961,
+      "sfx": "shimmer"
+    },
+    {
+      "at": 64.341,
+      "sfx": "ping"
+    }
+  ],
+  "music": "generata da mix_audio.py, nessuna licenza di terzi",
+  "seed": 782222844
+}

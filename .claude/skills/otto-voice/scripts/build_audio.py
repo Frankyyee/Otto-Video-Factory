@@ -85,6 +85,16 @@ def run():
         raise o.OttoError(f"In config.json manca voice.{sc['mode']}.voice: scegli la voce fissa di Otto.")
     V, base, limit = cfg["video"], voice["speed"], cfg["voice"]["max_speed_change"]
 
+    mp = o.episode_dir(a.episode) / "audio/audio_meta.json"
+    old = json.loads(mp.read_text()) if mp.is_file() else {}
+    got = old.get("voices", {})
+    if got and all(got.get(u, {}).get("imported") and got[u]["key"]["text"] == spoken(t) for u, _, t in o.units(sc)) and not a.force:
+        print(f"OK voce: importata da {old['provider']}, testo invariato, la tengo")
+        return
+    if any(v.get("imported") for v in got.values()) and not a.force:
+        raise o.OttoError("Il testo è cambiato e la voce è di quelle a pagamento: non la sostituisco da solo. "
+                          "Fai rileggere le righe cambiate (import_voice.py), oppure --force per tornare alla voce gratuita.")
+
     speed, meta = base, synth(a.episode, sc, voice, base, a.force)
     for attempt in range(2):
         clips = {u: v["voiced"] for u, v in meta["voices"].items()}

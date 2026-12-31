@@ -130,6 +130,15 @@ def today(sc: dict) -> bool:
     return sc.get("structure") == "today-to-2050"
 
 
+def is_film(ep: str, sc: dict | None = None) -> bool:
+    """Vero per gli episodi fatti come film unico (film/film.js). bed e door hanno i vecchi disegni SVG."""
+    d = episode_dir(ep)
+    if (d / "film/film.js").is_file():
+        return True
+    sc = sc or load_scenes(ep)
+    return today(sc) and not list((d / "assets").glob("s*.svg"))
+
+
 def word_count(text: str) -> int:
     return len([w for w in text.split() if any(c.isalnum() for c in w)])
 

@@ -1,0 +1,71 @@
+{
+  "provider": "kokoro",
+  "voice": "am_onyx",
+  "lang": "en",
+  "speed": 0.8,
+  "lines": [
+    {
+      "id": "hook",
+      "text": "No blanket. No mattress. And it knows your bones."
+    },
+    {
+      "id": "s01",
+      "text": "This is your bed. One flat shape, made for every body."
+    },
+    {
+      "id": "s02",
+      "text": "But you are not flat. Your hips sink. Your waist hangs."
+    },
+    {
+      "id": "s03",
+      "text": "So you pour in foam that melts around you."
+    },
+    {
+      "id": "s04",
+      "text": "But foam only gives way. It never lifts you back."
+    },
+    {
+      "id": "s05",
+      "text": "So you cut it into a thousand columns. Each one rises alone."
+    },
+    {
+      "id": "s06",
+      "text": "This much exists. From here, only I remember."
+    },
+    {
+      "id": "s07",
+      "text": "But you turn, all night. And the columns hold still."
+    },
+    {
+      "id": "s08",
+      "text": "So they learn your bones, and move before you do."
+    },
+    {
+      "id": "s09",
+      "text": "But a bed this close never lets your heat escape."
+    },
+    {
+      "id": "s10",
+      "text": "So the columns open, and cool air climbs between them."
+    },
+    {
+      "id": "s11",
+      "text": "But now your feet are cold. And cold feet keep you awake."
+    },
+    {
+      "id": "s12",
+      "text": "So the warmth goes there, and only there."
+    },
+    {
+      "id": "s13",
+      "text": "The blanket has nothing left to do. It slips away."
+    },
+    {
+      "id": "closing",
+      "text": "All your life, you shaped yourself to the bed. In twenty fifty, it shapes itself to you. It never forgets a bone."
+    }
+  ],
+  "bgm": {
+    "mode": "none"
+  }
+}

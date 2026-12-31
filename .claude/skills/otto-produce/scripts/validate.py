@@ -91,7 +91,7 @@ def check(ep: str, stage: str) -> list:
             elif not new and r not in future:
                 bad.append(f"stranezza '{x['detail']}': la scena {r} non è nel futuro, quindi non può spiegarla")
 
-    level = STAGES.index(stage)
+    level = min(STAGES.index(stage), 1) if o.is_film(ep, sc) else STAGES.index(stage)  # un film non ha disegni né apertura separati
     if level >= 1:
         bad += timing(sc, cfg, d)
     if level >= 2:

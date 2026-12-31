@@ -1,0 +1,8 @@
+[
+  {"query": "Fai muovere Otto con Kling nella chiusura", "should_trigger": true},
+  {"query": "Quanto costerebbero le clip di questo episodio?", "should_trigger": true},
+  {"query": "La clip di Higgsfield ha i colori diversi dal resto", "should_trigger": true},
+  {"query": "Rendi più veloce la scena 5", "should_trigger": false},
+  {"query": "Cambia la voce", "should_trigger": false},
+  {"query": "Pubblica il video su TikTok", "should_trigger": false}
+]
