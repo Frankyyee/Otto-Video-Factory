@@ -13,13 +13,13 @@ Aggiornato: 31 dicembre 2026
 - **I sì di Francesco stanno in un solo registro**, `approvals.json` di ogni episodio, e sono un blocco vero: senza, `spend.py guard` ferma le spese e `social.py begin` ferma gli invii. Se il video cambia, il sì decade.
 - Passaggi tra gli agenti allineati, con una prova automatica: `.claude/skills/otto-capo/scripts/prova_passaggi.py`.
 - `bed-2050`: video di prova gratuito fatto con il nuovo editor. Aspetta i commenti di Francesco. La sua storia è superata da `bed-2150`.
-- `bed-2150`: storia e copione con perché, tecnologia e vantaggio per ogni miglioria. Il copione non passa ancora `script_check.py`, e per il director anche la storia ha due punti deboli (`ledger/note_agenti.md`).
+- `bed-2150`: storia corretta nei due punti deboli e copione riscritto con le regole nuove. Passa tutti i controlli di testo. Aspetta il sì di Francesco e il giudizio del director. Versione precedente in `_archivio/bed-2150-prima-stesura/`.
 - `bed` e `door`: prove vecchie, che partivano dalla storia antica.
 - Immagine approvata: Otto senza oggetti sullo sfondo. Letto del 2150 (`brand/objects/letto-2150.jpg`): proposta, da confermare.
 
 ## Prossimi passi, in ordine
 1. Commenti di Francesco sul video di prova `bed-2050` e sui copioni di prova
-2. Correggere i due punti deboli della storia di `bed-2150`, poi riscriverne il copione con le regole nuove
+2. Sì di Francesco al nuovo copione di `bed-2150`, poi giudizio del director
 3. Prova gratuita completa di `bed-2150`: è la prima volta che gli agenti lavorano insieme
 4. Prima prova a pagamento, con preventivo: voce finale e 2-3 clip con Higgsfield
 5. Collegare i social

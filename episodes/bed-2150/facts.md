@@ -30,3 +30,13 @@ Fonti lette tramite gli estratti del motore di ricerca il 29 e il 31 dicembre 20
 - https://www.sciencedaily.com/releases/2022/07/220720150637.htm : raffredda il centro del corpo e scalda collo, mani e piedi (Università del Texas ad Austin)
 - https://medicalxpress.com/news/2022-07-mattress-body-fall-asleep-faster.pdf : provato su 11 persone, addormentamento più rapido
 - Limite: studio piccolo. Spostare lo stesso calore dalla schiena ai piedi con una pompa è immaginato. Nessun numero nello script
+
+## F7 An octopus arm grows longer when its muscles squeeze it thinner
+- https://www.frontiersin.org/articles/10.3389/fcell.2016.00010/full : il volume del braccio resta costante, quindi stringerlo lo allunga
+- https://pmc.ncbi.nlm.nih.gov/articles/PMC7704652 : lavoro sul braccio del polpo, trovato nella stessa ricerca; da aprire per confermare
+- Limite: è un paragone con il muscolo artificiale. Lo stesso principio, stringere per allungare, non lo stesso materiale
+
+## F8 A mattress can sense where and how you lie
+- https://pmc.ncbi.nlm.nih.gov/articles/PMC8356017 : materasso di prova con sensori di pressione che riconosce la posizione e regola il sostegno
+- https://biomedical-engineering-online.biomedcentral.com/articles/10.1186/s12938-024-01227-x : tappeto con 2.048 sensori di pressione che riconosce la posizione di chi dorme
+- Limite: studi piccoli. Un sensore in ogni colonnina e la memoria delle notti sono immaginati
