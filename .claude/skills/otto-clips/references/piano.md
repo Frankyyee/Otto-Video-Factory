@@ -29,7 +29,7 @@ Quattro metodi, dal più economico:
 
 **Due azioni nella stessa scena:** genera quella organica e fai l'altra in casa, sopra la clip. Se non si possono separare, è la scena a essere troppo piena: rimanda il copione.
 
-**Un solo museo per video.** Finché Francesco non sceglie quello della serie, usa in tutto l'episodio il museo dell'immagine del suo oggetto, approvata o proposta, oppure quello di `otto-reference.png` se l'immagine non c'è ancora, e segnalalo al capo una volta sola.
+**Un solo museo per video.** È quello caldo di `brand/otto-reference.png`, deciso da Francesco. Un'immagine dell'oggetto con un altro ambiente, come `letto-2150.jpg`, non può essere una partenza: va rifatta nel museo di Otto, usandola come riferimento per l'oggetto. Durante il racconto la luce può abbassarsi, ma il luogo resta lo stesso.
 
 ## 2. Preparare l'immagine di partenza
 Decide lo stile più del prompt: il modello copia ciò che vede. Un'immagine debole dà una clip debole, pagata.
