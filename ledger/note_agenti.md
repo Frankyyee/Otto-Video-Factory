@@ -15,6 +15,10 @@ Cose da sistemare quando si migliorerà l'agente indicato. Chi risolve una nota 
 
 ## capo
 - Dopo il sì a una spesa va acceso `final_enabled` in `config.json`, altrimenti nulla parte.
+- `prova_passaggi.py` usa i file veri di `bed-2150` e si aspetta che non abbia ancora i voti: ora che li ha, fallisce su "video senza voti". Serve un episodio di prova pulito.
+
+## director
+- `final/video.mp4` di un film pesa circa 110 MB e GitHub non lo accetta: decidere una copia più leggera per i video approvati.
 
 ## Stile, da decidere con Francesco
 - `stile_otto.md`, sezione 10: il prompt principale chiede ancora oggetti sospesi. Sezioni 5 e 6: "prima versione", mentre si parte dall'oggetto di oggi.

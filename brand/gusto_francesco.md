@@ -30,6 +30,7 @@ Si aggiunge una riga ogni volta che Francesco commenta un lavoro. Il giudizio de
 
 | Data | Lavoro | Director | Francesco | Coincide | Regola nata o corretta |
 |---|---|---|---|---|---|
+| 31 dicembre 2026 | `bed-2150`, prova gratuita | 4 in tutti gli aspetti. Forte: impronta che si gira, anelli e gel. Debole: la donna non si volta in s15, Otto sempre nella stessa posa a 40-49 s | in attesa | | |
 
 ## Come si aggiorna
 1. Copia le parole esatte di Francesco, non la tua interpretazione.

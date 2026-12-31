@@ -23,20 +23,20 @@
     "voice": {
       "state": "fatto",
       "tries": 0,
-      "started": "2026-12-31T15:22:18+00:00",
-      "input": "424ec23f5c0085a2",
-      "seconds": 33.6,
-      "finished": "2026-12-31T15:22:51+00:00",
-      "runs": 2
+      "started": "2026-12-31T16:22:03+00:00",
+      "input": "e828608eaa30e6c6",
+      "seconds": 21.1,
+      "finished": "2026-12-31T16:22:24+00:00",
+      "runs": 3
     },
     "art": {
       "state": "fatto",
       "tries": 0,
-      "started": "2026-12-31T15:22:51+00:00",
-      "seconds": 14.4,
-      "input": "e948ad88990b4f21",
-      "finished": "2026-12-31T15:23:06+00:00",
-      "runs": 1
+      "started": "2026-12-31T16:22:24+00:00",
+      "seconds": 13.6,
+      "input": "1a3c6ce13d3277ae",
+      "finished": "2026-12-31T16:22:38+00:00",
+      "runs": 2
     },
     "hook": {
       "state": "fatto",
@@ -50,23 +50,30 @@
     "animate": {
       "state": "fatto",
       "tries": 0,
-      "started": "2026-12-31T15:32:27+00:00",
-      "input": "4bc94bfed4d5e890",
-      "seconds": 1467.7,
-      "finished": "2026-12-31T15:56:54+00:00",
-      "runs": 1
+      "started": "2026-12-31T16:22:38+00:00",
+      "input": "6b9d29944b8302e1",
+      "seconds": 1473.1,
+      "finished": "2026-12-31T16:47:11+00:00",
+      "runs": 2
     },
     "qc": {
-      "state": "da fare",
+      "state": "fatto",
       "tries": 0,
-      "started": "2026-12-31T15:58:10+00:00",
-      "waiting": "director: guarda episodes/bed-2150/composition/review/*.png e scrivi episodes/bed-2150/review.json (guida: otto-produce/references/controllo-visivo.md)",
-      "seconds": 104.9
+      "started": "2026-12-31T16:48:50+00:00",
+      "seconds": 27.7,
+      "input": "fa36937c86450045",
+      "finished": "2026-12-31T16:49:17+00:00",
+      "runs": 1
     },
     "delivery": {
-      "state": "da fare",
-      "tries": 0
+      "state": "fatto",
+      "tries": 0,
+      "started": "2026-12-31T16:49:17+00:00",
+      "input": "75400b6076995350",
+      "seconds": 2.6,
+      "finished": "2026-12-31T16:49:20+00:00",
+      "runs": 1
     }
   },
-  "updated": "2026-12-31T15:59:02+00:00"
+  "updated": "2026-12-31T16:49:20+00:00"
 }
