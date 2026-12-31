@@ -313,13 +313,19 @@
   "seconds": 1.0
  },
  {
+  "at": "s15.you",
+  "sfx": "cloth",
+  "db": -20,
+  "seconds": 0.8
+ },
+ {
   "at": "s15.arm",
   "sfx": "sparkle",
   "db": -20
  },
  {
-  "at": "s15.wakes+0.3",
-  "sfx": "whoosh-cinematic",
+  "at": "s15.wakes+0.72",
+  "sfx": "whoosh-short",
   "db": -18
  },
  {

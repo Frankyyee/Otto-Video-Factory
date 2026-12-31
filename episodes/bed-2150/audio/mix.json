@@ -1,5 +1,5 @@
 {
-  "lufs": -14.1,
+  "lufs": -14.2,
   "true_peak_db": -2.0,
   "seconds": 70.8,
   "sfx": [
@@ -228,12 +228,16 @@
       "sfx": "ticks"
     },
     {
+      "at": 61.291,
+      "sfx": "cloth"
+    },
+    {
       "at": 62.651,
       "sfx": "sparkle"
     },
     {
-      "at": 63.271,
-      "sfx": "whoosh-cinematic"
+      "at": 63.691,
+      "sfx": "whoosh-short"
     },
     {
       "at": 64.1,
