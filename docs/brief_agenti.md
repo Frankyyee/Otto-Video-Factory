@@ -147,3 +147,5 @@ Istruzioni brevi e concrete: ogni regola si deve poter verificare. Parla con Fra
 **Prova:** produci un episodio nuovo dall'inizio alla fine, in modalità gratuita. Interrompi a metà e riprendi.
 
 **Finito quando:** Francesco riesce a produrre un video parlando solo con lui.
+
+**Prove pronte:** `python3 .claude/skills/otto-capo/scripts/prova_passaggi.py` controlla i passaggi tra gli agenti, gratis e in pochi secondi. Va rilanciata dopo ogni modifica a un agente o a uno script. Le conversazioni di prova sono in `.claude/skills/otto-capo/evals/evals.json`.

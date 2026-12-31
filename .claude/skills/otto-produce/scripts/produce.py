@@ -29,6 +29,7 @@ SK = HERE.parents[2]
 sys.path.insert(0, str(HERE.parent))
 import ottolib as o
 import board
+import consenso
 import story_check
 
 STEPS = ["story", "director", "voice", "art", "hook", "animate", "qc", "delivery"]
@@ -115,6 +116,8 @@ def decide(ep, name, verdict, note):
     else:
         py(S["produce"] / "validate.py", ep, "--stage", "director")
         py(S["director"] / "chain_check.py", ep)
+        if verdict == "approvato" and not (o.episode_dir(ep) / "production.md").is_file():
+            raise o.OttoError(f"Prima di approvare il copione scrivi episodes/{ep}/production.md: senza, l'editor non sa come realizzare le scene.")
     D = direction(ep)
     old = D.get(name, {})
     D[name] = {"verdict": verdict, "note": note, "hash": content(ep, name), "date": now(),
@@ -190,9 +193,12 @@ def do_voice(ep):
     py(S["produce"] / "validate.py", ep, "--stage", "voice")
 
 
+def missing_art(ep):
+    return [n for n in [*(s["id"] for s in o.load_scenes(ep)["scenes"]), "object-2050"] if not (o.episode_dir(ep) / f"assets/{n}.svg").is_file()]
+
+
 def do_art(ep):
-    d, sc = o.episode_dir(ep) / "assets", o.load_scenes(ep)
-    miss = [n for n in [*(s["id"] for s in sc["scenes"]), "object-2050"] if not (d / f"{n}.svg").is_file()]
+    miss = missing_art(ep)
     if miss:
         raise NeedsAgent(f"editor: usa la skill otto-art per disegnare: {', '.join(m + '.svg' for m in miss)}")
     py(S["art"] / "library.py", "assign", ep)
@@ -251,14 +257,21 @@ def advance(ep, stop_after=None):
 
 def lost(ep, step):
     """Nel cloud i file pesanti non sono nel repository: se manca il risultato, il passaggio si rifà."""
-    f = {"voice": "audio/mix.wav", "hook": "hook/hook.html", "animate": "composition/renders/video.mp4"}.get(step)
+    if step == "art":
+        return bool(missing_art(ep))
+    f = {"voice": "audio/mix.wav", "hook": "hook/hook.html", "animate": "composition/renders/video.mp4", "delivery": "final/video.mp4"}.get(step)
     return bool(f) and not (o.episode_dir(ep) / f).is_file()
 
 
 def steps(ep, stop_after=None):
+    if consenso.video_ok(ep):
+        print(f"FATTO: episodes/{ep}/final/video.mp4 è già approvato da Francesco, non lo rifaccio. Se vuole cambiarlo, il capo lo riapre con capo.py riapri {ep}")
+        return 0
     st = load(ep)
     if o.episode_dir(ep).joinpath("scenes.json").is_file() and o.load_scenes(ep)["mode"] == "final":
-        raise o.OttoError("L'episodio è in modalità final: mostra prima il preventivo (produce.py quote) e aspetta il sì dell'utente.")
+        if not consenso.load(ep).get("spend"):
+            print(f"PROSSIMO: capo: '{ep}' è in modalità final e non c'è un sì di Francesco alla spesa. Preventivo: produce.py quote {ep}")
+            return 0
     for step in STEPS:
         x = st["steps"].setdefault(step, {"state": "da fare", "tries": 0})
         fp = fingerprint(ep, step)
@@ -323,7 +336,8 @@ def status(ep):
     for k in STEPS:
         x = st["steps"].get(k, {"state": "da fare"})
         changed = x["state"] == "fatto" and x.get("input") != fingerprint(ep, k)
-        note = "  file in ingresso cambiati: verrà rifatto" if changed else f"  {x['waiting']}" if x.get("waiting") else f"  {x['error'][:160]}" if x.get("error") else ""
+        gone = x["state"] == "fatto" and lost(ep, k)
+        note = "  il risultato non è qui: verrà rifatto" if gone else "  file in ingresso cambiati: verrà rifatto" if changed else f"  {x['waiting']}" if x.get("waiting") else f"  {x['error'][:160]}" if x.get("error") else ""
         print(f"  {k:9} {x['state']:9} {str(x.get('seconds', '')):>7}{'s' if x.get('seconds') is not None else ' '} eseguito {x.get('runs', 0)} volte{note}")
 
 

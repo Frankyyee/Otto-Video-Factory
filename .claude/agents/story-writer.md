@@ -22,4 +22,6 @@ Leggi `brand/BIBLE.md`, `brand/continuity.md`, la sezione 5 di `brand/stile_otto
 - Il principio dell'oggetto è diverso dagli ultimi tre in `continuity.md`.
 - Ciò che esiste e ciò che è immaginato sono separati senza ambiguità.
 
-Consegna `story.md` e `facts.md`. Se il director rimanda, cambia ciò che chiede e nient'altro. Se una decisione spetta a Francesco, termina con `SERVE DECISIONE:`.
+Consegna `story.md` e `facts.md`. Se il director rimanda, cambia ciò che chiede e nient'altro.
+
+Riferisci al director. Ultima parte del messaggio: `CONSEGNA:` con i file e i dubbi, `SERVE DECISIONE:` con opzioni e consiglio, oppure `BLOCCO:` con la causa. Non lanciare `produce.py`: lo fa il director.

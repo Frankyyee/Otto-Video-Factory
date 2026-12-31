@@ -3,6 +3,8 @@
 
   spend.py status           crediti usati oggi e nel mese, e limiti
   spend.py quote <episodio> preventivo complessivo della modalità final (non spende nulla)
+  spend.py guard <episodio> <servizio> <modello> <crediti>             PRIMA di ogni generazione a pagamento
+  spend.py record <episodio> <servizio> <modello> <crediti> ok|failed  SUBITO DOPO, anche se è fallita
 """
 import argparse
 import csv
@@ -11,6 +13,7 @@ import sys
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
+import consenso
 import ottolib as o
 
 HEAD = ["date", "episode", "service", "model", "credits", "outcome"]
@@ -34,6 +37,11 @@ def used():
 def guard(episode, service, model, credits):
     """Si ferma se la spesa non è autorizzata, supera i limiti o ripete una generazione fallita."""
     S = o.config()["spend"]
+    if credits <= 0:
+        raise o.OttoError("Spesa bloccata: scrivi il costo vero in crediti, letto sull'account.")
+    yes, left = consenso.spend_left(episode, service)
+    if credits > left:
+        raise o.OttoError(f"Spesa bloccata: Francesco ha approvato {yes:.0f} crediti {service} per '{episode}', ne restano {left:.0f} e ne servono {credits:.0f}. Termina con SERVE DECISIONE.")
     if not S["final_enabled"]:
         raise o.OttoError("Spesa bloccata: spend.final_enabled è false in config.json. Serve il sì dell'utente a un preventivo complessivo.")
     day, month = used()
@@ -56,7 +64,23 @@ def run():
     sub = ap.add_subparsers(dest="cmd", required=True)
     sub.add_parser("status")
     q = sub.add_parser("quote"); q.add_argument("episode")
+    for name in ("guard", "record"):
+        q = sub.add_parser(name)
+        for x in ("episode", "service", "model"):
+            q.add_argument(x)
+        q.add_argument("credits", type=float)
+    q.add_argument("outcome", choices=["ok", "failed"])
     a = ap.parse_args()
+    if a.cmd == "guard":
+        o.episode_dir(a.episode)
+        guard(a.episode, a.service, a.model, a.credits)
+        print(f"OK: {a.credits:.0f} crediti {a.service} coperti dal sì di Francesco")
+        return
+    if a.cmd == "record":
+        o.episode_dir(a.episode)
+        record(a.episode, a.service, a.model, a.credits, a.outcome)
+        print("OK spesa registrata")
+        return
     S = o.config()["spend"]
     if a.cmd == "status":
         d, m = used()
