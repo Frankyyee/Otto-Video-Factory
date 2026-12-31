@@ -8,8 +8,8 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parents[2] / "otto-produce/scripts"))
 import ottolib as o
 
-# Misurati sulla voce draft (am_onyx a velocità 0.86): secondi per parola e per pausa di fine frase.
-SEC_PER_WORD, SEC_PER_STOP, LINE_GAP = 0.30, 0.34, 0.30
+# Misurati su 33 battute di bed e door, voce draft am_onyx a velocità 0.80, pause e coda finale comprese (errore visto: 2 s sul totale).
+SEC_PER_WORD, SEC_PER_STOP, LINE_GAP = 0.262, 0.52, 0.07
 BANNED = ["did you know", "let's explore", "imagine", "in conclusion"]
 
 
@@ -22,13 +22,13 @@ def run():
     ap.add_argument("episode")
     a = ap.parse_args()
     sc, cfg, bad, total, words = o.load_scenes(a.episode), o.config(), [], 0.0, 0
-    for uid, _, text in o.units(sc):
+    for uid, u, text in o.units(sc):
         n, t = o.word_count(text), estimate(text)
         dur = cfg["video"]["hook_seconds"] if uid == "hook" else t + LINE_GAP
         total += dur
         words += n
         note = ""
-        if uid != "hook" and dur < 1.6:
+        if uid != "hook" and dur < 1.6 and not u.get("hold"):
             note = "  < corta: uniscila a una vicina, sotto 1,6 s l'immagine non si legge"
         if dur > 8:
             note = "  < lunga: dividila, oltre 8 s serve un secondo cambio visivo"
@@ -37,7 +37,6 @@ def run():
             if o.word_count(s) > 14:
                 bad.append(f"{uid}: frase di {o.word_count(s)} parole, massimo 14 (obiettivo 4-12): '{s}'")
         bad += [f"{uid}: espressione vietata '{b}'" for b in BANNED if re.search(rf"\b{re.escape(b)}\b", text.lower())]
-    total += cfg["video"]["end_tail_seconds"] + 1.0  # coda finale e due pause lunghe
     W, V = cfg["words"], cfg["video"]
     print(f"TOTALE   {words:3} parole  ~{total:4.1f}s  (obiettivo {W['min']}-{W['max']} parole, {V['min_seconds']}-{V['max_seconds']}s)")
     if not W["min"] <= words <= W["max"]:

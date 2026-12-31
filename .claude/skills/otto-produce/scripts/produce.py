@@ -181,6 +181,7 @@ def do_director(ep):
     py(S["produce"] / "validate.py", ep, "--stage", "director")
     py(S["director"] / "chain_check.py", ep)
     if not legacy(ep):
+        py(S["director"] / "script_check.py", ep)
         gate(ep, "script", "script-writer")
 
 

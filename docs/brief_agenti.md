@@ -9,14 +9,14 @@ Per Claude Code, dentro il repository `Otto-Video-Factory`. Ogni chat lavora su 
 ## Dove siamo (29 dicembre 2026)
 
 - Serie *The Museum of Ordinary Things*: video verticali in inglese di 60-75 secondi, cartone 2D di qualità. Custode: Otto, polpo cyborg serio e mistico.
-- Ogni video parte dall'**oggetto di oggi**, ne mostra i difetti e lo migliora pezzo per pezzo fino al 2050. Ogni soluzione crea il problema dopo.
+- Ogni video parte dall'**oggetto di oggi**, ne mostra i difetti e lo migliora pezzo per pezzo fino al 2150. Ogni soluzione crea il problema dopo.
 - Esistono sei agenti in `.claude/agents/`, le skill `otto-*`, due video vecchi (`bed`, `door`) e la storia con copione di `bed-2050`. Gli agenti non hanno ancora mai lavorato insieme.
 - Il difetto più grande finora: immagini troppo semplici, bianche e comuni.
 
 ## Decisioni di Francesco
 
 - **Otto:** l'aspetto è quello di `brand/otto-reference.png`. Non cambiarlo.
-- **Letto del 2050:** onda di colonnine che fluttuano, senza arco, base né struttura. Copiano la schiena, azzurre e fresche alla testa, ambra e calde ai piedi. Niente coperta. Riferimenti in `brand/objects/`.
+- **Letto del 2150:** onda di colonnine che fluttuano, senza arco, base né struttura. Copiano la schiena, azzurre e fresche alla testa, ambra e calde ai piedi. Niente coperta. Riferimenti in `brand/objects/`.
 - **Stile degli oggetti:** minimale ma incredibile. No a bianco e comune, no a macchinari complicati.
 - **Il video finale userà clip generate** con Higgsfield o Kling, più animazione e montaggio fatti in casa.
 - Nessuna spesa e nessuna pubblicazione senza il suo sì.

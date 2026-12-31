@@ -1,32 +1,26 @@
 {
-  "id": "bed-2050",
+  "id": "example",
   "structure": "today-to-2050",
-  "title": "Your bed was never made for you",
+  "title": "…",
   "mode": "draft",
   "future_object": {
-    "name": "The bed of a thousand columns",
-    "description": "A floating wave of separate pearly capsule columns, attached to nothing, above a ring of light. Each hovers at its own height and copies the sleeper's spine. Ice blue at the head, warm amber at the feet. No frame, no mattress, no pillow, no blanket. Reference: brand/objects/letto-2050.jpg",
+    "name": "…",
+    "description": "Copy the final object from story.md, in English.",
     "strange_details": [
       {
-        "detail": "no mattress, only columns that copy the spine",
+        "detail": "…",
         "explained_by": [
-          "s05",
-          "s08"
-        ]
-      },
-      {
-        "detail": "no blanket, but two colours of air",
-        "explained_by": [
-          "s10",
-          "s12",
-          "s13"
+          "s02"
         ]
       }
     ]
   },
   "hook": {
-    "line": "No blanket. No mattress. And it knows your bones.",
-    "visual": "The bed of 2050 floats above its ring of light. The wave of columns is already moving under a sleeping body. Otto watches from behind.",
+    "line": "…",
+    "visual": "The 2150 object, already doing its impossible thing. Otto behind it.",
+    "motion": "What moves from the very first frame.",
+    "pace": "slow",
+    "importance": "alta",
     "variant": "auto",
     "clip": null,
     "start": null,
@@ -39,9 +33,12 @@
       "id": "s01",
       "template": "object-build",
       "period": "present",
-      "narration": "This is your bed. One flat shape, made for every body.",
-      "key_word": "flat",
-      "visual": "An ordinary modern bed seen exactly from the side assembles itself: base, flat mattress, pillow, blanket. A sleeper settles on it. Same centre and size as every later version.",
+      "narration": "…",
+      "key_word": "…",
+      "visual": "Today's object in use, seen from the side.",
+      "motion": "The gesture you make every day.",
+      "pace": "steady",
+      "importance": "bassa",
       "on_screen_text": "TODAY",
       "fact_refs": [
         "F1"
@@ -58,87 +55,16 @@
       "id": "s02",
       "template": "problem-hit",
       "period": "present",
-      "narration": "But you are not flat. Your hips sink. Your waist hangs.",
-      "key_word": "sink",
-      "visual": "The mattress becomes see-through. Hips and shoulders press down in blue, and a clear blue gap opens under the waist. The spine bends like a tired rope.",
+      "narration": "…",
+      "key_word": "…",
+      "visual": "The same object, same place: the flaw, in blue.",
+      "motion": "What gives way on the key word.",
+      "pace": "fast",
+      "importance": "media",
       "on_screen_text": null,
       "fact_refs": [
         "F1"
       ],
-      "assets": [],
-      "sfx": "impact-bass-1",
-      "hold": false,
-      "start": null,
-      "end": null,
-      "words": [],
-      "audio": null
-    },
-    {
-      "id": "s03",
-      "template": "fix-snap",
-      "period": "present",
-      "narration": "So you pour in foam that melts around you.",
-      "key_word": "melts",
-      "visual": "A thick layer of foam flows into the mattress and closes the gap. Gold edge where it touches the waist.",
-      "on_screen_text": null,
-      "fact_refs": [
-        "F1"
-      ],
-      "assets": [],
-      "sfx": "pop",
-      "hold": false,
-      "start": null,
-      "end": null,
-      "words": [],
-      "audio": null
-    },
-    {
-      "id": "s04",
-      "template": "problem-hit",
-      "period": "present",
-      "narration": "But foam only gives way. It never lifts you back.",
-      "key_word": "lifts",
-      "visual": "The body slowly sinks deeper. The foam yields everywhere and pushes nowhere. Blue shadow under the hips.",
-      "on_screen_text": null,
-      "fact_refs": [
-        "F1"
-      ],
-      "assets": [],
-      "sfx": null,
-      "hold": false,
-      "start": null,
-      "end": null,
-      "words": [],
-      "audio": null
-    },
-    {
-      "id": "s05",
-      "template": "cutaway",
-      "period": "present",
-      "narration": "So you cut it into a thousand columns. Each one rises alone.",
-      "key_word": "rises",
-      "visual": "The foam splits into many slim ivory columns. In cutaway, small motors at their base raise them one after another, like piano keys.",
-      "on_screen_text": "BUILT IN A LAB",
-      "fact_refs": [
-        "F2"
-      ],
-      "assets": [],
-      "sfx": "click-soft",
-      "hold": false,
-      "start": null,
-      "end": null,
-      "words": [],
-      "audio": null
-    },
-    {
-      "id": "s06",
-      "template": "time-jump",
-      "period": "present",
-      "narration": "This much exists. From here, only I remember.",
-      "key_word": "remember",
-      "visual": "The bed of columns stays perfectly still. The bedroom around it dissolves into the bright museum of 2050. Otto's eye glows for an instant in the distance.",
-      "on_screen_text": null,
-      "fact_refs": [],
       "assets": [],
       "sfx": null,
       "hold": false,
@@ -151,9 +77,12 @@
       "id": "s07",
       "template": "problem-hit",
       "period": "future",
-      "narration": "But you turn, all night. And the columns hold still.",
-      "key_word": "turn",
-      "visual": "The sleeper turns onto the other side. The columns keep the old shape, so the new body does not fit. Blue light where they miss it.",
+      "narration": "…",
+      "key_word": "…",
+      "visual": "The object with one part gone.",
+      "motion": "What leaves, then what stays.",
+      "pace": "slow",
+      "importance": "media",
       "on_screen_text": "IMAGINED",
       "fact_refs": [
         "F3"
@@ -165,117 +94,14 @@
       "end": null,
       "words": [],
       "audio": null
-    },
-    {
-      "id": "s08",
-      "template": "fix-snap",
-      "period": "future",
-      "narration": "So they learn your bones, and move before you do.",
-      "key_word": "learn",
-      "visual": "A line of small gold dots lights up along the spine. The same line lights up in the columns, and a wave runs through them just before the sleeper turns.",
-      "on_screen_text": null,
-      "fact_refs": [],
-      "assets": [],
-      "sfx": "chime",
-      "hold": false,
-      "start": null,
-      "end": null,
-      "words": [],
-      "audio": null
-    },
-    {
-      "id": "s09",
-      "template": "problem-hit",
-      "period": "future",
-      "narration": "But a bed this close never lets your heat escape.",
-      "key_word": "heat",
-      "visual": "The columns hug the body perfectly. Heat gathers with nowhere to go, shown as a dense blue haze pressed between body and bed.",
-      "on_screen_text": null,
-      "fact_refs": [
-        "F4"
-      ],
-      "assets": [],
-      "sfx": null,
-      "hold": false,
-      "start": null,
-      "end": null,
-      "words": [],
-      "audio": null
-    },
-    {
-      "id": "s10",
-      "template": "cutaway",
-      "period": "future",
-      "narration": "So the columns open, and cool air climbs between them.",
-      "key_word": "open",
-      "visual": "Close view: the columns part slightly and thin pale ribbons of air rise through the gaps, lifting the haze away.",
-      "on_screen_text": null,
-      "fact_refs": [],
-      "assets": [],
-      "sfx": "whoosh-short",
-      "hold": false,
-      "start": null,
-      "end": null,
-      "words": [],
-      "audio": null
-    },
-    {
-      "id": "s11",
-      "template": "problem-hit",
-      "period": "future",
-      "narration": "But now your feet are cold. And cold feet keep you awake.",
-      "key_word": "cold",
-      "visual": "The air reaches the feet. They curl and turn blue. The sleeper pulls the blanket down.",
-      "on_screen_text": null,
-      "fact_refs": [
-        "F5"
-      ],
-      "assets": [],
-      "sfx": null,
-      "hold": false,
-      "start": null,
-      "end": null,
-      "words": [],
-      "audio": null
-    },
-    {
-      "id": "s12",
-      "template": "fix-snap",
-      "period": "future",
-      "narration": "So the warmth goes there, and only there.",
-      "key_word": "warmth",
-      "visual": "Only the columns under the feet glow amber. The feet relax. Pale air above, amber below, one body in two climates.",
-      "on_screen_text": null,
-      "fact_refs": [],
-      "assets": [],
-      "sfx": null,
-      "hold": false,
-      "start": null,
-      "end": null,
-      "words": [],
-      "audio": null
-    },
-    {
-      "id": "s13",
-      "template": "future-2050",
-      "period": "future",
-      "narration": "The blanket has nothing left to do. It slips away.",
-      "key_word": "slips",
-      "visual": "The blanket slides off by itself and fades. Then the base falls away too: only the columns stay, floating above a ring of light.",
-      "on_screen_text": null,
-      "fact_refs": [],
-      "assets": [],
-      "sfx": "whoosh",
-      "hold": false,
-      "start": null,
-      "end": null,
-      "words": [],
-      "audio": null
     }
   ],
   "closing": {
-    "line": "All your life, you shaped yourself to the bed. In 2050, it shapes itself to you. It never forgets a bone.",
-    "visual": "Back in the museum. The sleeper is gone, but the columns still hold the exact shape of the body.",
+    "line": "…",
+    "visual": "Back in the museum. The object alone.",
+    "motion": "The object does its strange thing once more, then stops.",
+    "pace": "slow",
+    "importance": "alta",
     "template": "end-loop",
     "assets": [],
     "start": null,
