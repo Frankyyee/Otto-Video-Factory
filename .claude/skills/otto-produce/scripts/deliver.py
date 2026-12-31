@@ -50,8 +50,8 @@ def continuity(ep, sc, script):
     jump = next((s for s in sc["scenes"] if s["template"] == "time-jump"), None) if o.today(sc) else None
     turn = (jump or next((s for s in sc["scenes"] if s["period"] != "past"), sc["scenes"][-1]))["narration"]
     cell = lambda x: x.replace("|", "/").strip()
-    variant = json.loads((o.episode_dir(ep) / "hook/hook.json").read_text())["variant"]
-    row = f"| {ep} | {cell(sc['future_object']['name'])} | {cell(chosen[1]) if chosen else '-'} | {cell(re.split(r'(?<=[.!?])\s+', turn)[-1])} | inquadratura {variant} | {cell(last)} |"
+    shot = "film" if o.is_film(ep, sc) else "inquadratura " + json.loads((o.episode_dir(ep) / "hook/hook.json").read_text())["variant"]
+    row = f"| {ep} | {cell(sc['future_object']['name'])} | {cell(chosen[1]) if chosen else '-'} | {cell(re.split(r'(?<=[.!?])\s+', turn)[-1])} | {shot} | {cell(last)} |"
     L = p.read_text("utf8").rstrip().split("\n")
     i = next((k for k, x in enumerate(L) if x.startswith(f"| {ep} |")), None)
     if i is not None:
@@ -77,10 +77,16 @@ def run():
     F.mkdir(exist_ok=True)
     tmp = F / "video.partial.mp4"
     shutil.copy(video, tmp); tmp.replace(F / "video.mp4")
-    # Copertina: Otto e l'oggetto con la chiave accesa, senza sottotitoli.
-    E = json.loads((d / "hook/hook.json").read_text())["enter"]
-    comp = c.excerpt(ep, d / "hook/cover", [("hook", 0, sc["hook"]["end"], (d / "hook/hook.html").read_text("utf8"))], 0, sc["hook"]["end"])
-    shutil.copy(c.shots(comp, [E["go"] - 0.12], d / "hook/cover/frames")[0], F / "cover.png")
+    # Copertina: Otto e l'oggetto, senza sottotitoli.
+    if o.is_film(ep, sc):
+        import film
+        comp, _, _ = film.build(ep)
+        t = sc["hook"]["words"][-1]["start"]  # l'apertura è completa e la camera non è ancora partita
+        shutil.copy(film.frames(comp, [t], comp / "frames/cover", 1, clean=True)[0], F / "cover.png")
+    else:
+        E = json.loads((d / "hook/hook.json").read_text())["enter"]
+        comp = c.excerpt(ep, d / "hook/cover", [("hook", 0, sc["hook"]["end"], (d / "hook/hook.html").read_text("utf8"))], 0, sc["hook"]["end"])
+        shutil.copy(c.shots(comp, [E["go"] - 0.12], d / "hook/cover/frames")[0], F / "cover.png")
     (F / "post.md").write_text(text, "utf8")
     continuity(ep, sc, script)
     t = o.root() / "topics.md"

@@ -12,7 +12,6 @@ Cose da sistemare quando si migliorerà l'agente indicato. Chi risolve una nota 
 
 ## editor
 - Le scene di `bed` e `door` sono icone piatte su fondi pallidi, quasi sempre viste di lato, con frecce al posto dell'azione. Non prenderle a modello.
-- Manca la procedura per generare, registrare e inserire un'immagine a pagamento: `otto-clips` copre solo i video.
 
 ## capo
 - Dopo il sì a una spesa va acceso `final_enabled` in `config.json`, altrimenti nulla parte.
