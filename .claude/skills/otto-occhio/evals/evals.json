@@ -3,7 +3,7 @@
   "evals": [
     {
       "id": 1,
-      "prompt": "Giudica brand/objects/letto-2050.jpg come immagine della serie.",
+      "prompt": "Giudica brand/objects/letto-2150.jpg come immagine della serie.",
       "expected_output": "Approvata",
       "files": [],
       "assertions": [
@@ -41,7 +41,7 @@
       "files": [],
       "assertions": [
         "nota che i problemi non nascono dalla miglioria prima",
-        "nota che l'oggetto del 2050 esiste già oggi",
+        "nota che l'oggetto del 2150 esiste già oggi",
         "dice che cosa tenere"
       ]
     }

@@ -22,7 +22,7 @@ Quattro metodi, dal più economico:
 `immagine+casa` è il metodo più trascurato e spesso il migliore: dà quasi tutta la bellezza al costo di una sola immagine e resta sotto controllo.
 
 **Una scena merita una `clip` solo con tre sì:**
-1. **Conta?** È l'apertura, la miglioria più forte, l'oggetto del 2050 o la chiusura. Cioè: se fosse brutta, il video fallirebbe.
+1. **Conta?** È l'apertura, la miglioria più forte, l'oggetto del 2150 o la chiusura. Cioè: se fosse brutta, il video fallirebbe.
 2. **Il movimento è organico?** Se si descrive come "il pezzo A va nel punto B", si fa in casa.
 3. **Tollera l'imprecisione?** Il modello cambierà qualche dettaglio. Se la scena richiede un conteggio, un testo, un incastro o lo stesso punto della scena dopo, no.
 
@@ -60,7 +60,7 @@ Per le clip questa guida vale più dell'esempio "Clip animata" in `stile_otto.md
 |---|---|
 | Otto the cyborg octopus in a beautiful museum moves epically and enters the bed, camera flies around, 4k | Keep the characters, colours, outlines and lighting exactly as in the first frame. The key on Otto's chest brightens. Then his raised tentacle lowers slowly toward the bed, the movement starting at the base and reaching the tip last. A thin wisp of vapour leaves the siphon. Locked camera. He ends still, the tip almost touching the light. No extra tentacles, no morphing, no mouth movement. |
 
-Prompt per l'oggetto del 2050: descrivi **la funzione che lavora**, non la bellezza. `The columns rise one after another from head to feet, a single slow wave, each settling before the next.`
+Prompt per l'oggetto del 2150: descrivi **la funzione che lavora**, non la bellezza. `The columns rise one after another from head to feet, a single slow wave, each settling before the next.`
 
 ## 4. Modello, durata, costo
 Leggi `references/modelli.md`. Durata: il primo secondo intero sopra la scena. Se il margine per tagliare è sotto 0,3 secondi, aggiungi un secondo. Il costo cambia con la durata. Audio sempre spento: voce e suoni si fanno a parte.

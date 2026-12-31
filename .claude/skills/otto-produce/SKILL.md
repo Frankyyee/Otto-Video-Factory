@@ -5,7 +5,7 @@ description: "Manuale di produzione del director e dell'editor: comandi, passagg
 
 # otto-produce
 
-Porta un argomento fino al video consegnato: storia, copione, voce, disegni, apertura, montaggio, controllo, consegna. Ricorda che cosa è già fatto e riparte da lì.
+Porta un argomento fino al video consegnato: storia, copione, voce, film, controllo, consegna. Ricorda che cosa è già fatto e riparte da lì.
 
 ## Chi la usa
 Il `director`, che guida, e l'`editor`, che esegue. Se stai parlando con Francesco sei il capo: usa `otto-capo` e affida l'episodio al `director`.
@@ -30,7 +30,7 @@ Dalla cartella principale. `P` indica `python3 .claude/skills/otto-produce/scrip
    - `FERMO: …` leggi la causa, correggila nella skill o nella scena responsabile, poi `P next`. Dopo due tentativi si blocca: chiudi con `BLOCCO:`. Corretta la causa, `P retry <episodio>`.
    - `ERRORE: …` il comando non è valido o manca un file: il messaggio dice che cosa fare.
    - `FATTO: …` vai al punto 6.
-   **Lancia sempre `P` in primo piano e aspetta l'ultima riga** (tempo massimo del comando: 10 minuti; il montaggio ne richiede 2-4). In sottofondo il turno finisce prima del video e la produzione si interrompe a metà. Il lavoro è finito solo quando leggi `FATTO`: "il montaggio sta girando" non è una consegna.
+   **Aspetta sempre l'ultima riga di `P`.** Il montaggio di un film può superare i 10 minuti, il limite di un comando in primo piano: in quel caso lancialo in sottofondo e resta in attesa della fine, senza chiudere il turno come se fosse pronto. Il lavoro è finito solo quando leggi `FATTO`: "il montaggio sta girando" non è una consegna.
 3. **Non fermarti a chiedere conferme** in modalità draft: è gratuita e tutto si può rifare. Fermati solo se serve una decisione di Francesco o se il blocco resta dopo due tentativi.
 4. **Approvazioni:** storia e copione vanno avanti solo dopo `P approve <episodio> story|script --note "…"`. Per il copione serve prima `production.md` (skill `otto-clip`). `P reject` li rimanda. Se il testo cambia dopo il sì, serve un nuovo giudizio. La lavagna `ledger/board.html` mostra tutto dal vivo.
 5. **Giudizio visivo:** quando richiesto, segui `references/controllo-visivo.md`. Guarda davvero le tavole e vota. Sotto 4 correggi solo la parte responsabile. Massimo due giri: se resta debole decide Francesco, non si consegna da solo.
@@ -41,6 +41,9 @@ Dalla cartella principale. `P` indica `python3 .claude/skills/otto-produce/scrip
 
 ### Come decide che cosa rifare
 Per ogni passaggio salva in `status.json` l'impronta dei file in ingresso. Se non cambiano, il passaggio non si ripete. Se cambi una scena, si rifanno solo i passaggi che la usano. `P status <episodio>` mostra stato, durata e numero di esecuzioni.
+
+### Film ed episodi vecchi
+Un episodio con `film/film.js` è un film unico: i passaggi `art` e `animate` usano `otto-art` e `otto-animate`, `hook` non fa nulla perché l'apertura è dentro il film. `bed` e `door` usano ancora i disegni SVG.
 
 ## Modalità final
 Spenta. Si parte sempre dalla prova gratuita approvata.

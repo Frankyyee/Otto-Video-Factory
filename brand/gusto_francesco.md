@@ -12,12 +12,14 @@ Registro dei suoi giudizi. Serve al director per decidere come deciderebbe lui, 
 | G2 | Minimale ma incredibile: poche cose, curate, e almeno una impossibile oggi | sai dire in una frase qual è la cosa impossibile, e la vedi senza leggerla | decisione, `STATO.md` |
 | G3 | No a macchinari complicati | niente pannelli, cavi, schermi o pezzi senza funzione visibile | decisione, `STATO.md` |
 | G4 | Otto è quello di `otto-reference.png`: non si ridisegna | testa all'indietro, pieghe, occhio severo, chiave, otto tentacoli | decisione, `STATO.md` |
-| G5 | L'oggetto del 2050 non ha telaio né struttura se può farne a meno | togli ogni pezzo che regge e basta | letto approvato |
+| G5 | L'oggetto del 2150 non ha pezzi inutili: un telaio o una base restano solo se fanno qualcosa | togli ogni pezzo che regge e basta | letto approvato, poi G7 e G8 |
+| G7 | Ogni forma ha un perché: "devono essere gli oggetti per forza spiegare il perche e diventato cosi" | per ogni pezzo strano una scena dice perché serve, che tecnologia usa, che cosa migliora | commento del 31 dicembre 2026 |
+| G8 | "non farli sospesi contro la gravita per forza" | l'oggetto poggia, pende o è fissato; se è sospeso, la storia dice che cosa lo regge | commento del 31 dicembre 2026 |
 | G6 | Il video parte dall'oggetto di oggi, non dalla storia antica | la prima scena mostra ciò che lo spettatore ha in casa | decisione, `STATO.md` |
 
 ## Immagini approvate: il metro
 - `brand/otto-reference.png`: volume, pieghe, luce calda, riflessi sul pavimento, sfondo profondo ma calmo.
-- `brand/objects/letto-2050.jpg` e `letto-2050-vuoto.jpg`: una sola idea impossibile, fondo più scuro dell'oggetto, luce che racconta (azzurro e ambra).
+- `brand/objects/letto-2150.jpg` (stile approvato; questa versione, che poggia a terra, è una proposta da confermare): una sola idea impossibile, fondo più scuro dell'oggetto, luce che racconta (azzurro e ambra).
 
 Che cosa hanno in comune, ed è osservazione del director, non parole sue: fondo a mezzi toni e non bianco, una fonte di luce riconoscibile, materiali diversi, profondità su tre piani, un solo protagonista.
 

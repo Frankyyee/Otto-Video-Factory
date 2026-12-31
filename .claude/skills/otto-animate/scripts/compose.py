@@ -43,12 +43,6 @@ def object_svg(ep):
     return o.episode_dir(ep) / "assets/object-2050.svg"
 
 
-def clip_file(ep, scene):
-    """La clip generata di una scena, se c'è (skill otto-clips). Altrimenti si usa il disegno."""
-    p = o.episode_dir(ep) / f"clips/{scene}.mp4"
-    return p if p.is_file() else None
-
-
 def plan(ep, sc):
     """Una scheda per ogni scena: durata, camera, transizioni, parola chiave."""
     cfg, S, out = o.config(), sc["scenes"], []
@@ -83,7 +77,7 @@ def plan(ep, sc):
         n = s["end"] - s["start"]
         nxt = seams[i + 1]
         out.append({
-            "id": s["id"], "pre": f"{s['id']}-", "template": "clip" if clip_file(ep, s["id"]) else s["template"], "period": s["period"], "start": s["start"],
+            "id": s["id"], "pre": f"{s['id']}-", "template": s["template"], "period": s["period"], "start": s["start"],
             "len": round(n, 4), "total": round(n + nxt[1], 4), "key": round(min(max(key_time(s), 0.25), n - 0.1), 4),
             "words": [{"text": w["text"], "start": round(w["start"] - s["start"], 3)} for w in s["words"]],
             "cam": [cams[i], cams[i + 1]], "in": dict(kind=seams[i][0], d=seams[i][1]), "out": dict(kind=nxt[0], d=nxt[1]),
@@ -148,8 +142,6 @@ def scene_html(ep, c, variant=None):
     if c["id"] == "closing":
         data.update(variant=variant, lock=lock(ep))
         body = {"MUSEUM": museum(ep, "closing-")}
-    elif c["template"] == "clip":
-        body = {"CLIP": f"assets/clips/{c['id']}.mp4", "TOTAL": str(c["total"])}
     else:
         body = {"BACKDROP": backdrop(c["period"], c["pre"] + "bg-"), "ART": inner(o.root() / c["art"], c["pre"])}
         if c["template"] == "time-jump":

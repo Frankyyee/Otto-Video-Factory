@@ -10,7 +10,7 @@ Serve a dare un giudizio che regge anche davanti a Francesco. I primi due episod
 **Non usarla** per correggere il lavoro (lo fa chi l'ha creato) né per i controlli tecnici di durata, volume e formato (`qc.py`).
 
 ## Prima di guardare
-Leggi `brand/gusto_francesco.md`. Apri `brand/otto-reference.png` e `brand/objects/letto-2050.jpg`: sono il metro. Guardali **prima** del lavoro da giudicare e non leggere ancora voti, note o spiegazioni di chi l'ha fatto: ti direbbero che cosa vedere.
+Leggi `brand/gusto_francesco.md`. Apri `brand/otto-reference.png` e `brand/objects/letto-2150.jpg`: sono il metro. Guardali **prima** del lavoro da giudicare e non leggere ancora voti, note o spiegazioni di chi l'ha fatto: ti direbbero che cosa vedere.
 
 ## Giudicare immagini e fotogrammi
 1. **Affianca:** `python3 .claude/skills/otto-occhio/scripts/confronta.py <immagini>`. Per un video: `--video <file> --t 1 12.5 40`. Apri la tavola che crea.
@@ -23,7 +23,7 @@ Leggi `brand/gusto_francesco.md`. Apri `brand/otto-reference.png` e `brand/objec
 4. **Allarmi dello script.** Pallore e vuoto sono indizi, non sentenze: un allarme va spiegato guardando l'immagine, e l'assenza di allarmi non dimostra che sia bella.
 5. **Vota** con la scala qui sotto e scrivi le note.
 
-Per un video, prima scorri le tavole di `qc.py` senza leggere i sottotitoli e racconta la storia che vedi. Se il tuo racconto non coincide con il copione, la chiarezza non supera 3. Poi apri a grandezza piena **almeno cinque** fotogrammi: apertura, difetto più forte, miglioria più forte, oggetto del 2050, chiusura.
+Per un video, prima scorri le tavole di `qc.py` senza leggere i sottotitoli e racconta la storia che vedi. Se il tuo racconto non coincide con il copione, la chiarezza non supera 3. Poi apri a grandezza piena **almeno cinque** fotogrammi: apertura, difetto più forte, miglioria più forte, oggetto del 2150, chiusura.
 
 ## La scala
 Il voto misura la distanza dal riferimento, non il miglioramento rispetto a prima.
@@ -39,7 +39,7 @@ Il voto misura la distanza dal riferimento, non il miglioramento rispetto a prim
 **Tetti.** Valgono anche se il resto è ottimo:
 - Accanto al riferimento sembra un'altra serie: bellezza e coerenza massimo 2.
 - Fondo vuoto o quasi bianco che occupa più di metà immagine: bellezza massimo 2.
-- Oggetto del 2050 che potrebbe stare in un negozio di oggi: bellezza massimo 3, e va detto al capo.
+- Oggetto del 2150 che potrebbe stare in un negozio di oggi: bellezza massimo 3, e va detto al capo.
 - Otto diverso dal riferimento, tentacoli non otto o fusi: coerenza massimo 2.
 - Frecce, simboli o fumetti al posto dell'azione: chiarezza massimo 3. L'azione si mostra, non si indica.
 
@@ -57,7 +57,7 @@ Leggi `references/storia-e-copione.md`.
 ## Scrivere una nota
 Ogni nota ha quattro parti. Massimo cinque note per giro, dalla più grave: con venti note chi corregge non sa da dove cominciare.
 
-> **Dove:** s14, da 48 a 53 s. **Che cosa non va:** il letto del 2050 è una vaschetta bianca su fondo bianco, a 200 pixel sparisce. **Perché conta:** è il momento in cui lo spettatore deve dire "com'è possibile?". **Risultato da ottenere:** fondo almeno a mezzo tono, corpo sospeso da qualcosa che si vede lavorare. Una strada: le colonnine di `letto-2050.jpg`.
+> **Dove:** s14, da 48 a 53 s. **Che cosa non va:** il letto del 2150 è una vaschetta bianca su fondo bianco, a 200 pixel sparisce. **Perché conta:** è il momento in cui lo spettatore deve dire "com'è possibile?". **Risultato da ottenere:** fondo almeno a mezzo tono, corpo sospeso da qualcosa che si vede lavorare. Una strada: le colonnine di `letto-2150.jpg`.
 
 - Descrivi il **risultato**, la strada è un esempio: chi fa il lavoro può trovarne una migliore.
 - Vietato "più bello", "più dinamico", "più curato" senza dire che cosa cambia nell'immagine.

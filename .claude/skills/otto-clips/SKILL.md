@@ -1,47 +1,51 @@
 ---
 name: otto-clips
-description: "Genera con Higgsfield le poche scene di un episodio di Otto che servono come clip video e le inserisce nel montaggio. Da usare quando il piano di produzione prevede clip generate, per il loro preventivo, per importarle o per tornare al disegno."
+description: "Prepara, controlla e inserisce nel film di Otto le clip generate con Kling o Higgsfield, facendole sembrare lo stesso cartone. Da usare quando il director ha deciso una clip generata, per chiedere un preventivo o per valutare una clip arrivata."
 ---
 
 # otto-clips
 
-Sostituisce il disegno di 2-3 scene con una clip generata. Tutto il resto del video resta com'è. Se una clip non riesce, si torna al disegno senza perdere nulla.
+Una clip generata serve solo dove un movimento organico è difficile da animare: Otto che nuota o si comprime, una persona che si alza. Oggetti che si trasformano, spaccati e spiegazioni si fanno in casa: lì servono precisione e continuità.
+
+Le scene le decide il director con `otto-clip`, che scrive il piano. Questa skill le prepara, le genera e le mette nel film.
 
 ## Collegamento
-Higgsfield si usa con il **collegamento (connettore) di Claude**, senza chiavi: spende i crediti del piano di Francesco. Se gli strumenti `Higgsfield` non ci sono, chiedigli di aprire Claude, **Customize → Connectors**, aggiungere un connettore personalizzato con `https://mcp.higgsfield.ai/mcp`, accedere e attivarlo in questa chat.
+Higgsfield si usa con il **connettore di Claude**, senza chiavi: spende i crediti del piano di Francesco e contiene anche i modelli Kling. Se gli strumenti `Higgsfield` non ci sono, chiudi con `BLOCCO:` e la soluzione per Francesco: in Claude, **Customize → Connectors**, connettore personalizzato `https://mcp.higgsfield.ai/mcp`, accesso, poi attivarlo in questa chat.
 
-I nomi degli strumenti hanno un prefisso che cambia: cerca `generate_video`, `estimate_video_cost`, `media_upload`, `media_confirm`, `jobs_wait`, `balance`.
-
-## Quali scene
-Solo movimento difficile da animare in casa: Otto che si muove, la miglioria più forte, l'oggetto finale. Mai la prima scena. Mai le spiegazioni tecniche con pezzi precisi: lì il disegno è più chiaro e la clip sbaglia i dettagli.
+## Regola d'oro
+Prima esiste la versione fatta in casa, già nel film. La clip la copre soltanto. Se manca, costa troppo o è brutta, il video è comunque completo.
 
 ## Procedura
 `C` = `python3 .claude/skills/otto-clips/scripts/clips.py`
 
-1. **Piano.** Scrivi `episodes/<id>/clips/clips.json`, poi `C plan <id>`:
-```json
-{"clips": [{"scene": "s08", "why": "il gel che cresce è il cuore del video", "image": "episodes/bed-2150/clips/s08.start.png",
-  "prompt": "…", "model": "kling3_0", "seconds": 5, "credits": null}]}
-```
-2. **Immagine di partenza.** È un'immagine approvata nello stile di `brand/stile_otto.md`, verticale. È lei a garantire che clip e disegni sembrino lo stesso cartone.
-3. **Prompt.** In inglese: un solo movimento, camera quasi ferma, poi `keep the exact same 2D cartoon style, outlines and colours, no new objects, no text`. Per Otto aggiungi che i tentacoli restano otto e separati.
-4. **Costo.** `estimate_video_cost` non spende. Scrivi il numero in `credits`, poi `produce.py quote <id>` e porta il totale a Francesco.
-5. **Permesso.** Dopo il suo sì in `approvals.json`: `C allow <id> <scena>`. Se dice no, fermati.
-6. **Genera una volta.** Carica l'immagine (`media_upload`, invio del file, `media_confirm`). Poi `generate_video` con `model`, `aspect_ratio: "9:16"`, `duration`, `count: 1`, immagine con ruolo `start_image` e, se il modello lo prevede, `sound: "off"`. Poi `jobs_wait`.
-7. **Segna subito la spesa:** `python3 .claude/skills/otto-produce/scripts/spend.py record <id> higgsfield <modello>:<scena> <crediti> ok` oppure `failed`.
-8. **Importa:** `C add <id> <scena> <indirizzo o file>`. La clip viene ritagliata, portata a 1080x1920 e adattata alla durata della scena. Serve prima la voce.
-9. **Guarda i fotogrammi.** Scarta (`C drop`) se i tentacoli non sono otto, se due si fondono, se i contorni tremano, se cambia il viso o la forma dell'oggetto.
-10. `produce.py next <id>` rimonta il video.
+1. **Piano.** Il director decide in `production.md`; tu scrivi `episodes/<id>/film/clips.json` con inizio e fine agganciati alle parole. Formato: `C --help`. `C status <id>` mostra tutto.
+2. **Fotogrammi.** `C frames <id> <clip>` salva `first.png` e `last.png` dal nostro film, senza scritte. Guardali: se sono deboli, correggi prima il film.
+3. **Richiesta.** `C brief <id> <clip>`. Un solo soggetto, una sola azione, camera ferma o un solo movimento lento. Regole in `references/richieste.md`.
+4. **Preventivo.** Leggi il costo vero sull'account (`estimate_video_cost` non spende), mai a memoria, e scrivilo in `quote` nel piano. Riferisci al director una cifra unica per tutte le clip. **Fermati e aspetta il sì di Francesco.**
+5. **Via libera.** Il capo registra il sì con `capo.py si <id> spesa --servizio higgsfield …`. `C guard <id> <clip> --credits N` lo verifica: senza "VIA LIBERA" non si genera.
+6. **Genera una volta sola**, alla qualità approvata: `media_upload`, invio del file, `media_confirm`, poi `generate_video` con `aspect_ratio: "9:16"`, `count: 1`, primo fotogramma come `start_image`, audio spento, e `jobs_wait`. Controlla i nomi dei campi sullo strumento. Se fallisce: `C failed <id> <clip> --credits N`, controlla sull'account se è partita, riferisci. Non riprovare da solo.
+7. **Importa.** `C ingest <id> <clip> file.mp4 --credits N` registra la spesa, porta a 30 fotogrammi, toglie l'audio, uniforma i colori ai nostri e misura i difetti.
+8. **Guarda** `film/clips/<clip>/sheet.png`, poi `C accept` oppure `C reject` con una nota. Solo le clip accettate entrano nel video.
 
-## Regole
-- Mai ripetere da solo una generazione fallita o brutta: è un'altra spesa. Chiedi a Francesco.
-- Il disegno della scena resta obbligatorio: è l'alternativa gratuita.
-- Una clip buona e riutilizzabile va copiata in `library/clips/` con una riga di descrizione.
+Il sì vale per il totale approvato, ripetizioni comprese. Una clip brutta non si rigenera da sola: serve l'ok del director e devono restare crediti approvati.
+
+## Si scarta se
+- i tentacoli non sono otto, due si fondono, il viso o le mani cambiano;
+- i contorni tremano, cambiano spessore, o lo stile diventa 3D o fotografico;
+- appare un oggetto nuovo, o l'oggetto cambia forma;
+- l'inizio o la fine non combaciano con il nostro film.
+
+## Provare senza spendere
+`C ingest <id> <clip> prova.mp4 --trial` esegue tutti i controlli su un file qualsiasi. Non registra spese e la clip non può essere accettata.
+
+## File in uscita
+`film/clips.json`, `film/clips/<clip>/{first.png,last.png,brief.txt,matched.mp4,sheet.png}`.
 
 ## Errori frequenti
 
 | Sintomo | Soluzione |
 |---|---|
-| La clip non si scarica | La rete dell'ambiente blocca il sito: aggiungi quello indicato nel messaggio, oppure Francesco carica il file in chat |
-| "ultimo fotogramma fermo" | La clip è più corta della scena: la prossima volta chiedila più lunga |
-| "Spesa bloccata" | Manca il sì, l'importo è superiore a quello approvato o la versione finale è spenta |
+| "Spesa bloccata" | Manca il sì di Francesco a quella cifra, i crediti approvati sono finiti o la versione finale è spenta. Non scrivere tu in `approvals.json` |
+| La clip non si scarica | La rete dell'ambiente blocca il sito: chiudi con `BLOCCO:` e il nome del sito, oppure Francesco carica il file in chat |
+| "I tempi della voce sono cambiati" | Ripeti `ingest` sul file originale: non serve rigenerare |
+| "la fine non combacia" | Accorcia la clip nel piano, o torna alla versione in casa |

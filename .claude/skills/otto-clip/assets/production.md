@@ -16,6 +16,7 @@ Metodo: `casa`, `libreria`, `immagine+casa`, `clip`.
 
 - **Modello:** kling3_0, std, sound off
 - **Durata:** 5 s
+- **Nel film:** da TODO a TODO, agganciato alle parole, per esempio da `s07.turn-0.4` a `s07.still`
 - **Immagine di partenza:** brand/objects/TODO.jpg
 - **Immagine finale:** nessuna
 - **Prompt:** TODO

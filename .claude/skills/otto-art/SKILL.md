@@ -1,54 +1,69 @@
 ---
 name: otto-art
-description: "Disegna in SVG gli oggetti, i personaggi e gli ambienti di un episodio di Otto, nello stile ufficiale e già divisi in livelli animabili. Da usare per creare, correggere o riusare elementi visivi della serie."
+description: "Prepara le immagini di un episodio di Otto: ritaglia quelle approvate in pezzi animabili, ricostruisce gli sfondi, disegna oggetti e luoghi in 3D cartone nello stile ufficiale. Da usare per creare, correggere o riusare elementi visivi della serie."
 ---
 
 # otto-art
 
-Disegna una scena SVG per ogni momento del racconto, con i pezzi già separati e le istruzioni di movimento scritte accanto. Il montaggio la anima senza codice nuovo.
+Le immagini approvate sono il punto di partenza, non un'ispirazione: si ritagliano e si muovono. Ciò che deve trasformarsi si costruisce in 3D con lo stesso contorno e la stessa luce.
 
 ## Quando usarla
-- Servono i disegni di un episodio, o uno va corretto.
-- Serve un elemento riutilizzabile: persona, luogo, oggetto del museo.
+- Servono le immagini di un episodio, o una sembra semplice, bianca, da icona.
+- Serve un luogo, una persona o un oggetto da riusare.
 
-**Non usarla** per cambiare tempi, sottotitoli o transizioni (`otto-animate`), né per l'inquadratura dell'apertura (`otto-hook`).
+**Non usarla** per movimento e montaggio (`otto-animate`) né per le clip generate (`otto-clips`).
 
 ## File in ingresso
-`episodes/<id>/scenes.json` con i tempi già scritti da `otto-voice`, `brand/stile_otto.md`, `brand/tokens.css`, `library/index.json`.
+`scenes.json` con i tempi, `production.md`, `brand/stile_otto.md`, `brand/otto-reference.png`, `brand/objects/`, `brand/plates/`, `library/`.
 
 ## Procedura
-1. **Leggi** `references/linguaggio-scene.md`: coordinate, gruppi obbligatori, azioni. È il contratto con il montaggio. Per lo stile leggi le sezioni 2, 5, 6 e 7 di `brand/stile_otto.md`.
-2. **Elenca** per ogni scena gli elementi necessari. Cerca prima quelli pronti: `python3 .claude/skills/otto-art/scripts/library.py search bed night`.
-3. **Disegna prima l'oggetto del 2150** in `episodes/<id>/assets/object-2050.svg`. Compare in apertura, nell'ultima scena futura e in chiusura: se non è forte lui, non lo è il video. Il dettaglio strano sta al centro, con spazio vuoto attorno.
-4. **Fissa la griglia dell'oggetto:** stesso centro, stesso ingombro, stessi punti d'appoggio in tutte le versioni. Così passato, oggi e 2150 si trasformano l'uno nell'altro senza salti.
-5. **Disegna le scene** `s01.svg`, `s02.svg`… Una scena che continua la precedente parte da dove l'altra è finita: stessi pezzi, stesse posizioni. I pezzi ripetuti vanno in `assets/parts/` o in `library/` e si richiamano con `data-include`.
-6. **Collega e controlla:**
-   ```
-   python3 .claude/skills/otto-art/scripts/library.py assign <id>
-   python3 .claude/skills/otto-art/scripts/lint_svg.py <id>
-   python3 .claude/skills/otto-art/scripts/render_preview.py <id>
-   ```
-7. **Guarda davvero** `assets/preview/sheet.png` (inizio, azione, fine di ogni scena) e `assets/preview/small.png` (a 200 pixel). Apri a grandezza piena almeno tre scene, compreso l'oggetto del 2150 in `closing.png`. Correggi e ripeti finché la storia si capisce senza audio.
-8. **Registra** ciò che può servire ancora: `library.py add file.svg --id places/forge --tags forge,past --description "…"`.
+`X` = `python3 .claude/skills/otto-art/scripts/cutout.py`
 
-## File in uscita
-`episodes/<id>/assets/s*.svg`, `object-2050.svg`, eventuali `parts/`, `preview/`. In `scenes.json`: solo `assets`.
+1. **Guarda** i riferimenti approvati e leggi le sezioni 2, 5, 6 e 7 di `brand/stile_otto.md`.
+2. **Decidi per ogni elemento:**
+
+| Elemento | Come si fa |
+|---|---|
+| Otto, persone, luoghi già approvati | ritaglio: già pronti in `brand/plates/` |
+| Oggetto che si trasforma, si apre, si smonta | 3D cartone nel film: `solid`, `box`, `sheet` |
+| Tessuti, liquidi, aria | superfici piegate: `sheet` |
+| Qualcosa che manca e non si può costruire bene | dillo al director: serve un'immagine nuova da approvare |
+
+3. **Prima l'oggetto del 2150.** Se non è forte lui, non lo è il video. Deve avere una cosa chiaramente impossibile oggi, un perché per ogni pezzo (campo `tech`) e pochi elementi, tutti curati.
+4. **Ritaglia:** `X cut immagine.png --on x,y x,y --off x,y --width 900 -o episodes/<id>/film/assets/nome.webp`. I punti `--on` stanno dentro il soggetto, `--off` sullo sfondo. Guarda la `-prova.jpg`: riccioli, dita, spazi fra i pezzi.
+5. **Ricostruisci lo sfondo** dietro al soggetto tolto: `X empty immagine.png --mask nome-maschera.png -o sfondo.webp`
+6. **Se qualcuno poggia su qualcosa:** `X profile nome.webp` scrive le curve del corpo, così l'oggetto lo tocca davvero.
+7. **Prova dentro il film**, mai da sola: `film.py frames <id> --at … --full`. Un'immagine bella da sola può stonare accanto al resto.
+8. **Conserva** ciò che serve ancora: luoghi e oggetti in `library/sets/`, fondali approvati in `brand/plates/`. Cancella `-maschera.png` e `-prova.jpg` quando hai finito.
+
+## Perché un'immagine sembra povera, e come si corregge
+
+| Si vede | Si corregge |
+|---|---|
+| Bianco piatto | Colore dell'ombra diverso da quello della luce, sfumatura leggera, riflesso su un lato |
+| Forma da icona | Spessore vero, spigoli arrotondati, un secondo materiale, una cucitura o un bordo |
+| Galleggia | Ombra a contatto più scura, un po' di colore del pavimento riflesso sotto |
+| Si perde nello sfondo | Fondo più scuro o più tenue, controluce sul bordo |
+| Vuota | Primo piano e sfondo, non altri oggetti al centro |
+| Oggetto già in vendita | Manca l'impossibile: qualcosa che cambia forma, si alza o sparisce, e si vede lavorare. Sospeso solo se la storia dice che cosa lo regge |
 
 ## Controlli prima di consegnare
-- `lint_svg.py` senza errori: colori di palette, gruppi del modello, niente testo o immagini, meno di 300 KB.
-- A 200 pixel si riconoscono oggetto e azione.
-- L'oggetto del 2150 si capisce senza spiegazioni.
-- Il blu compare solo sui problemi, l'oro solo sulle soluzioni.
-- Le persone si posano o si alzano con calma: se cadono dall'alto diventano comiche e la tensione si rompe.
-- Niente di importante sopra y 420 (c'è l'etichetta) né sotto y 1230 (ci sono i sottotitoli).
+- Otto è identico a `brand/otto-reference.png`: otto tentacoli, chiave, sguardo severo.
+- Contorni dello stesso spessore ovunque e una sola direzione della luce.
+- Blu solo sui problemi, oro solo sulle soluzioni.
+- A 200 pixel di larghezza si riconoscono oggetto e azione.
+
+## File in uscita
+`episodes/<id>/film/assets/`, `library/sets/`, `brand/plates/`.
 
 ## Errori frequenti
 
 | Sintomo | Soluzione |
 |---|---|
-| Un pezzo sparisce o parte dal punto sbagliato | Manca `data-pivot`, oppure il `transform` è sullo stesso gruppo di `data-act`: mettili su due gruppi annidati |
-| "comandi diversi" in una fusione | `d` e `data-to` devono avere gli stessi comandi nello stesso ordine: dividi una curva in due |
-| Salto tra due scene | La seconda non parte dallo stato finale della prima: copia le posizioni dopo le `move` |
-| Tutto fermo a metà scena | Aggiungi un movimento continuo leggero: `breathe`, `bob`, `pulse` |
-| Il disegno sembra un'icona | Aggiungi una sola ombra e un solo riflesso per materiale, non altri dettagli |
-| L'etichetta copre un arredo | Sposta l'arredo di lato, non l'etichetta |
+| Il ritaglio prende anche lo sfondo | Aggiungi punti `--off` proprio lì |
+| Manca un pezzo | Aggiungi un punto `--on` su quel pezzo |
+| Lo sfondo ricostruito è macchiato | Zona troppo grande: ricostruisci metà e specchia, o coprila con un primo piano |
+| Mancano OpenCV o i modelli | `bash scripts/setup.sh`; serve l'accesso a huggingface.co la prima volta |
+
+## Episodi vecchi
+`bed` e `door` usano disegni SVG a livelli: `references/linguaggio-scene.md`, `library.py`, `lint_svg.py`, `render_preview.py`.

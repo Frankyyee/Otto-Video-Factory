@@ -3,32 +3,26 @@
 Aggiornato: 31 dicembre 2026
 
 ## Fatto
-- Sei agenti in `.claude/agents/` e otto skill `otto-*`.
-- `story-writer` rifatto, con la nuova skill `otto-story`. Provato su `umbrella-2150`, `shoe-2150`, `toilet-2150`, `glasses-2150`.
-- Il controllo delle storie chiede anche curiosità, obiezione, stati dell'oggetto, prove e un perché per ogni forma.
-- `director` riscritto, con due skill nuove: `otto-occhio` (giudicare) e `otto-clip` (dove spendere, prompt, costi). Il gusto di Francesco è in `brand/gusto_francesco.md`.
-- Un video con voti sotto 4 non si consegna più da solo dopo due giri: decide Francesco. Il copione si approva solo con `production.md`.
-Aggiornato: 30 dicembre 2026
-
-## Fatto
-- Sei agenti in `.claude/agents/` e sette skill `otto-*`.
-- `capo` riscritto, con la skill `otto-capo`: stato letto dai file, decisioni e sì registrati, avvisi su crediti e lavori interrotti.
-- I sì di Francesco sono un blocco vero: senza, `spend.py guard` ferma le spese e `capo.py pubblicabile` ferma gli invii. Se video o testi cambiano, il sì decade.
+- Tutti e sei gli agenti in `.claude/agents/` sono stati riscritti, con tredici skill `otto-*`. Ognuno è stato provato da solo, non ancora insieme agli altri.
+- `story-writer`, con la skill `otto-story`. Provato su `umbrella-2150`, `shoe-2150`, `toilet-2150`, `glasses-2150`. Il controllo chiede anche curiosità, obiezione, stati dell'oggetto, prove e un perché per ogni forma.
+- `script-writer`, provato su tre storie. Copioni in `_archivio/prove-copioni/`, da approvare: sono precedenti alla regola del perché e della tecnologia, quindi valgono come esempi di tono.
+- `director`, con `otto-occhio` (giudicare) e `otto-clip` (dove spendere, prompt, costi). Il gusto di Francesco è in `brand/gusto_francesco.md`. Il copione si approva solo con `production.md`. Un video con voti sotto 4 dopo due giri lo decide Francesco.
+- `editor`. Ogni episodio nuovo è un solo film dentro HyperFrames: Otto approvato ritagliato e animato, oggetti 3D disegnati come il cartone, ogni azione agganciata a una parola. `otto-clips` mette nel film le clip di Higgsfield; `otto-voice` ha i suoni di scena e può importare una voce fatta altrove.
+- `social-manager`, con `otto-social` e `otto-results`: vedi sotto.
+- `capo`, con `otto-capo`: stato letto dai file, decisioni registrate, avvisi su crediti e lavori interrotti.
+- **I sì di Francesco stanno in un solo registro**, `approvals.json` di ogni episodio, e sono un blocco vero: senza, `spend.py guard` ferma le spese e `social.py begin` ferma gli invii. Se il video cambia, il sì decade.
 - Passaggi tra gli agenti allineati, con una prova automatica: `.claude/skills/otto-capo/scripts/prova_passaggi.py`.
-- Approvazioni del director, lavagna `ledger/board.html`, conferma prima delle spese.
-- Episodi di prova `bed` e `door`, con la struttura vecchia che partiva dalla storia antica.
-- `bed-2150`: storia e copione nuovi, con perché, tecnologia e vantaggio per ogni miglioria. Da giudicare. `bed-2050` è superato.
+- `bed-2050`: video di prova gratuito fatto con il nuovo editor. Aspetta i commenti di Francesco. La sua storia è superata da `bed-2150`.
+- `bed-2150`: storia e copione con perché, tecnologia e vantaggio per ogni miglioria. Il copione non passa ancora `script_check.py`.
+- `bed` e `door`: prove vecchie, che partivano dalla storia antica.
 - Immagine approvata: Otto senza oggetti sullo sfondo. Letto del 2150 (`brand/objects/letto-2150.jpg`): proposta, da confermare.
-- Collegamento a ElevenLabs per la voce finale e skill `otto-clips` per le clip di Higgsfield. Spenti: servono chiave, voce, piano e il sì alla spesa.
-- `script-writer` riscritto e provato su tre storie. Copioni in `_archivio/prove-copioni/`, da approvare. Il copione di `bed-2150` va riscritto con le regole nuove: non passa `script_check.py`.
 
 ## Prossimi passi, in ordine
-1. ~~Migliorare `story-writer`~~ fatto. Ombrello e occhiali usano entrambi le lamelle: non pubblicarli vicini
-2. Migliorare `script-writer`
-3. Migliorare `director`
-4. Prova gratuita di `bed-2150`, poi migliorare `editor`
-5. Prima prova a pagamento: 2-3 clip con Higgsfield (contiene anche i modelli Kling)
-6. `social-manager`, poi `capo`
+1. Commenti di Francesco sul video di prova `bed-2050` e sui copioni di prova
+2. Riscrivere il copione di `bed-2150` con le regole nuove dello `script-writer`
+3. Prova gratuita completa di `bed-2150`: è la prima volta che gli agenti lavorano insieme
+4. Prima prova a pagamento, con preventivo: voce finale e 2-3 clip con Higgsfield
+5. Collegare i social
 
 ## Decisioni di Francesco
 - Un agente per chat.
@@ -43,7 +37,7 @@ Aggiornato: 30 dicembre 2026
 - Abbonamento mensile per generare clip, dopo una prova.
 
 ## Da decidere
-- Un solo museo per tutte le scene: quello caldo di Otto (proposto) o quello grigio-azzurro del letto.
+- Un solo museo per tutte le scene: quello caldo di Otto (proposto) o quello grigio-azzurro del letto. In `bed-2050` è provato così: caldo in apertura e chiusura, in penombra blu quando il letto lavora.
 - Quante clip generate per video. Proposta: 2-3.
 - Voce definitiva di Otto su ElevenLabs.
 - Ufficio virtuale per vedere gli agenti: proposta da discutere.
@@ -53,14 +47,13 @@ Aggiornato: 30 dicembre 2026
 ## Limiti conosciuti
 - Il director è stato provato su immagini, storie, copioni e un piano, mai su un video finale né su una clip vera.
 - `brand/stile_otto.md` chiede un museo chiaro, ma le immagini approvate hanno toni medi: da chiarire con Francesco.
-- Gli agenti non hanno ancora lavorato insieme.
 - Nel cloud gli agenti non possono avviarne altri: il director lo chiede al capo con `AFFIDA:`. Funziona, ma il capo deve restare aperto finché il video non è finito.
 - Il blocco delle spese vale se l'agente lancia `spend.py guard`. In più ogni strumento a pagamento chiede conferma a Francesco.
-- Nei video c'è ancora l'Otto provvisorio, `brand/otto/otto.svg`. Quello definitivo va diviso in livelli per poterlo animare.
-- Il collegamento a ElevenLabs è provato con un servizio finto, non con l'account vero. Nessuna clip Higgsfield è ancora stata generata.
-- I social non sono ancora collegati.
-- Le fonti di `umbrella-2150`, `shoe-2150`, `toilet-2150` e `glasses-2150` sono solo estratti: il cloud blocca i siti.
-- Le fonti di `bed-2150` sono state lette solo come estratti: vanno aperte prima di pubblicare.
+- Otto e le persone nascono da un'unica immagine: muovono tentacoli, testa e sguardo, ma non possono girarsi o camminare. Per quello servono clip generate o nuove immagini approvate.
+- L'Otto provvisorio, `brand/otto/otto.svg`, resta solo nei vecchi episodi `bed` e `door`.
+- ElevenLabs è provato con un servizio finto, non con l'account vero. Nessuna clip Higgsfield è ancora stata generata.
+- Le fonti di tutti gli episodi `-2150` e di `bed-2050` sono state lette solo come estratti, perché il cloud blocca i siti: vanno aperte prima di pubblicare.
+- Ombrello e occhiali usano entrambi le lamelle: non pubblicarli vicini.
 - `brand/objects/` contiene copie a 576×1024. Gli originali a 720×1280 sono su ElevenLabs.
 
 ## Social

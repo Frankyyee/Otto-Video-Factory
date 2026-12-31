@@ -144,14 +144,22 @@ def fingerprint(ep, step):
     art = [d / "assets" / f.name for f in sorted((d / "assets").glob("*.svg"))] + [d / "assets/parts"] * (d / "assets/parts").is_dir()
     look = [o.root() / "brand/tokens.css", o.root() / "brand/otto", *(o.root() / "library" / x for x in ("backdrops", "characters", "museum", "places"))]
     lines = [[i, t, u.get("key_word"), u.get("sfx"), u.get("period"), u.get("template")] for i, u, t in o.units(sc)]
+    film = o.is_film(ep, sc)
+    own = [d / "film", o.root() / "library/sets", o.root() / "brand/plates", SK / "otto-animate/assets/js"]
+    if film and step == "art":
+        return text_hash(story(sc, "sfx", "variant", "mode", "fact_refs", "title"), timing, o.file_hash(own))
+    if film and step == "hook":
+        return text_hash("film", ep)
+    if film and step == "animate":
+        return text_hash(timing, cfg["captions"], cfg["video"], o.file_hash([*own, d / "audio/mix.wav", SK / "otto-animate/assets/captions.html", S["animate"] / "film.py", S["animate"] / "compose.py"]))
     if step == "voice":
-        return text_hash(lines, cfg["voice"][sc["mode"]], cfg["voice"]["max_speed_change"], cfg["video"], cfg["audio"], o.file_hash([S["voice"], o.root() / "library/sfx"]))
+        return text_hash(o.file_hash([d / "film/sounds.json"]) if film else "", lines, cfg["voice"][sc["mode"]], cfg["voice"]["max_speed_change"], cfg["video"], cfg["audio"], o.file_hash([S["voice"], o.root() / "library/sfx"]))
     if step == "art":
         return text_hash(story(sc, "sfx", "variant", "key_word", "mode", "fact_refs", "title"), o.file_hash(art + look))
     if step == "hook":
         return text_hash(timing[:2], sc["hook"]["variant"], sc["scenes"][0], o.file_hash(art + look + [SK / "otto-hook/assets", S["hook"], SK / "otto-animate/assets", S["animate"] / "compose.py"]))
     if step == "animate":
-        return text_hash(timing, story(sc), cfg["captions"], cfg["video"], o.file_hash(art + look + [d / "audio/mix.wav", d / "hook/hook.html", SK / "otto-animate/assets", SK / "otto-hook/assets", *(S["animate"] / x for x in ("compose.py", "build.py", "render.py")), *sorted((d / "clips").glob("s??.mp4"))]))
+        return text_hash(timing, story(sc), cfg["captions"], cfg["video"], o.file_hash(art + look + [d / "audio/mix.wav", d / "hook/hook.html", SK / "otto-animate/assets", SK / "otto-hook/assets", *(S["animate"] / x for x in ("compose.py", "build.py", "render.py"))]))
     if step == "qc":
         return text_hash(o.file_hash([d / "composition/renders/video.mp4", d / "review.json"]), cfg["safe_area"], cfg["audio"])
     return text_hash(o.file_hash([d / "composition/renders/video.mp4", d / "qc.md", d / "script.md"]), sc["title"])
@@ -201,6 +209,10 @@ def missing_art(ep):
 
 
 def do_art(ep):
+    if o.is_film(ep):
+        if not (o.episode_dir(ep) / "film/film.js").is_file():
+            raise NeedsAgent(f"editor: scrivi il film di '{ep}' in film/film.js, con immagini in film/assets e suoni in film/sounds.json (skill otto-art e otto-animate)")
+        return py(S["animate"] / "check_film.py", ep, "--source")
     miss = missing_art(ep)
     if miss:
         raise NeedsAgent(f"editor: usa la skill otto-art per disegnare: {', '.join(m + '.svg' for m in miss)}")
@@ -211,11 +223,15 @@ def do_art(ep):
 
 
 def do_hook(ep):
+    if o.is_film(ep):
+        return print("  l'apertura è la prima inquadratura del film")
     py(S["hook"] / "build_hook.py", ep)
     py(S["hook"] / "check_hook.py", ep)
 
 
 def do_animate(ep):
+    if o.is_film(ep):
+        return py(S["animate"] / "film.py", "render", ep)
     py(S["animate"] / "build.py", ep)
     py(S["animate"] / "render.py", ep)
 
@@ -272,9 +288,11 @@ def advance(ep, stop_after=None):
 
 def lost(ep, step):
     """Nel cloud i file pesanti non sono nel repository: se manca il risultato, il passaggio si rifà."""
-    if step == "art":
+    film = o.is_film(ep) if (o.episode_dir(ep) / "scenes.json").is_file() else False
+    if step == "art" and not film:
         return bool(missing_art(ep))
-    f = {"voice": "audio/mix.wav", "hook": "hook/hook.html", "animate": "composition/renders/video.mp4", "delivery": "final/video.mp4"}.get(step)
+    f = {"voice": "audio/mix.wav", "art": "film/film.js", "hook": "" if film else "hook/hook.html",
+         "animate": "composition/renders/video.mp4", "delivery": "final/video.mp4"}.get(step)
     return bool(f) and not (o.episode_dir(ep) / f).is_file()
 
 
@@ -306,7 +324,7 @@ def steps(ep, stop_after=None):
         save(ep, st)
         t0 = time.time()
         try:
-            print(f"{step}…" + (" (2-4 minuti: resta in attesa, in primo piano, fino a FATTO o PROSSIMO)" if step == "animate" else ""), flush=True)
+            print(f"{step}…" + (" (da 3 a 10 minuti: resta in attesa fino a FATTO o PROSSIMO)" if step == "animate" else ""), flush=True)
             globals()[f"do_{step}"](ep)
         except NeedsAgent as e:
             x.update(state="da fare", waiting=str(e), seconds=round(x.get("seconds", 0) + time.time() - t0, 1))

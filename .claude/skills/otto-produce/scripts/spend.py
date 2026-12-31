@@ -47,7 +47,7 @@ def guard(episode, service, model, credits):
         raise o.OttoError("Indica il costo in crediti letto sull'account, maggiore di zero.")
     yes, left = consenso.spend_left(episode, service)
     if credits > left:
-        raise o.OttoError(f"Spesa bloccata: Francesco ha approvato {yes:.0f} crediti {service} per '{episode}', ne restano {left:.0f} e ne servono {credits:.0f}. Termina con SERVE DECISIONE.")
+        raise o.OttoError(f"Spesa bloccata: Francesco ha approvato {yes:g} crediti {service} per '{episode}', ne restano {left:g} e ne servono {credits:g}. Termina con SERVE DECISIONE.")
     if not S["final_enabled"]:
         raise o.OttoError("Spesa bloccata: spend.final_enabled è false in config.json. Si accende solo dopo il sì di Francesco.")
     cap, month = S["monthly_credits"][service], used(service, month=dt.date.today().isoformat()[:7])
@@ -94,15 +94,15 @@ def run():
     # Margine del 10%: numeri e anni scritti in lettere allungano il testo. Meglio un sì un po' più largo che un blocco a metà.
     n = -(-int(sum(len(t) for _, _, t in o.units(sc)) * 1.1) // 50) * 50
     v = o.config()["voice"]["final"]
-    p = o.episode_dir(a.episode) / "clips/clips.json"
+    p = o.episode_dir(a.episode) / "film/clips.json"
     C = json.loads(p.read_text("utf8"))["clips"] if p.is_file() else []
     print(f"Preventivo della versione finale di '{a.episode}' (nulla è stato speso)")
     print(f"  Voce ElevenLabs   fino a {n} crediti (stima: 1 per carattere, più 10%), voce {v['voice'] or 'DA SCEGLIERE'}, modello {v['model']}")
     if C:
         for c in C:
-            print(f"  Clip Higgsfield   {c['scene']}: {c['model']}, {c['seconds']} s, {c.get('credits') or 'COSTO DA LEGGERE con estimate_video_cost'} crediti")
-        if all(c.get("credits") for c in C):
-            print(f"  Totale Higgsfield {sum(c['credits'] for c in C):g} crediti")
+            print(f"  Clip Higgsfield   {c['id']}: {c.get('model', 'modello da scegliere')}, {c.get('quote') or 'COSTO DA LEGGERE con estimate_video_cost'} crediti")
+        if all(c.get("quote") for c in C):
+            print(f"  Totale Higgsfield {sum(c['quote'] for c in C):g} crediti")
     else:
         print("  Clip Higgsfield   nessuna prevista. Per aggiungerle: skill otto-clips")
     print("  Resto             0: disegni, montaggio, musica ed effetti sono locali")

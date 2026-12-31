@@ -21,7 +21,7 @@ if [ "${1:-}" != "--check" ]; then
   python3 -m pip install -q -r "$REQ" || python3 -m pip install -q --break-system-packages -r "$REQ"
   # Dietro il proxy del cloud Node non scarica nulla senza questa variabile.
   [ -z "${HTTPS_PROXY:-}" ] || export NODE_USE_ENV_PROXY=1
-  npx --yes "hyperframes@$HF" models install parakeet && PARAKEET=ok || PARAKEET=no
+  npx --yes "hyperframes@$HF" models install parakeet || true
 fi
 
 echo "Controllo:"
@@ -30,7 +30,8 @@ python3 -c 'import sys;sys.exit(sys.version_info<(3,12))' && yes_ "Python $(pyth
 command -v ffmpeg >/dev/null && yes_ "FFmpeg" || no_ "FFmpeg"
 python3 -c 'import jsonschema,numpy,PIL,soundfile' 2>/dev/null && yes_ "librerie Python" || no_ "librerie Python"
 python3 -c 'import kokoro_onnx' 2>/dev/null && yes_ "voce locale Kokoro" || no_ "voce locale Kokoro"
-[ "${PARAKEET:-}" = no ] && no_ "Parakeet, per i tempi delle parole (rilancia questo comando)"
+python3 -c 'import cv2,onnxruntime' 2>/dev/null && yes_ "ritaglio delle immagini" || no_ "ritaglio delle immagini (OpenCV, onnxruntime)"
+[ -n "$(find "$HOME/.cache/hyperframes/parakeet" -name '*.onnx' -print -quit 2>/dev/null)" ] && yes_ "trascrizione Parakeet" || no_ "Parakeet, per i tempi delle parole (rilancia questo comando)"
 code=$(curl -s -o /dev/null -m 15 -w '%{http_code}' https://huggingface.co/api/models?limit=1 || true)
 [ "$code" = 200 ] && yes_ "accesso a huggingface.co" || no_ "accesso a huggingface.co (serve la prima volta, per voce e trascrizione)"
 echo
