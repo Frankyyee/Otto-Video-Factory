@@ -3,7 +3,8 @@
   "mode": "draft",
   "voice": {
     "draft": { "provider": "kokoro", "voice": "am_onyx", "lang": "en", "speed": 0.80 },
-    "final": { "provider": "elevenlabs", "voice": null, "model": null, "lang": "en", "speed": 1.0 },
+    "final": { "provider": "elevenlabs", "voice": null, "model": "eleven_multilingual_v2", "lang": "en", "speed": 1.0,
+               "settings": { "stability": 0.55, "similarity_boost": 0.8 } },
     "max_speed_change": 0.06
   },
   "video": {
@@ -16,8 +17,7 @@
   "audio": { "lufs": -14, "lufs_tolerance": 1, "true_peak_db": -1, "music_db": -25, "duck_db": 5 },
   "spend": {
     "final_enabled": false,
-    "daily_credit_limit": 0,
-    "monthly_credits": { "hook_new": 2400, "reusable_clips": 300, "redo": 300 }
+    "monthly_credits": { "elevenlabs": 100000, "higgsfield": 2400 }
   },
   "history_window": 10
 }

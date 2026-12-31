@@ -8,15 +8,16 @@ Otto rivela, non insegna. È profondo, lento, preciso. Ha visto tutto e non ha f
 - Frasi di 4-12 parole. Una sola idea per frase. Sono ammesse frasi di 1-3 parole come colpo finale: *Only air.*
 - Cose che si vedono, si toccano, pesano. "The cold climbs into your bones", non "it was uncomfortable".
 - La catena si sente: *So you…* apre la soluzione, *But…* apre il problema. Ogni *but* nasce dalla soluzione appena vista.
+- **Ogni novità si spiega** in tre colpi: perché serve, come funziona, che cosa migliora. *But a thousand motors hum, and you wake. So motors became muscles: current tightens a gold ring, and soft gel rises. No sound.* Regole complete in `perche-e-tecnologia.md`.
 - La tensione cresce: ogni problema è più intimo o più difficile del precedente.
-- Vietati: "did you know", "let's explore", "imagine", "in conclusion", "throughout history", "little did they know".
-- Niente numeri difficili da dire. Le date stanno in `on_screen_text`, non nella voce. L'anno 2050 si può dire.
+- Vietati: "smart", "AI", "nano", "quantum" usati come spiegazione, "did you know", "let's explore", "imagine", "in conclusion", "throughout history", "little did they know".
+- Niente numeri difficili da dire. Le date stanno in `on_screen_text`, non nella voce. L'anno 2150 si può dire.
 
 ## Struttura
 
 | Secondi | Contenuto | Parole circa |
 |---|---|---|
-| 0-5 | Apertura: ciò che manca o non torna nell'oggetto del 2050 | massimo 12 |
+| 0-5 | Apertura: ciò che manca o non torna nell'oggetto del 2150 | massimo 12 |
 | 5-12 | Oggi: lo spettatore riconosce l'oggetto che ha in casa e ne vede il primo difetto | 15-22 |
 | 12-28 | Migliorie che esistono o sono state provate | 35-45 |
 | 28-32 | Passaggio dichiarato: da qui in poi è immaginato | 6-10 |
@@ -34,7 +35,7 @@ Otto rivela, non insegna. È profondo, lento, preciso. Ha visto tutto e non ha f
 | Promessa | ciò che fra un minuto vedrai diversamente | In one minute, you will not trust your own key. |
 
 ## Passaggio al futuro
-Va dichiarato, con parole nuove ogni volta. In `bed`: *This is where your story ends, and mine begins.* In `bed-2050`: *This much exists. From here, only I remember.* Non riusarle. Controlla la colonna "Come si passa al futuro" in `brand/continuity.md`.
+Va dichiarato, con parole nuove ogni volta. In `bed`: *This is where your story ends, and mine begins.* In `bed-2050`: *This much exists. From here, only I remember.* In `bed-2150`: *Your century stops here. I watched the rest.* Non riusarle. Controlla la colonna "Come si passa al futuro" in `brand/continuity.md`.
 
 ## Revisione
 Leggi a voce alta, con pause e respiri.

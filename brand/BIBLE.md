@@ -3,10 +3,18 @@
 L'aspetto di Otto **non è descritto qui**: vale solo `stile_otto.md`, sezione 4. Così, se cambia, si aggiorna in un punto solo.
 
 ## Il concetto, regola principale
-Il museo espone **oggetti di uso comune del 2050**, non oggetti del passato. Ogni video parte **dall'oggetto di oggi**, ne mostra i difetti e lo migliora pezzo per pezzo, finché diventa quello del 2050. Gli oggetti di oggi si vedono solo durante il racconto, mai nelle teche. Il passato compare al massimo in una scena, se serve a spiegare un difetto.
+Il museo espone **oggetti di uso comune del 2150**, non oggetti del passato. Ogni video parte **dall'oggetto di oggi**, ne mostra i difetti e lo migliora pezzo per pezzo, finché diventa quello del 2150. Gli oggetti di oggi si vedono solo durante il racconto, mai nelle teche. Il passato compare al massimo in una scena, se serve a spiegare un difetto.
+
+## Ogni forma ha un perché
+Otto conosce il motivo di ogni pezzo: è questo che custodisce. Ogni novità dell'oggetto risponde, nel video, a tre domande:
+1. **Perché?** Il difetto che qualcuno non sopportava più.
+2. **Come?** La tecnologia usata e il suo funzionamento, in parole che capisce un bambino di dieci anni.
+3. **Che cosa migliora?** Un effetto che si vede o si sente sul corpo.
+
+Niente è lì perché "è il futuro". La gravità esiste: un oggetto sta sospeso solo se serve davvero e se si spiega che cosa lo regge.
 
 ## Il mondo
-*The Museum of Ordinary Things*, anno 2050. Immenso, luminoso, tranquillo: archi bianchi, un grande lucernario circolare, pavimento chiaro e lucido, poche teche. Mai cupo né affollato. Tutti usano questi oggetti e nessuno ricorda più perché sono fatti così. Ogni oggetto conserva la memoria delle sue versioni precedenti, e solo il custode può entrarci.
+*The Museum of Ordinary Things*, anno 2150. Immenso, luminoso, tranquillo: archi bianchi, un grande lucernario circolare, pavimento chiaro e lucido, poche teche. Mai cupo né affollato. Tutti usano questi oggetti e nessuno ricorda più perché sono fatti così. Ogni oggetto conserva la memoria delle sue versioni precedenti, e solo il custode può entrarci.
 
 ## Otto
 Una presenza mistica e severa in un luogo sereno: il contrasto crea la tensione. Mai buffo, mai tenero. Gesti solenni, uno alla volta. L'immobilità fa più effetto del movimento. La sua voce sembra arrivare dal museo stesso.
