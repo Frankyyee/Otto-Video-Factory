@@ -28,6 +28,7 @@ Aggiornato: 31 dicembre 2026
 - Un agente per chat.
 - Ogni video parte dall'oggetto di oggi.
 - Otto resta com'è in `brand/otto-reference.png`.
+- **Un solo museo, quello caldo di Otto**, per tutta la serie. L'immagine del letto 2150 va rifatta lì.
 - L'anno è il **2150**.
 - Otto è brillante e saggio: voce profonda e sicura da ElevenLabs, ritmo veloce, battute intelligenti.
 - Ogni novità dell'oggetto spiega nel video perché serve, quale tecnologia usa e come funziona, che cosa migliora.
@@ -37,7 +38,6 @@ Aggiornato: 31 dicembre 2026
 - Abbonamento mensile per generare clip, dopo una prova.
 
 ## Da decidere
-- Un solo museo per tutte le scene: quello caldo di Otto (proposto) o quello grigio-azzurro del letto. In `bed-2050` è provato così: caldo in apertura e chiusura, in penombra blu quando il letto lavora.
 - Quante clip generate per video. Proposta: 2-3.
 - Voce definitiva di Otto su ElevenLabs.
 - Letto del 2150: confermare o ritoccare l'immagine. Per il director l'impronta non si legge come una persona e la piastra ai piedi non ha un perché.
