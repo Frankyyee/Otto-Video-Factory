@@ -1,0 +1,28 @@
+{
+  "giro": 2,
+  "fase": "prova",
+  "racconto_muto": "In un museo caldo un polpo guarda un letto vuoto dove l'impronta di una persona si gira da sola. Una donna dorme male su un letto piatto, poi sulla schiuma, poi su colonnine a motore che tremano. I motori diventano tubi di gel stretti da anelli d'oro. La schiena scotta, un circuito porta il calore ai piedi, la coperta cade, un braccio resta grigio. Gli anelli si accendono dopo un suo giro; poi si accendono prima, un'onda la solleva e il braccio riprende colore. Una sagoma se ne va e il letto vuoto continua a girarsi.",
+  "fotogrammi": [
+    "0,1 s: l'impronta si legge subito come una persona su un fianco",
+    "32,5 s: il gel sale attorno al motore e regge il cappuccio, nulla e' sospeso",
+    "50,9 s: coperta che cade verso di noi, camera bassa: inquadratura nuova",
+    "58,9 s: anelli accesi in primo piano",
+    "61,3 s: l'onda solleva il fianco della donna, che pero' non si volta",
+    "63,3 s: il braccio e' opaco e di colore caldo, si vede bene",
+    "64,6 s: sagoma in piedi riconoscibile a 200 pixel, impronta pulita"
+  ],
+  "voti": {
+    "apertura": {"voto": 4, "perche": "Al primo fotogramma si riconosce una persona scavata nel letto vuoto e gia' a 1 s si gira. Non 5: sabbia su sabbia, Otto attira l'occhio prima del letto."},
+    "chiarezza della catena": {"voto": 4, "perche": "Ora anche la fine si capisce muta: anelli, onda sotto il fianco (61,3 s), braccio da blu a caldo (62,7-63 s), sagoma che esce (64,6 s). Un passaggio dipende ancora dalla voce: 'rolls you over', perche' la donna viene sollevata ma non si volta."},
+    "tensione": {"voto": 4, "perche": "I colpi sono diversi: motori da vicino (27 s), calore arancione (43 s), coperta dal basso (51 s), braccio grigio (56 s), anelli in primo piano (59 s). Resta uguale il tratto 40-49 s, con Otto nella stessa posa dietro il letto."},
+    "bellezza": {"voto": 4, "perche": "Spariti il muro di colonnine e la macchia d'ombra. A 34, 51 e 63 s volume, luce e materiali reggono accanto a otto-reference.png. Non 5: in basso resta un terzo di pavimento vuoto in molte scene."},
+    "coerenza di stile": {"voto": 4, "perche": "Otto e il museo sono quelli approvati e i cartelli non coprono piu' viso e tentacolo. La sagoma di 64,6 s ha capelli raccolti e vestiti diversi dalla dormiente: si nota cercandolo."},
+    "sincronizzazione": {"voto": 4, "perche": "Misurata su tempi e fotogrammi, non ascoltata. 'blanket' (50,8 s), 'felt' (58,4 s), 'rolls' (61 s) e 'arm' (62,65 s) cadono sull'azione. Il passaggio veloce a 63,8 s copre 'You'."}
+  },
+  "non_toccare": ["impronta in apertura e chiusura", "s08, nascita del gel", "s12 dal basso", "s14, anelli in primo piano", "s15, braccio che riprende colore"],
+  "da_correggere": [
+    "Per una versione finale, s15, 61-62 s: la donna viene sollevata ma non si volta, mentre la voce dice 'rolls you over'. E' l'ultima novita'. Risultato: si vede il corpo cambiare fianco. Serve un secondo disegno della dormiente, visto di spalle, da approvare.",
+    "Per una versione finale, s10-s11, 40-49 s: Otto resta intero e quasi fermo dietro il letto, nella stessa posa. Rischio di calo di attenzione a meta' video. Risultato: un'inquadratura o un gesto diverso di Otto.",
+    "Per una versione finale, s16, 64,1-64,9 s: la sagoma dura poco e non ha la forma della dormiente. Risultato: si capisce che chi esce e' chi dormiva."
+  ]
+}

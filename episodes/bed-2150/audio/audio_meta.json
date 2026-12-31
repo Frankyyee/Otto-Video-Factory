@@ -72,7 +72,7 @@
     },
     "s01": {
       "key": {
-        "text": "Last night, you pushed a pillow under your waist. Your bed needed help.",
+        "text": "Last night, your flat bed needed a pillow under your waist.",
         "voice": "am_onyx",
         "provider": "kokoro",
         "speed": 0.95
@@ -82,91 +82,79 @@
         {
           "id": "w0",
           "text": "Last",
-          "start": 0,
+          "start": 0.08,
           "end": 0.32
         },
         {
           "id": "w1",
           "text": "night",
           "start": 0.32,
-          "end": 0.56
+          "end": 0.48
         },
         {
           "id": "w2",
-          "text": "you",
+          "text": "your",
           "start": 0.56,
-          "end": 0.72
+          "end": 0.8
         },
         {
           "id": "w3",
-          "text": "pushed",
-          "start": 0.72,
-          "end": 1.04
-        },
-        {
-          "id": "w4",
-          "text": "a",
-          "start": 1.04,
+          "text": "flat",
+          "start": 0.8,
           "end": 1.12
         },
         {
-          "id": "w5",
-          "text": "pillow",
+          "id": "w4",
+          "text": "bed",
           "start": 1.12,
-          "end": 1.52
+          "end": 1.44
         },
         {
-          "id": "w6",
-          "text": "under",
-          "start": 1.52,
+          "id": "w5",
+          "text": "needed",
+          "start": 1.44,
           "end": 1.76
         },
         {
-          "id": "w7",
-          "text": "your",
+          "id": "w6",
+          "text": "a",
           "start": 1.76,
           "end": 1.92
         },
         {
-          "id": "w8",
-          "text": "waist.",
+          "id": "w7",
+          "text": "pillow",
           "start": 1.92,
-          "end": 2.48
+          "end": 2.32
+        },
+        {
+          "id": "w8",
+          "text": "under",
+          "start": 2.32,
+          "end": 2.56
         },
         {
           "id": "w9",
-          "text": "Your",
-          "start": 2.48,
+          "text": "your",
+          "start": 2.56,
           "end": 2.72
         },
         {
           "id": "w10",
-          "text": "bed",
+          "text": "waist.",
           "start": 2.72,
-          "end": 3.04
-        },
-        {
-          "id": "w11",
-          "text": "needed",
-          "start": 3.04,
-          "end": 3.44
-        },
-        {
-          "id": "w12",
-          "text": "help.",
-          "start": 3.44,
-          "end": 3.92
+          "end": 3.28
         }
       ],
       "voiced": [
-        0.03295833333333334,
-        3.766125
+        0.05216666666666667,
+        3.19325
       ],
-      "offset": 5.147
+      "offset": 5.1278
     },
     "s02": {
       "key": {
-        "text": "It is flat. You are not.",
+        "text": "Now a thousand columns fit you, on motors run by one computer.",
         "voice": "am_onyx",
         "provider": "kokoro",
         "speed": 0.95
@@ -175,50 +163,86 @@
       "words": [
         {
           "id": "w0",
-          "text": "It",
-          "start": 0.08,
-          "end": 0.24
+          "text": "Now",
+          "start": 0,
+          "end": 0.32
         },
         {
           "id": "w1",
-          "text": "is",
-          "start": 0.24,
-          "end": 0.4
+          "text": "a",
+          "start": 0.32,
+          "end": 0.48
         },
         {
           "id": "w2",
-          "text": "flat",
-          "start": 0.4,
-          "end": 0.72
+          "text": "thousand",
+          "start": 0.48,
+          "end": 0.88
         },
         {
           "id": "w3",
-          "text": "you",
+          "text": "columns",
           "start": 0.88,
-          "end": 1.12
+          "end": 1.36
         },
         {
           "id": "w4",
-          "text": "are",
-          "start": 1.12,
-          "end": 1.28
+          "text": "fit",
+          "start": 1.36,
+          "end": 1.68
         },
         {
           "id": "w5",
-          "text": "not.",
-          "start": 1.28,
-          "end": 1.52
+          "text": "you",
+          "start": 1.68,
+          "end": 1.92
+        },
+        {
+          "id": "w6",
+          "text": "on",
+          "start": 2,
+          "end": 2.24
+        },
+        {
+          "id": "w7",
+          "text": "motors",
+          "start": 2.24,
+          "end": 2.72
+        },
+        {
+          "id": "w8",
+          "text": "run",
+          "start": 2.8,
+          "end": 3.04
+        },
+        {
+          "id": "w9",
+          "text": "by",
+          "start": 3.04,
+          "end": 3.28
+        },
+        {
+          "id": "w10",
+          "text": "one",
+          "start": 3.28,
+          "end": 3.52
+        },
+        {
+          "id": "w11",
+          "text": "computer.",
+          "start": 3.52,
+          "end": 4.24
         }
       ],
       "voiced": [
-        0.06816666666666667,
-        1.6222083333333335
+        0.03195833333333334,
+        4.08125
       ],
-      "offset": 9.225
+      "offset": 8.6691
     },
     "s03": {
       "key": {
-        "text": "Memory foam softens where you are warm, and fills the gap.",
+        "text": "Mystery solved. Now try sleeping through the hum.",
         "voice": "am_onyx",
         "provider": "kokoro",
         "speed": 0.95
@@ -227,56 +251,272 @@
       "words": [
         {
           "id": "w0",
-          "text": "Memory",
+          "text": "Mystery",
           "start": 0,
-          "end": 0.48
+          "end": 0.56
         },
         {
           "id": "w1",
-          "text": "foam",
+          "text": "solved,",
+          "start": 0.56,
+          "end": 1.04
+        },
+        {
+          "id": "w2",
+          "text": "now",
+          "start": 1.04,
+          "end": 1.2
+        },
+        {
+          "id": "w3",
+          "text": "try",
+          "start": 1.28,
+          "end": 1.6
+        },
+        {
+          "id": "w4",
+          "text": "sleeping",
+          "start": 1.6,
+          "end": 2
+        },
+        {
+          "id": "w5",
+          "text": "through",
+          "start": 2,
+          "end": 2.24
+        },
+        {
+          "id": "w6",
+          "text": "the",
+          "start": 2.24,
+          "end": 2.4
+        },
+        {
+          "id": "w7",
+          "text": "hum.",
+          "start": 2.4,
+          "end": 3.2
+        }
+      ],
+      "voiced": [
+        0.016958333333333336,
+        2.7743333333333333
+      ],
+      "offset": 13.1134
+    },
+    "s04": {
+      "key": {
+        "text": "I pulled out the motors. Not one column fell.",
+        "voice": "am_onyx",
+        "provider": "kokoro",
+        "speed": 0.95
+      },
+      "path": "assets/voice/s04.wav",
+      "words": [
+        {
+          "id": "w0",
+          "text": "I",
+          "start": 0,
+          "end": 0.16
+        },
+        {
+          "id": "w1",
+          "text": "pulled",
+          "start": 0.16,
+          "end": 0.48
+        },
+        {
+          "id": "w2",
+          "text": "out",
           "start": 0.48,
+          "end": 0.64
+        },
+        {
+          "id": "w3",
+          "text": "the",
+          "start": 0.64,
+          "end": 0.8
+        },
+        {
+          "id": "w4",
+          "text": "motors,",
+          "start": 0.8,
+          "end": 1.36
+        },
+        {
+          "id": "w5",
+          "text": "not",
+          "start": 1.36,
+          "end": 1.6
+        },
+        {
+          "id": "w6",
+          "text": "one",
+          "start": 1.6,
+          "end": 1.84
+        },
+        {
+          "id": "w7",
+          "text": "column",
+          "start": 1.84,
+          "end": 2.4
+        },
+        {
+          "id": "w8",
+          "text": "fell.",
+          "start": 2.4,
+          "end": 2.8
+        }
+      ],
+      "voiced": [
+        0.049208333333333326,
+        2.7675833333333335
+      ],
+      "offset": 16.2185
+    },
+    "s05": {
+      "key": {
+        "text": "Muscles now. Charge tightens a gold ring, and gel grows tall.",
+        "voice": "am_onyx",
+        "provider": "kokoro",
+        "speed": 0.95
+      },
+      "path": "assets/voice/s05.wav",
+      "words": [
+        {
+          "id": "w0",
+          "text": "Muscles",
+          "start": 0.08,
+          "end": 0.56
+        },
+        {
+          "id": "w1",
+          "text": "now,",
+          "start": 0.56,
           "end": 0.88
         },
         {
           "id": "w2",
-          "text": "softens",
+          "text": "charge",
           "start": 0.88,
           "end": 1.36
         },
         {
           "id": "w3",
-          "text": "where",
+          "text": "tightens",
           "start": 1.36,
-          "end": 1.52
+          "end": 1.84
         },
         {
           "id": "w4",
-          "text": "you",
-          "start": 1.52,
-          "end": 1.6
+          "text": "a",
+          "start": 1.84,
+          "end": 1.92
         },
         {
           "id": "w5",
-          "text": "are",
-          "start": 1.6,
-          "end": 1.76
+          "text": "gold",
+          "start": 1.92,
+          "end": 2.16
         },
         {
           "id": "w6",
-          "text": "warm",
-          "start": 1.76,
-          "end": 2.24
+          "text": "ring,",
+          "start": 2.16,
+          "end": 2.48
         },
         {
           "id": "w7",
           "text": "and",
-          "start": 2.24,
-          "end": 2.4
+          "start": 2.48,
+          "end": 2.64
         },
         {
           "id": "w8",
-          "text": "fills",
-          "start": 2.4,
+          "text": "gel",
+          "start": 2.64,
+          "end": 2.88
+        },
+        {
+          "id": "w9",
+          "text": "grows",
+          "start": 3.12,
+          "end": 3.44
+        },
+        {
+          "id": "w10",
+          "text": "tall.",
+          "start": 3.44,
+          "end": 4.24
+        }
+      ],
+      "voiced": [
+        0.030541666666666665,
+        3.850625
+      ],
+      "offset": 19.5556
+    },
+    "s06": {
+      "key": {
+        "text": "Silent, they fit so closely, your arm goes numb. The computer approves.",
+        "voice": "am_onyx",
+        "provider": "kokoro",
+        "speed": 0.95
+      },
+      "path": "assets/voice/s06.wav",
+      "words": [
+        {
+          "id": "w0",
+          "text": "Silent,",
+          "start": 0,
+          "end": 0.48
+        },
+        {
+          "id": "w1",
+          "text": "they",
+          "start": 0.48,
+          "end": 0.56
+        },
+        {
+          "id": "w2",
+          "text": "fit",
+          "start": 0.72,
+          "end": 0.96
+        },
+        {
+          "id": "w3",
+          "text": "so",
+          "start": 0.96,
+          "end": 1.12
+        },
+        {
+          "id": "w4",
+          "text": "closely,",
+          "start": 1.12,
+          "end": 1.6
+        },
+        {
+          "id": "w5",
+          "text": "your",
+          "start": 1.6,
+          "end": 1.68
+        },
+        {
+          "id": "w6",
+          "text": "arm",
+          "start": 1.76,
+          "end": 2
+        },
+        {
+          "id": "w7",
+          "text": "goes",
+          "start": 2,
+          "end": 2.32
+        },
+        {
+          "id": "w8",
+          "text": "numb,",
+          "start": 2.32,
           "end": 2.88
         },
         {
@@ -287,290 +527,26 @@
         },
         {
           "id": "w10",
-          "text": "gap.",
+          "text": "computer",
           "start": 3.04,
-          "end": 3.76
-        }
-      ],
-      "voiced": [
-        0.027,
-        3.4120416666666666
-      ],
-      "offset": 11.2002
-    },
-    "s04": {
-      "key": {
-        "text": "You sink, and it never pushes back. Perfect for me. I have no bones.",
-        "voice": "am_onyx",
-        "provider": "kokoro",
-        "speed": 0.95
-      },
-      "path": "assets/voice/s04.wav",
-      "words": [
-        {
-          "id": "w0",
-          "text": "You",
-          "start": 0,
-          "end": 0.08
-        },
-        {
-          "id": "w1",
-          "text": "sink",
-          "start": 0.24,
-          "end": 0.4
-        },
-        {
-          "id": "w2",
-          "text": "and",
-          "start": 0.48,
-          "end": 0.64
-        },
-        {
-          "id": "w3",
-          "text": "it",
-          "start": 0.64,
-          "end": 0.8
-        },
-        {
-          "id": "w4",
-          "text": "never",
-          "start": 0.8,
-          "end": 1.04
-        },
-        {
-          "id": "w5",
-          "text": "pushes",
-          "start": 1.04,
-          "end": 1.44
-        },
-        {
-          "id": "w6",
-          "text": "back.",
-          "start": 1.44,
-          "end": 1.84
-        },
-        {
-          "id": "w7",
-          "text": "Perfect",
-          "start": 1.84,
-          "end": 2.24
-        },
-        {
-          "id": "w8",
-          "text": "for",
-          "start": 2.24,
-          "end": 2.4
-        },
-        {
-          "id": "w9",
-          "text": "me.",
-          "start": 2.4,
-          "end": 2.8
-        },
-        {
-          "id": "w10",
-          "text": "I",
-          "start": 2.8,
-          "end": 2.96
-        },
-        {
-          "id": "w11",
-          "text": "have",
-          "start": 2.96,
-          "end": 3.2
-        },
-        {
-          "id": "w12",
-          "text": "no",
-          "start": 3.2,
-          "end": 3.44
-        },
-        {
-          "id": "w13",
-          "text": "bones.",
-          "start": 3.44,
-          "end": 4.08
-        }
-      ],
-      "voiced": [
-        0.024958333333333336,
-        4.011416666666666
-      ],
-      "offset": 14.9673
-    },
-    "s05": {
-      "key": {
-        "text": "So foam became columns. A motor lifts each one until it meets you.",
-        "voice": "am_onyx",
-        "provider": "kokoro",
-        "speed": 0.95
-      },
-      "path": "assets/voice/s05.wav",
-      "words": [
-        {
-          "id": "w0",
-          "text": "So",
-          "start": 0,
-          "end": 0.24
-        },
-        {
-          "id": "w1",
-          "text": "foam",
-          "start": 0.24,
-          "end": 0.64
-        },
-        {
-          "id": "w2",
-          "text": "became",
-          "start": 0.64,
-          "end": 1.04
-        },
-        {
-          "id": "w3",
-          "text": "columns,",
-          "start": 1.04,
-          "end": 1.68
-        },
-        {
-          "id": "w4",
-          "text": "a",
-          "start": 1.68,
-          "end": 1.84
-        },
-        {
-          "id": "w5",
-          "text": "motor",
-          "start": 1.84,
-          "end": 2.24
-        },
-        {
-          "id": "w6",
-          "text": "lifts",
-          "start": 2.24,
-          "end": 2.64
-        },
-        {
-          "id": "w7",
-          "text": "each",
-          "start": 2.64,
-          "end": 2.88
-        },
-        {
-          "id": "w8",
-          "text": "one",
-          "start": 2.88,
-          "end": 3.04
-        },
-        {
-          "id": "w9",
-          "text": "until",
-          "start": 3.04,
-          "end": 3.36
-        },
-        {
-          "id": "w10",
-          "text": "it",
-          "start": 3.36,
           "end": 3.52
         },
         {
           "id": "w11",
-          "text": "meets",
+          "text": "approves.",
           "start": 3.52,
-          "end": 3.84
-        },
-        {
-          "id": "w12",
-          "text": "you.",
-          "start": 3.84,
-          "end": 4.16
+          "end": 4.24
         }
       ],
       "voiced": [
-        0.014875000000000003,
-        4.006833333333333
+        0.013791666666666664,
+        4.11275
       ],
-      "offset": 19.3438
-    },
-    "s06": {
-      "key": {
-        "text": "Now nothing hangs, and nobody sleeps. A thousand motors hum.",
-        "voice": "am_onyx",
-        "provider": "kokoro",
-        "speed": 0.95
-      },
-      "path": "assets/voice/s06.wav",
-      "words": [
-        {
-          "id": "w0",
-          "text": "Now",
-          "start": 0,
-          "end": 0.32
-        },
-        {
-          "id": "w1",
-          "text": "nothing",
-          "start": 0.32,
-          "end": 0.64
-        },
-        {
-          "id": "w2",
-          "text": "hangs",
-          "start": 0.64,
-          "end": 1.04
-        },
-        {
-          "id": "w3",
-          "text": "and",
-          "start": 1.12,
-          "end": 1.28
-        },
-        {
-          "id": "w4",
-          "text": "nobody",
-          "start": 1.28,
-          "end": 1.76
-        },
-        {
-          "id": "w5",
-          "text": "sleeps.",
-          "start": 1.76,
-          "end": 2.32
-        },
-        {
-          "id": "w6",
-          "text": "A",
-          "start": 2.32,
-          "end": 2.48
-        },
-        {
-          "id": "w7",
-          "text": "thousand",
-          "start": 2.48,
-          "end": 2.88
-        },
-        {
-          "id": "w8",
-          "text": "motors",
-          "start": 2.88,
-          "end": 3.44
-        },
-        {
-          "id": "w9",
-          "text": "hum.",
-          "start": 3.44,
-          "end": 3.92
-        }
-      ],
-      "voiced": [
-        0.03266666666666666,
-        3.782583333333333
-      ],
-      "offset": 23.698
+      "offset": 23.7724
     },
     "s07": {
       "key": {
-        "text": "I guard the next bed. At night, it turns toward me.",
+        "text": "I took the computer. Everything stopped. Then the bed rolled you over.",
         "voice": "am_onyx",
         "provider": "kokoro",
         "speed": 0.95
@@ -585,74 +561,80 @@
         },
         {
           "id": "w1",
-          "text": "guard",
+          "text": "took",
           "start": 0.16,
-          "end": 0.48
+          "end": 0.4
         },
         {
           "id": "w2",
           "text": "the",
-          "start": 0.48,
-          "end": 0.64
+          "start": 0.4,
+          "end": 0.56
         },
         {
           "id": "w3",
-          "text": "next",
-          "start": 0.64,
-          "end": 0.88
+          "text": "computer,",
+          "start": 0.56,
+          "end": 1.12
         },
         {
           "id": "w4",
-          "text": "bed.",
-          "start": 0.88,
-          "end": 1.36
+          "text": "everything",
+          "start": 1.12,
+          "end": 1.6
         },
         {
           "id": "w5",
-          "text": "At",
-          "start": 1.36,
-          "end": 1.52
-        },
-        {
-          "id": "w6",
-          "text": "night",
-          "start": 1.52,
-          "end": 1.84
-        },
-        {
-          "id": "w7",
-          "text": "it",
-          "start": 1.92,
+          "text": "stopped,",
+          "start": 1.6,
           "end": 2.16
         },
         {
-          "id": "w8",
-          "text": "turns",
+          "id": "w6",
+          "text": "then",
           "start": 2.16,
+          "end": 2.32
+        },
+        {
+          "id": "w7",
+          "text": "the",
+          "start": 2.4,
           "end": 2.48
         },
         {
-          "id": "w9",
-          "text": "toward",
+          "id": "w8",
+          "text": "bed",
           "start": 2.48,
-          "end": 2.96
+          "end": 2.8
+        },
+        {
+          "id": "w9",
+          "text": "rolled",
+          "start": 2.8,
+          "end": 3.28
         },
         {
           "id": "w10",
-          "text": "me.",
-          "start": 2.96,
-          "end": 3.2
+          "text": "you",
+          "start": 3.28,
+          "end": 3.52
+        },
+        {
+          "id": "w11",
+          "text": "over.",
+          "start": 3.52,
+          "end": 3.92
         }
       ],
       "voiced": [
-        0.046208333333333323,
-        3.120041666666667
+        0.048083333333333325,
+        3.78975
       ],
-      "offset": 27.8144
+      "offset": 28.2171
     },
     "s08": {
       "key": {
-        "text": "Motors became muscles. Electricity tightens a ring, and gel must rise.",
+        "text": "Each ring feels your weight, and fills with charge like a cup. Faster under your hip.",
         "voice": "am_onyx",
         "provider": "kokoro",
         "speed": 0.95
@@ -661,80 +643,110 @@
       "words": [
         {
           "id": "w0",
-          "text": "Motors",
-          "start": 0.08,
-          "end": 0.56
+          "text": "Each",
+          "start": 0,
+          "end": 0.24
         },
         {
           "id": "w1",
-          "text": "became",
-          "start": 0.56,
-          "end": 0.96
+          "text": "ring",
+          "start": 0.24,
+          "end": 0.56
         },
         {
           "id": "w2",
-          "text": "muscles,",
-          "start": 0.96,
-          "end": 1.52
+          "text": "feels",
+          "start": 0.56,
+          "end": 0.8
         },
         {
           "id": "w3",
-          "text": "electricity",
-          "start": 1.52,
-          "end": 2.16
+          "text": "your",
+          "start": 0.8,
+          "end": 0.96
         },
         {
           "id": "w4",
-          "text": "tightens",
-          "start": 2.16,
-          "end": 2.72
+          "text": "weight",
+          "start": 0.96,
+          "end": 1.2
         },
         {
           "id": "w5",
-          "text": "a",
-          "start": 2.72,
-          "end": 2.8
+          "text": "and",
+          "start": 1.2,
+          "end": 1.44
         },
         {
           "id": "w6",
-          "text": "ring,",
-          "start": 2.8,
-          "end": 3.12
+          "text": "fills",
+          "start": 1.44,
+          "end": 1.76
         },
         {
           "id": "w7",
-          "text": "and",
-          "start": 3.12,
-          "end": 3.28
+          "text": "with",
+          "start": 1.76,
+          "end": 2
         },
         {
           "id": "w8",
-          "text": "gel",
-          "start": 3.28,
-          "end": 3.6
+          "text": "charge",
+          "start": 2,
+          "end": 2.4
         },
         {
           "id": "w9",
-          "text": "must",
-          "start": 3.76,
-          "end": 4.08
+          "text": "like",
+          "start": 2.4,
+          "end": 2.56
         },
         {
           "id": "w10",
-          "text": "rise.",
-          "start": 4.08,
-          "end": 4.88
+          "text": "a",
+          "start": 2.56,
+          "end": 2.72
+        },
+        {
+          "id": "w11",
+          "text": "cup,",
+          "start": 2.72,
+          "end": 3.2
+        },
+        {
+          "id": "w12",
+          "text": "faster",
+          "start": 3.2,
+          "end": 3.76
+        },
+        {
+          "id": "w13",
+          "text": "under",
+          "start": 3.76,
+          "end": 4
+        },
+        {
+          "id": "w14",
+          "text": "your",
+          "start": 4,
+          "end": 4.16
+        },
+        {
+          "id": "w15",
+          "text": "hip.",
+          "start": 4.16,
+          "end": 4.64
         }
       ],
       "voiced": [
-        0.03158333333333334,
-        4.45275
+        0.030000000000000002,
+        4.549666666666667
       ],
-      "offset": 31.5028
+      "offset": 32.3568
     },
     "s09": {
       "key": {
-        "text": "My arms work this way. Squeezed thin, they grow long.",
+        "text": "Full, it spills down a gold thread, to whichever neighbor carries least. Offices should try it.",
         "voice": "am_onyx",
         "provider": "kokoro",
         "speed": 0.95
@@ -743,74 +755,110 @@
       "words": [
         {
           "id": "w0",
-          "text": "My",
-          "start": 0,
-          "end": 0.24
+          "text": "Full",
+          "start": 0.08,
+          "end": 0.4
         },
         {
           "id": "w1",
-          "text": "arms",
-          "start": 0.24,
-          "end": 0.56
+          "text": "it",
+          "start": 0.48,
+          "end": 0.64
         },
         {
           "id": "w2",
-          "text": "work",
-          "start": 0.56,
-          "end": 0.8
+          "text": "spills",
+          "start": 0.64,
+          "end": 1.04
         },
         {
           "id": "w3",
-          "text": "this",
-          "start": 0.8,
-          "end": 0.96
+          "text": "down",
+          "start": 1.04,
+          "end": 1.2
         },
         {
           "id": "w4",
-          "text": "way.",
-          "start": 0.96,
-          "end": 1.36
+          "text": "a",
+          "start": 1.2,
+          "end": 1.28
         },
         {
           "id": "w5",
-          "text": "Squeeze",
-          "start": 1.36,
-          "end": 1.84
+          "text": "gold",
+          "start": 1.28,
+          "end": 1.52
         },
         {
           "id": "w6",
-          "text": "thin,",
-          "start": 1.92,
-          "end": 2.32
+          "text": "thread",
+          "start": 1.52,
+          "end": 1.84
         },
         {
           "id": "w7",
-          "text": "they",
-          "start": 2.32,
-          "end": 2.56
+          "text": "to",
+          "start": 1.92,
+          "end": 2.08
         },
         {
           "id": "w8",
-          "text": "grow",
-          "start": 2.56,
-          "end": 2.8
+          "text": "whichever",
+          "start": 2.08,
+          "end": 2.48
         },
         {
           "id": "w9",
-          "text": "long.",
-          "start": 2.8,
-          "end": 3.2
+          "text": "neighbor",
+          "start": 2.48,
+          "end": 2.88
+        },
+        {
+          "id": "w10",
+          "text": "carries",
+          "start": 2.88,
+          "end": 3.28
+        },
+        {
+          "id": "w11",
+          "text": "least.",
+          "start": 3.28,
+          "end": 3.92
+        },
+        {
+          "id": "w12",
+          "text": "Offices",
+          "start": 3.92,
+          "end": 4.56
+        },
+        {
+          "id": "w13",
+          "text": "should",
+          "start": 4.56,
+          "end": 4.8
+        },
+        {
+          "id": "w14",
+          "text": "try",
+          "start": 4.8,
+          "end": 5.2
+        },
+        {
+          "id": "w15",
+          "text": "it.",
+          "start": 5.2,
+          "end": 5.68
         }
       ],
       "voiced": [
-        0.01929166666666667,
-        3.2331666666666665
+        0.07116666666666666,
+        5.218875
       ],
-      "offset": 36.3163
+      "offset": 37.2153
     },
     "s10": {
       "key": {
-        "text": "Silent columns follow every turn so closely, your back boils. Your feet never got the news.",
+        "text": "Empty, its column sinks, and you roll into the dip.",
         "voice": "am_onyx",
         "provider": "kokoro",
         "speed": 0.95
@@ -819,110 +867,74 @@
       "words": [
         {
           "id": "w0",
-          "text": "Silent",
-          "start": 0,
-          "end": 0.48
+          "text": "Empty",
+          "start": 0.08,
+          "end": 0.4
         },
         {
           "id": "w1",
-          "text": "columns",
+          "text": "its",
           "start": 0.48,
-          "end": 1.04
+          "end": 0.56
         },
         {
           "id": "w2",
-          "text": "follow",
-          "start": 1.04,
-          "end": 1.36
+          "text": "column",
+          "start": 0.72,
+          "end": 1.12
         },
         {
           "id": "w3",
-          "text": "every",
-          "start": 1.36,
-          "end": 1.6
+          "text": "sinks",
+          "start": 1.12,
+          "end": 1.52
         },
         {
           "id": "w4",
-          "text": "turn",
+          "text": "and",
           "start": 1.6,
-          "end": 1.92
+          "end": 1.76
         },
         {
           "id": "w5",
-          "text": "so",
-          "start": 1.92,
-          "end": 2.16
+          "text": "you",
+          "start": 1.76,
+          "end": 1.92
         },
         {
           "id": "w6",
-          "text": "closely,",
-          "start": 2.16,
-          "end": 2.64
+          "text": "roll",
+          "start": 1.92,
+          "end": 2.24
         },
         {
           "id": "w7",
-          "text": "your",
-          "start": 2.64,
-          "end": 2.72
+          "text": "into",
+          "start": 2.24,
+          "end": 2.4
         },
         {
           "id": "w8",
-          "text": "back",
-          "start": 2.8,
-          "end": 3.12
+          "text": "the",
+          "start": 2.4,
+          "end": 2.64
         },
         {
           "id": "w9",
-          "text": "boils,",
-          "start": 3.12,
-          "end": 3.76
-        },
-        {
-          "id": "w10",
-          "text": "your",
-          "start": 3.76,
-          "end": 3.92
-        },
-        {
-          "id": "w11",
-          "text": "feet",
-          "start": 4,
-          "end": 4.32
-        },
-        {
-          "id": "w12",
-          "text": "never",
-          "start": 4.32,
-          "end": 4.56
-        },
-        {
-          "id": "w13",
-          "text": "got",
-          "start": 4.56,
-          "end": 4.8
-        },
-        {
-          "id": "w14",
-          "text": "the",
-          "start": 4.8,
-          "end": 4.96
-        },
-        {
-          "id": "w15",
-          "text": "news.",
-          "start": 4.96,
-          "end": 5.76
+          "text": "dip.",
+          "start": 2.64,
+          "end": 3.12
         }
       ],
       "voiced": [
-        0.014416666666666664,
-        5.377625
+        0.020791666666666663,
+        3.0225416666666667
       ],
-      "offset": 39.915
+      "offset": 42.7934
     },
     "s11": {
       "key": {
-        "text": "A heat pump, like your fridge, carries that warmth to your feet.",
+        "text": "That neighbor fills, spills, sinks. The wave rolls you off your arm.",
         "voice": "am_onyx",
         "provider": "kokoro",
         "speed": 0.95
@@ -931,86 +943,86 @@
       "words": [
         {
           "id": "w0",
-          "text": "A",
+          "text": "That",
           "start": 0,
-          "end": 0.16
+          "end": 0.24
         },
         {
           "id": "w1",
-          "text": "heat",
-          "start": 0.16,
-          "end": 0.4
+          "text": "neighbor",
+          "start": 0.24,
+          "end": 0.48
         },
         {
           "id": "w2",
-          "text": "pump",
-          "start": 0.4,
-          "end": 0.64
+          "text": "fills,",
+          "start": 0.56,
+          "end": 0.96
         },
         {
           "id": "w3",
-          "text": "like",
-          "start": 0.72,
-          "end": 0.88
+          "text": "spills,",
+          "start": 0.96,
+          "end": 1.52
         },
         {
           "id": "w4",
-          "text": "your",
-          "start": 0.88,
-          "end": 1.04
-        },
-        {
-          "id": "w5",
-          "text": "fridge",
-          "start": 1.04,
-          "end": 1.44
-        },
-        {
-          "id": "w6",
-          "text": "carries",
-          "start": 1.6,
+          "text": "sinks,",
+          "start": 1.52,
           "end": 2
         },
         {
-          "id": "w7",
-          "text": "that",
+          "id": "w5",
+          "text": "the",
           "start": 2,
           "end": 2.16
         },
         {
-          "id": "w8",
-          "text": "warmth",
+          "id": "w6",
+          "text": "wave",
           "start": 2.16,
-          "end": 2.64
+          "end": 2.48
+        },
+        {
+          "id": "w7",
+          "text": "rolls",
+          "start": 2.48,
+          "end": 2.88
+        },
+        {
+          "id": "w8",
+          "text": "you",
+          "start": 2.88,
+          "end": 3.04
         },
         {
           "id": "w9",
-          "text": "to",
-          "start": 2.64,
-          "end": 2.8
+          "text": "off",
+          "start": 3.04,
+          "end": 3.28
         },
         {
           "id": "w10",
           "text": "your",
-          "start": 2.8,
-          "end": 3.04
+          "start": 3.28,
+          "end": 3.44
         },
         {
           "id": "w11",
-          "text": "feet.",
-          "start": 3.04,
+          "text": "arm.",
+          "start": 3.44,
           "end": 3.76
         }
       ],
       "voiced": [
-        0.040124999999999994,
-        3.249791666666667
+        0.019,
+        3.756083333333333
       ],
-      "offset": 45.6325
+      "offset": 46.177
     },
     "s12": {
       "key": {
-        "text": "Cool back. Warm feet. Your blanket retires.",
+        "text": "Nobody is in charge. My arms rarely ask me.",
         "voice": "am_onyx",
         "provider": "kokoro",
         "speed": 0.95
@@ -1019,56 +1031,68 @@
       "words": [
         {
           "id": "w0",
-          "text": "Cool",
+          "text": "Nobody",
           "start": 0.08,
-          "end": 0.48
+          "end": 0.56
         },
         {
           "id": "w1",
-          "text": "back,",
-          "start": 0.48,
+          "text": "is",
+          "start": 0.56,
           "end": 0.72
         },
         {
           "id": "w2",
-          "text": "warm",
+          "text": "in",
           "start": 0.72,
-          "end": 1.04
+          "end": 0.88
         },
         {
           "id": "w3",
-          "text": "feet,",
-          "start": 1.04,
+          "text": "charge,",
+          "start": 0.88,
           "end": 1.36
         },
         {
           "id": "w4",
-          "text": "your",
-          "start": 1.44,
-          "end": 1.52
+          "text": "my",
+          "start": 1.36,
+          "end": 1.6
         },
         {
           "id": "w5",
-          "text": "blanket",
+          "text": "arms",
           "start": 1.6,
-          "end": 2.08
+          "end": 2
         },
         {
           "id": "w6",
-          "text": "retires.",
-          "start": 2.08,
+          "text": "rarely",
+          "start": 2,
+          "end": 2.48
+        },
+        {
+          "id": "w7",
+          "text": "ask",
+          "start": 2.48,
           "end": 2.88
+        },
+        {
+          "id": "w8",
+          "text": "me.",
+          "start": 2.88,
+          "end": 3.12
         }
       ],
       "voiced": [
-        0.022541666666666665,
-        2.7907083333333333
+        0.03191666666666666,
+        3.0776666666666666
       ],
-      "offset": 49.2398
+      "offset": 50.2811
     },
     "s13": {
       "key": {
-        "text": "Nothing bothers you, so you stop turning. By morning, your arm is numb.",
+        "text": "The wave can pick the wrong side. You turn back: shoulder, hip, arm.",
         "voice": "am_onyx",
         "provider": "kokoro",
         "speed": 0.95
@@ -1077,92 +1101,92 @@
       "words": [
         {
           "id": "w0",
-          "text": "Nothing",
+          "text": "The",
           "start": 0,
-          "end": 0.48
+          "end": 0.16
         },
         {
           "id": "w1",
-          "text": "bothers",
-          "start": 0.48,
-          "end": 0.88
+          "text": "wave",
+          "start": 0.16,
+          "end": 0.48
         },
         {
           "id": "w2",
-          "text": "you,",
-          "start": 0.88,
-          "end": 1.12
+          "text": "can",
+          "start": 0.48,
+          "end": 0.64
         },
         {
           "id": "w3",
-          "text": "so",
-          "start": 1.12,
-          "end": 1.28
+          "text": "pick",
+          "start": 0.64,
+          "end": 0.88
         },
         {
           "id": "w4",
-          "text": "you",
-          "start": 1.28,
-          "end": 1.44
+          "text": "the",
+          "start": 0.88,
+          "end": 0.96
         },
         {
           "id": "w5",
-          "text": "stop",
-          "start": 1.44,
-          "end": 1.6
+          "text": "wrong",
+          "start": 0.96,
+          "end": 1.28
         },
         {
           "id": "w6",
-          "text": "turning.",
-          "start": 1.76,
-          "end": 2.4
+          "text": "side.",
+          "start": 1.28,
+          "end": 1.68
         },
         {
           "id": "w7",
-          "text": "By",
-          "start": 2.4,
-          "end": 2.56
+          "text": "You",
+          "start": 1.68,
+          "end": 1.92
         },
         {
           "id": "w8",
-          "text": "morning",
-          "start": 2.56,
-          "end": 2.96
+          "text": "turn",
+          "start": 1.92,
+          "end": 2.16
         },
         {
           "id": "w9",
-          "text": "your",
-          "start": 3.04,
-          "end": 3.2
+          "text": "back,",
+          "start": 2.16,
+          "end": 2.48
         },
         {
           "id": "w10",
-          "text": "arm",
-          "start": 3.2,
-          "end": 3.52
+          "text": "shoul,",
+          "start": 2.48,
+          "end": 3.04
         },
         {
           "id": "w11",
-          "text": "is",
-          "start": 3.52,
-          "end": 3.68
+          "text": "hip,",
+          "start": 3.04,
+          "end": 3.36
         },
         {
           "id": "w12",
-          "text": "numb.",
-          "start": 3.68,
-          "end": 4.32
+          "text": "arm.",
+          "start": 3.44,
+          "end": 3.76
         }
       ],
       "voiced": [
-        0.029500000000000002,
-        4.126416666666667
+        0.022708333333333334,
+        3.726875
       ],
-      "offset": 52.381
+      "offset": 53.7161
     },
     "s14": {
       "key": {
-        "text": "While you still turned, each ring felt it. The bed remembers.",
+        "text": "Every thread you cross thickens, like a path through grass.",
         "voice": "am_onyx",
         "provider": "kokoro",
         "speed": 0.95
@@ -1171,80 +1195,74 @@
       "words": [
         {
           "id": "w0",
-          "text": "While",
+          "text": "Every",
           "start": 0,
-          "end": 0.24
+          "end": 0.32
         },
         {
           "id": "w1",
-          "text": "you",
-          "start": 0.24,
-          "end": 0.4
+          "text": "thread",
+          "start": 0.32,
+          "end": 0.64
         },
         {
           "id": "w2",
-          "text": "still",
-          "start": 0.4,
-          "end": 0.56
+          "text": "you",
+          "start": 0.64,
+          "end": 0.8
         },
         {
           "id": "w3",
-          "text": "turned,",
-          "start": 0.56,
-          "end": 1.04
+          "text": "cros",
+          "start": 0.8,
+          "end": 1.12
         },
         {
           "id": "w4",
-          "text": "each",
-          "start": 1.04,
-          "end": 1.2
-        },
-        {
-          "id": "w5",
-          "text": "ring",
-          "start": 1.2,
+          "text": "thickens",
+          "start": 1.12,
           "end": 1.52
         },
         {
+          "id": "w5",
+          "text": "like",
+          "start": 1.76,
+          "end": 1.92
+        },
+        {
           "id": "w6",
-          "text": "felt",
-          "start": 1.52,
-          "end": 1.84
+          "text": "a",
+          "start": 1.92,
+          "end": 2
         },
         {
           "id": "w7",
-          "text": "it,",
-          "start": 1.84,
-          "end": 2.08
+          "text": "path",
+          "start": 2,
+          "end": 2.4
         },
         {
           "id": "w8",
-          "text": "the",
-          "start": 2.08,
-          "end": 2.24
+          "text": "through",
+          "start": 2.4,
+          "end": 2.72
         },
         {
           "id": "w9",
-          "text": "bed",
-          "start": 2.24,
-          "end": 2.56
-        },
-        {
-          "id": "w10",
-          "text": "remembers.",
-          "start": 2.56,
-          "end": 3.2
+          "text": "grass.",
+          "start": 2.72,
+          "end": 3.28
         }
       ],
       "voiced": [
-        0.04341666666666666,
-        3.2327916666666665
+        0.025166666666666667,
+        3.23625
       ],
-      "offset": 56.844
+      "offset": 57.7978
     },
     "s15": {
       "key": {
-        "text": "A wave rolls you over again, and only your arm wakes.",
+        "text": "Now the wave comes early, your way: shoulder, hip, arm.",
         "voice": "am_onyx",
         "provider": "kokoro",
         "speed": 0.95
@@ -1253,80 +1271,74 @@
       "words": [
         {
           "id": "w0",
-          "text": "A",
+          "text": "Now",
           "start": 0,
-          "end": 0.16
+          "end": 0.24
         },
         {
           "id": "w1",
-          "text": "wave",
-          "start": 0.16,
-          "end": 0.56
+          "text": "the",
+          "start": 0.24,
+          "end": 0.32
         },
         {
           "id": "w2",
-          "text": "rolls",
-          "start": 0.56,
-          "end": 0.88
+          "text": "wave",
+          "start": 0.32,
+          "end": 0.64
         },
         {
           "id": "w3",
-          "text": "you",
-          "start": 0.88,
-          "end": 1.04
+          "text": "comes",
+          "start": 0.64,
+          "end": 0.88
         },
         {
           "id": "w4",
-          "text": "over",
-          "start": 1.04,
+          "text": "early",
+          "start": 0.88,
           "end": 1.2
         },
         {
           "id": "w5",
-          "text": "again,",
-          "start": 1.2,
-          "end": 1.6
+          "text": "your",
+          "start": 1.28,
+          "end": 1.36
         },
         {
           "id": "w6",
-          "text": "and",
-          "start": 1.6,
-          "end": 1.84
+          "text": "way,",
+          "start": 1.52,
+          "end": 1.92
         },
         {
           "id": "w7",
-          "text": "only",
-          "start": 1.84,
-          "end": 2.08
+          "text": "shoulder,",
+          "start": 1.92,
+          "end": 2.4
         },
         {
           "id": "w8",
-          "text": "your",
-          "start": 2.08,
-          "end": 2.24
+          "text": "hip,",
+          "start": 2.4,
+          "end": 2.88
         },
         {
           "id": "w9",
-          "text": "arm",
-          "start": 2.24,
-          "end": 2.56
-        },
-        {
-          "id": "w10",
-          "text": "wakes.",
-          "start": 2.56,
+          "text": "arm.",
+          "start": 2.88,
           "end": 3.28
         }
       ],
       "voiced": [
-        0.04570833333333332,
-        3.121875
+        0.021875000000000002,
+        3.101625
       ],
-      "offset": 60.4111
+      "offset": 61.3922
     },
     "s16": {
       "key": {
-        "text": "You get up. The bed keeps turning.",
+        "text": "You got up hours ago.",
         "voice": "am_onyx",
         "provider": "kokoro",
         "speed": 0.95
@@ -1337,50 +1349,38 @@
           "id": "w0",
           "text": "You",
           "start": 0.08,
-          "end": 0.24
+          "end": 0.16
         },
         {
           "id": "w1",
-          "text": "get",
+          "text": "got",
           "start": 0.24,
-          "end": 0.4
+          "end": 0.48
         },
         {
           "id": "w2",
-          "text": "up,",
-          "start": 0.4,
-          "end": 0.64
+          "text": "up",
+          "start": 0.48,
+          "end": 0.72
         },
         {
           "id": "w3",
-          "text": "the",
-          "start": 0.64,
-          "end": 0.8
+          "text": "hours",
+          "start": 0.72,
+          "end": 1.04
         },
         {
           "id": "w4",
-          "text": "bed",
-          "start": 0.8,
-          "end": 1.12
-        },
-        {
-          "id": "w5",
-          "text": "keeps",
-          "start": 1.12,
-          "end": 1.44
-        },
-        {
-          "id": "w6",
-          "text": "turning.",
-          "start": 1.44,
-          "end": 1.92
+          "text": "ago.",
+          "start": 1.04,
+          "end": 1.36
         }
       ],
       "voiced": [
-        0.05299999999999999,
-        1.97475
+        0.055791666666666656,
+        1.5587916666666668
       ],
-      "offset": 63.86
+      "offset": 64.818
     },
     "closing": {
       "key": {
@@ -1456,12 +1456,12 @@
         0.020791666666666663,
         2.778625
       ],
-      "offset": 66.4139
+      "offset": 66.956
     }
   },
   "speed": 0.95,
   "provider": "kokoro",
   "voice_id": "am_onyx",
   "gap": 0.38,
-  "planned_total": 70.793
+  "planned_total": 71.335
 }

@@ -12,23 +12,23 @@
       "runs": 2
     },
     "director": {
-      "state": "fallito",
-      "tries": 2,
-      "started": "2026-12-31T17:10:05+00:00",
-      "seconds": 0.1,
-      "input": "697b1ce1af3c2e41",
-      "finished": "2026-12-31T11:55:58+00:00",
-      "runs": 1,
-      "error": "NON VALIDO: 2 problemi in episodes/bed-2150/scenes.json\n  - s03: il fatto F2 non è in facts.md\n  - s04: il fatto F2 non è in facts.md"
-    },
-    "voice": {
       "state": "fatto",
       "tries": 0,
-      "started": "2026-12-31T16:22:03+00:00",
+      "started": "2026-12-31T17:15:45+00:00",
+      "seconds": 0.2,
+      "input": "c25f71a66e98e2fa",
+      "finished": "2026-12-31T17:15:45+00:00",
+      "runs": 2
+    },
+    "voice": {
+      "state": "fallito",
+      "tries": 2,
+      "started": "2026-12-31T17:16:45+00:00",
       "input": "e828608eaa30e6c6",
-      "seconds": 21.1,
+      "seconds": 6.0,
       "finished": "2026-12-31T16:22:24+00:00",
-      "runs": 3
+      "runs": 3,
+      "error": "ERRORE: sounds.json: la parola 'pushed' non è in s01."
     },
     "art": {
       "state": "fatto",
@@ -76,5 +76,5 @@
       "runs": 1
     }
   },
-  "updated": "2026-12-31T17:10:05+00:00"
+  "updated": "2026-12-31T17:16:51+00:00"
 }

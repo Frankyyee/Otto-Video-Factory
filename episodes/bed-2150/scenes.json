@@ -38,10 +38,56 @@
     "visual": "Otto's warm museum from brand/otto-reference.png: sand-coloured arches, round skylight, golden light, reflections on the polished floor. The bed of 2150 rests on the floor, empty, seen from above and close, at an angle. Its ivory columns hold the deep imprint of a person lying on one side, facing us: round head, shoulder, narrow waist, hip, one arm, two bent knees, feet. It fills most of the bed and its shadow is dark against the ivory, so it reads as a person even at thumbnail size. Otto stands behind it, at the top of the image, looking down at the shape.",
     "variant": "auto",
     "clip": null,
-    "start": null,
-    "end": null,
-    "words": [],
-    "audio": null,
+    "start": 0.0,
+    "end": 5.0,
+    "words": [
+      {
+        "text": "Nobody",
+        "start": 0.3,
+        "end": 0.839
+      },
+      {
+        "text": "is",
+        "start": 0.839,
+        "end": 0.999
+      },
+      {
+        "text": "in",
+        "start": 0.999,
+        "end": 1.159
+      },
+      {
+        "text": "this",
+        "start": 1.159,
+        "end": 1.399
+      },
+      {
+        "text": "bed.",
+        "start": 1.399,
+        "end": 1.879
+      },
+      {
+        "text": "Watch",
+        "start": 1.879,
+        "end": 2.199
+      },
+      {
+        "text": "it",
+        "start": 2.199,
+        "end": 2.439
+      },
+      {
+        "text": "turn",
+        "start": 2.439,
+        "end": 2.759
+      },
+      {
+        "text": "over.",
+        "start": 2.759,
+        "end": 3.045
+      }
+    ],
+    "audio": "episodes/bed-2150/audio/assets/voice/hook.wav",
     "motion": "From the first instant the imprint turns over by itself: the shoulder sinks into new columns first, then the hip follows, the arm comes last. Then we dive toward the hollow of the waist, and its darkness becomes the dark bedroom of s01.",
     "pace": "slow",
     "importance": "alta"
@@ -64,10 +110,66 @@
       "assets": [],
       "sfx": null,
       "hold": false,
-      "start": null,
-      "end": null,
-      "words": [],
-      "audio": null
+      "start": 5.0,
+      "end": 8.5667,
+      "words": [
+        {
+          "text": "Last",
+          "start": 5.208,
+          "end": 5.448
+        },
+        {
+          "text": "night,",
+          "start": 5.448,
+          "end": 5.608
+        },
+        {
+          "text": "your",
+          "start": 5.688,
+          "end": 5.928
+        },
+        {
+          "text": "flat",
+          "start": 5.928,
+          "end": 6.248
+        },
+        {
+          "text": "bed",
+          "start": 6.248,
+          "end": 6.568
+        },
+        {
+          "text": "needed",
+          "start": 6.568,
+          "end": 6.888
+        },
+        {
+          "text": "a",
+          "start": 6.888,
+          "end": 7.048
+        },
+        {
+          "text": "pillow",
+          "start": 7.048,
+          "end": 7.448
+        },
+        {
+          "text": "under",
+          "start": 7.448,
+          "end": 7.688
+        },
+        {
+          "text": "your",
+          "start": 7.688,
+          "end": 7.848
+        },
+        {
+          "text": "waist.",
+          "start": 7.848,
+          "end": 8.321
+        }
+      ],
+      "audio": "episodes/bed-2150/audio/assets/voice/s01.wav"
     },
     {
       "id": "s02",
@@ -95,10 +197,71 @@
       "assets": [],
       "sfx": "click-soft",
       "hold": false,
-      "start": null,
-      "end": null,
-      "words": [],
-      "audio": null
+      "start": 8.5667,
+      "end": 13.0,
+      "words": [
+        {
+          "text": "Now",
+          "start": 8.701,
+          "end": 8.989
+        },
+        {
+          "text": "a",
+          "start": 8.989,
+          "end": 9.149
+        },
+        {
+          "text": "thousand",
+          "start": 9.149,
+          "end": 9.549
+        },
+        {
+          "text": "columns",
+          "start": 9.549,
+          "end": 10.029
+        },
+        {
+          "text": "fit",
+          "start": 10.029,
+          "end": 10.349
+        },
+        {
+          "text": "you,",
+          "start": 10.349,
+          "end": 10.589
+        },
+        {
+          "text": "on",
+          "start": 10.669,
+          "end": 10.909
+        },
+        {
+          "text": "motors",
+          "start": 10.909,
+          "end": 11.389
+        },
+        {
+          "text": "run",
+          "start": 11.469,
+          "end": 11.709
+        },
+        {
+          "text": "by",
+          "start": 11.709,
+          "end": 11.949
+        },
+        {
+          "text": "one",
+          "start": 11.949,
+          "end": 12.189
+        },
+        {
+          "text": "computer.",
+          "start": 12.189,
+          "end": 12.75
+        }
+      ],
+      "audio": "episodes/bed-2150/audio/assets/voice/s02.wav"
     },
     {
       "id": "s03",
@@ -117,10 +280,51 @@
       "assets": [],
       "sfx": null,
       "hold": false,
-      "start": null,
-      "end": null,
-      "words": [],
-      "audio": null
+      "start": 13.0,
+      "end": 16.1333,
+      "words": [
+        {
+          "text": "Mystery",
+          "start": 13.13,
+          "end": 13.673
+        },
+        {
+          "text": "solved.",
+          "start": 13.673,
+          "end": 14.153
+        },
+        {
+          "text": "Now",
+          "start": 14.153,
+          "end": 14.313
+        },
+        {
+          "text": "try",
+          "start": 14.393,
+          "end": 14.713
+        },
+        {
+          "text": "sleeping",
+          "start": 14.713,
+          "end": 15.113
+        },
+        {
+          "text": "through",
+          "start": 15.113,
+          "end": 15.353
+        },
+        {
+          "text": "the",
+          "start": 15.353,
+          "end": 15.513
+        },
+        {
+          "text": "hum.",
+          "start": 15.513,
+          "end": 15.888
+        }
+      ],
+      "audio": "episodes/bed-2150/audio/assets/voice/s03.wav"
     },
     {
       "id": "s04",
@@ -137,10 +341,56 @@
       "assets": [],
       "sfx": "whoosh",
       "hold": false,
-      "start": null,
-      "end": null,
-      "words": [],
-      "audio": null
+      "start": 16.1333,
+      "end": 19.4667,
+      "words": [
+        {
+          "text": "I",
+          "start": 16.268,
+          "end": 16.379
+        },
+        {
+          "text": "pulled",
+          "start": 16.379,
+          "end": 16.699
+        },
+        {
+          "text": "out",
+          "start": 16.699,
+          "end": 16.859
+        },
+        {
+          "text": "the",
+          "start": 16.859,
+          "end": 17.019
+        },
+        {
+          "text": "motors.",
+          "start": 17.019,
+          "end": 17.579
+        },
+        {
+          "text": "Not",
+          "start": 17.579,
+          "end": 17.819
+        },
+        {
+          "text": "one",
+          "start": 17.819,
+          "end": 18.059
+        },
+        {
+          "text": "column",
+          "start": 18.059,
+          "end": 18.619
+        },
+        {
+          "text": "fell.",
+          "start": 18.619,
+          "end": 18.986
+        }
+      ],
+      "audio": "episodes/bed-2150/audio/assets/voice/s04.wav"
     },
     {
       "id": "s05",
@@ -167,10 +417,66 @@
       "assets": [],
       "sfx": "ping",
       "hold": false,
-      "start": null,
-      "end": null,
-      "words": [],
-      "audio": null
+      "start": 19.4667,
+      "end": 23.6667,
+      "words": [
+        {
+          "text": "Muscles",
+          "start": 19.636,
+          "end": 20.116
+        },
+        {
+          "text": "now.",
+          "start": 20.116,
+          "end": 20.436
+        },
+        {
+          "text": "Charge",
+          "start": 20.436,
+          "end": 20.916
+        },
+        {
+          "text": "tightens",
+          "start": 20.916,
+          "end": 21.396
+        },
+        {
+          "text": "a",
+          "start": 21.396,
+          "end": 21.476
+        },
+        {
+          "text": "gold",
+          "start": 21.476,
+          "end": 21.716
+        },
+        {
+          "text": "ring,",
+          "start": 21.716,
+          "end": 22.036
+        },
+        {
+          "text": "and",
+          "start": 22.036,
+          "end": 22.196
+        },
+        {
+          "text": "gel",
+          "start": 22.196,
+          "end": 22.436
+        },
+        {
+          "text": "grows",
+          "start": 22.676,
+          "end": 22.996
+        },
+        {
+          "text": "tall.",
+          "start": 22.996,
+          "end": 23.406
+        }
+      ],
+      "audio": "episodes/bed-2150/audio/assets/voice/s05.wav"
     },
     {
       "id": "s06",
@@ -190,10 +496,71 @@
       "assets": [],
       "sfx": null,
       "hold": false,
-      "start": null,
-      "end": null,
-      "words": [],
-      "audio": null
+      "start": 23.6667,
+      "end": 28.1333,
+      "words": [
+        {
+          "text": "Silent,",
+          "start": 23.786,
+          "end": 24.252
+        },
+        {
+          "text": "they",
+          "start": 24.252,
+          "end": 24.332
+        },
+        {
+          "text": "fit",
+          "start": 24.492,
+          "end": 24.732
+        },
+        {
+          "text": "so",
+          "start": 24.732,
+          "end": 24.892
+        },
+        {
+          "text": "closely,",
+          "start": 24.892,
+          "end": 25.372
+        },
+        {
+          "text": "your",
+          "start": 25.372,
+          "end": 25.452
+        },
+        {
+          "text": "arm",
+          "start": 25.532,
+          "end": 25.772
+        },
+        {
+          "text": "goes",
+          "start": 25.772,
+          "end": 26.092
+        },
+        {
+          "text": "numb.",
+          "start": 26.092,
+          "end": 26.652
+        },
+        {
+          "text": "The",
+          "start": 26.652,
+          "end": 26.812
+        },
+        {
+          "text": "computer",
+          "start": 26.812,
+          "end": 27.292
+        },
+        {
+          "text": "approves.",
+          "start": 27.292,
+          "end": 27.885
+        }
+      ],
+      "audio": "episodes/bed-2150/audio/assets/voice/s06.wav"
     },
     {
       "id": "s07",
@@ -210,10 +577,71 @@
       "assets": [],
       "sfx": null,
       "hold": false,
-      "start": null,
-      "end": null,
-      "words": [],
-      "audio": null
+      "start": 28.1333,
+      "end": 32.2667,
+      "words": [
+        {
+          "text": "I",
+          "start": 28.265,
+          "end": 28.377
+        },
+        {
+          "text": "took",
+          "start": 28.377,
+          "end": 28.617
+        },
+        {
+          "text": "the",
+          "start": 28.617,
+          "end": 28.777
+        },
+        {
+          "text": "computer.",
+          "start": 28.777,
+          "end": 29.337
+        },
+        {
+          "text": "Everything",
+          "start": 29.337,
+          "end": 29.817
+        },
+        {
+          "text": "stopped.",
+          "start": 29.817,
+          "end": 30.377
+        },
+        {
+          "text": "Then",
+          "start": 30.377,
+          "end": 30.537
+        },
+        {
+          "text": "the",
+          "start": 30.617,
+          "end": 30.697
+        },
+        {
+          "text": "bed",
+          "start": 30.697,
+          "end": 31.017
+        },
+        {
+          "text": "rolled",
+          "start": 31.017,
+          "end": 31.497
+        },
+        {
+          "text": "you",
+          "start": 31.497,
+          "end": 31.737
+        },
+        {
+          "text": "over.",
+          "start": 31.737,
+          "end": 32.007
+        }
+      ],
+      "audio": "episodes/bed-2150/audio/assets/voice/s07.wav"
     },
     {
       "id": "s08",
@@ -233,10 +661,91 @@
       "assets": [],
       "sfx": null,
       "hold": false,
-      "start": null,
-      "end": null,
-      "words": [],
-      "audio": null
+      "start": 32.2667,
+      "end": 37.1667,
+      "words": [
+        {
+          "text": "Each",
+          "start": 32.387,
+          "end": 32.597
+        },
+        {
+          "text": "ring",
+          "start": 32.597,
+          "end": 32.917
+        },
+        {
+          "text": "feels",
+          "start": 32.917,
+          "end": 33.157
+        },
+        {
+          "text": "your",
+          "start": 33.157,
+          "end": 33.317
+        },
+        {
+          "text": "weight,",
+          "start": 33.317,
+          "end": 33.557
+        },
+        {
+          "text": "and",
+          "start": 33.557,
+          "end": 33.797
+        },
+        {
+          "text": "fills",
+          "start": 33.797,
+          "end": 34.117
+        },
+        {
+          "text": "with",
+          "start": 34.117,
+          "end": 34.357
+        },
+        {
+          "text": "charge",
+          "start": 34.357,
+          "end": 34.757
+        },
+        {
+          "text": "like",
+          "start": 34.757,
+          "end": 34.917
+        },
+        {
+          "text": "a",
+          "start": 34.917,
+          "end": 35.077
+        },
+        {
+          "text": "cup.",
+          "start": 35.077,
+          "end": 35.557
+        },
+        {
+          "text": "Faster",
+          "start": 35.557,
+          "end": 36.117
+        },
+        {
+          "text": "under",
+          "start": 36.117,
+          "end": 36.357
+        },
+        {
+          "text": "your",
+          "start": 36.357,
+          "end": 36.517
+        },
+        {
+          "text": "hip.",
+          "start": 36.517,
+          "end": 36.907
+        }
+      ],
+      "audio": "episodes/bed-2150/audio/assets/voice/s08.wav"
     },
     {
       "id": "s09",
@@ -263,10 +772,91 @@
       "assets": [],
       "sfx": "sparkle",
       "hold": false,
-      "start": null,
-      "end": null,
-      "words": [],
-      "audio": null
+      "start": 37.1667,
+      "end": 42.7,
+      "words": [
+        {
+          "text": "Full,",
+          "start": 37.295,
+          "end": 37.615
+        },
+        {
+          "text": "it",
+          "start": 37.695,
+          "end": 37.855
+        },
+        {
+          "text": "spills",
+          "start": 37.855,
+          "end": 38.255
+        },
+        {
+          "text": "down",
+          "start": 38.255,
+          "end": 38.415
+        },
+        {
+          "text": "a",
+          "start": 38.415,
+          "end": 38.495
+        },
+        {
+          "text": "gold",
+          "start": 38.495,
+          "end": 38.735
+        },
+        {
+          "text": "thread,",
+          "start": 38.735,
+          "end": 39.055
+        },
+        {
+          "text": "to",
+          "start": 39.135,
+          "end": 39.295
+        },
+        {
+          "text": "whichever",
+          "start": 39.295,
+          "end": 39.695
+        },
+        {
+          "text": "neighbor",
+          "start": 39.695,
+          "end": 40.095
+        },
+        {
+          "text": "carries",
+          "start": 40.095,
+          "end": 40.495
+        },
+        {
+          "text": "least.",
+          "start": 40.495,
+          "end": 41.135
+        },
+        {
+          "text": "Offices",
+          "start": 41.135,
+          "end": 41.775
+        },
+        {
+          "text": "should",
+          "start": 41.775,
+          "end": 42.015
+        },
+        {
+          "text": "try",
+          "start": 42.015,
+          "end": 42.415
+        },
+        {
+          "text": "it.",
+          "start": 42.415,
+          "end": 42.435
+        }
+      ],
+      "audio": "episodes/bed-2150/audio/assets/voice/s09.wav"
     },
     {
       "id": "s10",
@@ -285,10 +875,61 @@
       "assets": [],
       "sfx": null,
       "hold": false,
-      "start": null,
-      "end": null,
-      "words": [],
-      "audio": null
+      "start": 42.7,
+      "end": 46.0667,
+      "words": [
+        {
+          "text": "Empty,",
+          "start": 42.873,
+          "end": 43.193
+        },
+        {
+          "text": "its",
+          "start": 43.273,
+          "end": 43.353
+        },
+        {
+          "text": "column",
+          "start": 43.513,
+          "end": 43.913
+        },
+        {
+          "text": "sinks,",
+          "start": 43.913,
+          "end": 44.313
+        },
+        {
+          "text": "and",
+          "start": 44.393,
+          "end": 44.553
+        },
+        {
+          "text": "you",
+          "start": 44.553,
+          "end": 44.713
+        },
+        {
+          "text": "roll",
+          "start": 44.713,
+          "end": 45.033
+        },
+        {
+          "text": "into",
+          "start": 45.033,
+          "end": 45.193
+        },
+        {
+          "text": "the",
+          "start": 45.193,
+          "end": 45.433
+        },
+        {
+          "text": "dip.",
+          "start": 45.433,
+          "end": 45.816
+        }
+      ],
+      "audio": "episodes/bed-2150/audio/assets/voice/s10.wav"
     },
     {
       "id": "s11",
@@ -309,10 +950,71 @@
       "assets": [],
       "sfx": null,
       "hold": false,
-      "start": null,
-      "end": null,
-      "words": [],
-      "audio": null
+      "start": 46.0667,
+      "end": 50.2,
+      "words": [
+        {
+          "text": "That",
+          "start": 46.196,
+          "end": 46.417
+        },
+        {
+          "text": "neighbor",
+          "start": 46.417,
+          "end": 46.657
+        },
+        {
+          "text": "fills,",
+          "start": 46.737,
+          "end": 47.137
+        },
+        {
+          "text": "spills,",
+          "start": 47.137,
+          "end": 47.697
+        },
+        {
+          "text": "sinks.",
+          "start": 47.697,
+          "end": 48.177
+        },
+        {
+          "text": "The",
+          "start": 48.177,
+          "end": 48.337
+        },
+        {
+          "text": "wave",
+          "start": 48.337,
+          "end": 48.657
+        },
+        {
+          "text": "rolls",
+          "start": 48.657,
+          "end": 49.057
+        },
+        {
+          "text": "you",
+          "start": 49.057,
+          "end": 49.217
+        },
+        {
+          "text": "off",
+          "start": 49.217,
+          "end": 49.457
+        },
+        {
+          "text": "your",
+          "start": 49.457,
+          "end": 49.617
+        },
+        {
+          "text": "arm.",
+          "start": 49.617,
+          "end": 49.933
+        }
+      ],
+      "audio": "episodes/bed-2150/audio/assets/voice/s11.wav"
     },
     {
       "id": "s12",
@@ -331,10 +1033,56 @@
       "assets": [],
       "sfx": null,
       "hold": false,
-      "start": null,
-      "end": null,
-      "words": [],
-      "audio": null
+      "start": 50.2,
+      "end": 53.6333,
+      "words": [
+        {
+          "text": "Nobody",
+          "start": 50.361,
+          "end": 50.841
+        },
+        {
+          "text": "is",
+          "start": 50.841,
+          "end": 51.001
+        },
+        {
+          "text": "in",
+          "start": 51.001,
+          "end": 51.161
+        },
+        {
+          "text": "charge.",
+          "start": 51.161,
+          "end": 51.641
+        },
+        {
+          "text": "My",
+          "start": 51.641,
+          "end": 51.881
+        },
+        {
+          "text": "arms",
+          "start": 51.881,
+          "end": 52.281
+        },
+        {
+          "text": "rarely",
+          "start": 52.281,
+          "end": 52.761
+        },
+        {
+          "text": "ask",
+          "start": 52.761,
+          "end": 53.161
+        },
+        {
+          "text": "me.",
+          "start": 53.161,
+          "end": 53.359
+        }
+      ],
+      "audio": "episodes/bed-2150/audio/assets/voice/s12.wav"
     },
     {
       "id": "s13",
@@ -353,10 +1101,76 @@
       "assets": [],
       "sfx": null,
       "hold": false,
-      "start": null,
-      "end": null,
-      "words": [],
-      "audio": null
+      "start": 53.6333,
+      "end": 57.7,
+      "words": [
+        {
+          "text": "The",
+          "start": 53.739,
+          "end": 53.876
+        },
+        {
+          "text": "wave",
+          "start": 53.876,
+          "end": 54.196
+        },
+        {
+          "text": "can",
+          "start": 54.196,
+          "end": 54.356
+        },
+        {
+          "text": "pick",
+          "start": 54.356,
+          "end": 54.596
+        },
+        {
+          "text": "the",
+          "start": 54.596,
+          "end": 54.676
+        },
+        {
+          "text": "wrong",
+          "start": 54.676,
+          "end": 54.996
+        },
+        {
+          "text": "side.",
+          "start": 54.996,
+          "end": 55.396
+        },
+        {
+          "text": "You",
+          "start": 55.396,
+          "end": 55.636
+        },
+        {
+          "text": "turn",
+          "start": 55.636,
+          "end": 55.876
+        },
+        {
+          "text": "back:",
+          "start": 55.876,
+          "end": 56.196
+        },
+        {
+          "text": "shoulder,",
+          "start": 56.196,
+          "end": 56.756
+        },
+        {
+          "text": "hip,",
+          "start": 56.756,
+          "end": 57.076
+        },
+        {
+          "text": "arm.",
+          "start": 57.156,
+          "end": 57.443
+        }
+      ],
+      "audio": "episodes/bed-2150/audio/assets/voice/s13.wav"
     },
     {
       "id": "s14",
@@ -383,10 +1197,61 @@
       "assets": [],
       "sfx": null,
       "hold": false,
-      "start": null,
-      "end": null,
-      "words": [],
-      "audio": null
+      "start": 57.7,
+      "end": 61.3,
+      "words": [
+        {
+          "text": "Every",
+          "start": 57.823,
+          "end": 58.118
+        },
+        {
+          "text": "thread",
+          "start": 58.118,
+          "end": 58.438
+        },
+        {
+          "text": "you",
+          "start": 58.438,
+          "end": 58.598
+        },
+        {
+          "text": "cross",
+          "start": 58.598,
+          "end": 58.918
+        },
+        {
+          "text": "thickens,",
+          "start": 58.918,
+          "end": 59.318
+        },
+        {
+          "text": "like",
+          "start": 59.558,
+          "end": 59.718
+        },
+        {
+          "text": "a",
+          "start": 59.718,
+          "end": 59.798
+        },
+        {
+          "text": "path",
+          "start": 59.798,
+          "end": 60.198
+        },
+        {
+          "text": "through",
+          "start": 60.198,
+          "end": 60.518
+        },
+        {
+          "text": "grass.",
+          "start": 60.518,
+          "end": 61.034
+        }
+      ],
+      "audio": "episodes/bed-2150/audio/assets/voice/s14.wav"
     },
     {
       "id": "s15",
@@ -405,10 +1270,61 @@
       "assets": [],
       "sfx": null,
       "hold": false,
-      "start": null,
-      "end": null,
-      "words": [],
-      "audio": null
+      "start": 61.3,
+      "end": 64.7667,
+      "words": [
+        {
+          "text": "Now",
+          "start": 61.414,
+          "end": 61.632
+        },
+        {
+          "text": "the",
+          "start": 61.632,
+          "end": 61.712
+        },
+        {
+          "text": "wave",
+          "start": 61.712,
+          "end": 62.032
+        },
+        {
+          "text": "comes",
+          "start": 62.032,
+          "end": 62.272
+        },
+        {
+          "text": "early,",
+          "start": 62.272,
+          "end": 62.592
+        },
+        {
+          "text": "your",
+          "start": 62.672,
+          "end": 62.752
+        },
+        {
+          "text": "way:",
+          "start": 62.912,
+          "end": 63.312
+        },
+        {
+          "text": "shoulder,",
+          "start": 63.312,
+          "end": 63.792
+        },
+        {
+          "text": "hip,",
+          "start": 63.792,
+          "end": 64.272
+        },
+        {
+          "text": "arm.",
+          "start": 64.272,
+          "end": 64.494
+        }
+      ],
+      "audio": "episodes/bed-2150/audio/assets/voice/s15.wav"
     },
     {
       "id": "s16",
@@ -425,10 +1341,36 @@
       "assets": [],
       "sfx": "whoosh-short",
       "hold": false,
-      "start": null,
-      "end": null,
-      "words": [],
-      "audio": null
+      "start": 64.7667,
+      "end": 66.8667,
+      "words": [
+        {
+          "text": "You",
+          "start": 64.898,
+          "end": 64.978
+        },
+        {
+          "text": "got",
+          "start": 65.058,
+          "end": 65.298
+        },
+        {
+          "text": "up",
+          "start": 65.298,
+          "end": 65.538
+        },
+        {
+          "text": "hours",
+          "start": 65.538,
+          "end": 65.858
+        },
+        {
+          "text": "ago.",
+          "start": 65.858,
+          "end": 66.178
+        }
+      ],
+      "audio": "episodes/bed-2150/audio/assets/voice/s16.wav"
     }
   ],
   "closing": {
@@ -436,10 +1378,61 @@
     "visual": "Same view as the first second. Otto's warm museum from brand/otto-reference.png: sand-coloured arches, round skylight, golden light, reflections on the polished floor. The empty bed, seen from above and close, with the deep imprint of a person lying on one side, facing us: round head, shoulder, narrow waist, hip, one arm, two bent knees, feet. It fills most of the bed and its shadow is dark against the ivory, so it reads as a person even at thumbnail size. Otto behind it, his golden eye on the viewer.",
     "template": "end-loop",
     "assets": [],
-    "start": null,
-    "end": null,
-    "words": [],
-    "audio": null,
+    "start": 66.8667,
+    "end": 71.3333,
+    "words": [
+      {
+        "text": "Nobody",
+        "start": 67.036,
+        "end": 67.516
+      },
+      {
+        "text": "is",
+        "start": 67.516,
+        "end": 67.676
+      },
+      {
+        "text": "in",
+        "start": 67.676,
+        "end": 67.836
+      },
+      {
+        "text": "this",
+        "start": 67.836,
+        "end": 67.996
+      },
+      {
+        "text": "bed.",
+        "start": 67.996,
+        "end": 68.476
+      },
+      {
+        "text": "That",
+        "start": 68.476,
+        "end": 68.716
+      },
+      {
+        "text": "was",
+        "start": 68.716,
+        "end": 68.876
+      },
+      {
+        "text": "you,",
+        "start": 68.876,
+        "end": 69.116
+      },
+      {
+        "text": "last",
+        "start": 69.196,
+        "end": 69.516
+      },
+      {
+        "text": "night.",
+        "start": 69.516,
+        "end": 69.735
+      }
+    ],
+    "audio": "episodes/bed-2150/audio/assets/voice/closing.wav",
     "motion": "The arm of the imprint settles last, exactly where it was in the first second. Then only Otto's golden eye moves: from the empty shape to us, on 'you'.",
     "pace": "slow",
     "importance": "media"

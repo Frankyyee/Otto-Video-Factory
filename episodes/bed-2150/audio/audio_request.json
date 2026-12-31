@@ -5,76 +5,68 @@
   "speed": 0.95,
   "lines": [
     {
-      "id": "hook",
-      "text": "Nobody is in this bed. Watch it turn over."
-    },
-    {
       "id": "s01",
-      "text": "Last night, you pushed a pillow under your waist. Your bed needed help."
+      "text": "Last night, your flat bed needed a pillow under your waist."
     },
     {
       "id": "s02",
-      "text": "It is flat. You are not."
+      "text": "Now a thousand columns fit you, on motors run by one computer."
     },
     {
       "id": "s03",
-      "text": "Memory foam softens where you are warm, and fills the gap."
+      "text": "Mystery solved. Now try sleeping through the hum."
     },
     {
       "id": "s04",
-      "text": "You sink, and it never pushes back. Perfect for me. I have no bones."
+      "text": "I pulled out the motors. Not one column fell."
     },
     {
       "id": "s05",
-      "text": "So foam became columns. A motor lifts each one until it meets you."
+      "text": "Muscles now. Charge tightens a gold ring, and gel grows tall."
     },
     {
       "id": "s06",
-      "text": "Now nothing hangs, and nobody sleeps. A thousand motors hum."
+      "text": "Silent, they fit so closely, your arm goes numb. The computer approves."
     },
     {
       "id": "s07",
-      "text": "I guard the next bed. At night, it turns toward me."
+      "text": "I took the computer. Everything stopped. Then the bed rolled you over."
     },
     {
       "id": "s08",
-      "text": "Motors became muscles. Electricity tightens a ring, and gel must rise."
+      "text": "Each ring feels your weight, and fills with charge like a cup. Faster under your hip."
     },
     {
       "id": "s09",
-      "text": "My arms work this way. Squeezed thin, they grow long."
+      "text": "Full, it spills down a gold thread, to whichever neighbor carries least. Offices should try it."
     },
     {
       "id": "s10",
-      "text": "Silent columns follow every turn so closely, your back boils. Your feet never got the news."
+      "text": "Empty, its column sinks, and you roll into the dip."
     },
     {
       "id": "s11",
-      "text": "A heat pump, like your fridge, carries that warmth to your feet."
+      "text": "That neighbor fills, spills, sinks. The wave rolls you off your arm."
     },
     {
       "id": "s12",
-      "text": "Cool back. Warm feet. Your blanket retires."
+      "text": "Nobody is in charge. My arms rarely ask me."
     },
     {
       "id": "s13",
-      "text": "Nothing bothers you, so you stop turning. By morning, your arm is numb."
+      "text": "The wave can pick the wrong side. You turn back: shoulder, hip, arm."
     },
     {
       "id": "s14",
-      "text": "While you still turned, each ring felt it. The bed remembers."
+      "text": "Every thread you cross thickens, like a path through grass."
     },
     {
       "id": "s15",
-      "text": "A wave rolls you over again, and only your arm wakes."
+      "text": "Now the wave comes early, your way: shoulder, hip, arm."
     },
     {
       "id": "s16",
-      "text": "You get up. The bed keeps turning."
-    },
-    {
-      "id": "closing",
-      "text": "Nobody is in this bed. That was you, last night."
+      "text": "You got up hours ago."
     }
   ],
   "bgm": {
