@@ -19,7 +19,7 @@ Tutto l'episodio è un solo film: un palcoscenico 3D disegnato come il cartone d
 ## Procedura
 `F` = `python3 .claude/skills/otto-animate/scripts/film.py`
 
-1. **Leggi** `references/film.md` (come si scrive `film/film.js`) e `references/ritmo.md` (movimento, tagli, passaggi). Come esempio completo apri `episodes/bed-2050/film/film.js`.
+1. **Leggi** `references/film.md` (come si scrive `film/film.js`) e `references/ritmo.md` (movimento, tagli, passaggi). Come esempio completo apri `episodes/bed-2050/film/film.js`: vale per la tecnica, non per la storia. È nato prima del 2150 e il suo letto finale fluttua: non copiarlo.
 2. **Riusa i luoghi** in `library/sets/`. Un luogo o un oggetto che servirà ancora va lì, non nell'episodio.
 3. **Scrivi una scena e guardala subito:** `F frames <id> --at 12.4 13.0 --full`; per un movimento `F frames <id> --strip s05 --n 12`.
 4. **Verifica gli appigli:** `python3 .claude/skills/otto-animate/scripts/check_film.py <id> --source`
