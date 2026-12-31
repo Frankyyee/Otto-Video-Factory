@@ -1,267 +1,287 @@
 {
-  "lufs": -14.2,
+  "lufs": -14.0,
   "true_peak_db": -2.0,
-  "seconds": 70.8,
+  "seconds": 71.333,
   "sfx": [
     {
       "at": 0.0,
-      "sfx": "hum"
-    },
-    {
-      "at": 1.199,
       "sfx": "ticks"
     },
     {
-      "at": 2.759,
-      "sfx": "shimmer"
+      "at": 4.65,
+      "sfx": "whoosh-short"
     },
     {
-      "at": 4.4,
-      "sfx": "whoosh-cinematic"
-    },
-    {
-      "at": 5.767,
-      "sfx": "cloth"
-    },
-    {
-      "at": 6.267,
-      "sfx": "impact-bass-2"
-    },
-    {
-      "at": 8.687,
-      "sfx": "sink"
-    },
-    {
-      "at": 9.625,
-      "sfx": "impact-bass-1"
-    },
-    {
-      "at": 10.505,
-      "sfx": "ping"
-    },
-    {
-      "at": 11.38,
-      "sfx": "cloth"
-    },
-    {
-      "at": 12.36,
+      "at": 5.0,
       "sfx": "air"
     },
     {
-      "at": 13.6,
-      "sfx": "pour"
-    },
-    {
-      "at": 15.207,
-      "sfx": "sink"
-    },
-    {
-      "at": 17.107,
-      "sfx": "shimmer"
-    },
-    {
-      "at": 19.384,
+      "at": 7.048,
       "sfx": "cloth"
     },
     {
-      "at": 19.584,
+      "at": 8.801,
+      "sfx": "cloth"
+    },
+    {
+      "at": 9.149,
       "sfx": "ticks"
     },
     {
-      "at": 21.584,
-      "sfx": "hum"
-    },
-    {
-      "at": 22.864,
+      "at": 12.189,
       "sfx": "click-soft"
     },
     {
-      "at": 24.038,
-      "sfx": "cloth"
-    },
-    {
-      "at": 26.178,
+      "at": 10.909,
       "sfx": "hum"
     },
     {
-      "at": 27.138,
+      "at": 13.0,
+      "sfx": "hum"
+    },
+    {
+      "at": 15.513,
       "sfx": "impact-bass-1"
     },
     {
-      "at": 28.294,
-      "sfx": "whoosh-cinematic"
+      "at": 16.279,
+      "sfx": "whoosh"
     },
     {
-      "at": 29.974,
+      "at": 16.699,
       "sfx": "ticks"
     },
     {
-      "at": 30.95,
-      "sfx": "whoosh-short"
-    },
-    {
-      "at": 32.263,
-      "sfx": "whoosh-short"
-    },
-    {
-      "at": 32.663,
-      "sfx": "pour"
-    },
-    {
-      "at": 33.023,
-      "sfx": "ticks"
-    },
-    {
-      "at": 33.663,
+      "at": 17.019,
       "sfx": "impact-bass-2"
     },
     {
-      "at": 34.453,
+      "at": 18.369,
       "sfx": "click-soft"
     },
     {
-      "at": 35.263,
-      "sfx": "click-soft"
+      "at": 18.619,
+      "sfx": "impact-bass-1"
     },
     {
-      "at": 35.583,
-      "sfx": "riser"
-    },
-    {
-      "at": 36.1,
+      "at": 19.167,
       "sfx": "whoosh-short"
     },
     {
-      "at": 38.236,
+      "at": 20.436,
+      "sfx": "pour"
+    },
+    {
+      "at": 20.916,
       "sfx": "pop"
     },
     {
-      "at": 39.116,
-      "sfx": "shimmer"
-    },
-    {
-      "at": 39.6,
-      "sfx": "whoosh-short"
-    },
-    {
-      "at": 40.955,
-      "sfx": "cloth"
-    },
-    {
-      "at": 41.055,
-      "sfx": "ticks"
-    },
-    {
-      "at": 43.035,
-      "sfx": "riser"
-    },
-    {
-      "at": 44.875,
-      "sfx": "sink"
-    },
-    {
-      "at": 46.033,
-      "sfx": "click-soft"
-    },
-    {
-      "at": 46.133,
-      "sfx": "hum"
-    },
-    {
-      "at": 47.233,
-      "sfx": "pour"
-    },
-    {
-      "at": 48.673,
+      "at": 21.016,
       "sfx": "chime"
     },
     {
-      "at": 49.32,
-      "sfx": "air"
+      "at": 22.496,
+      "sfx": "riser"
     },
     {
-      "at": 50.84,
-      "sfx": "cloth"
+      "at": 24.892,
+      "sfx": "ticks"
     },
     {
-      "at": 51.32,
-      "sfx": "impact-bass-2"
-    },
-    {
-      "at": 52.411,
-      "sfx": "air"
-    },
-    {
-      "at": 56.061,
+      "at": 26.092,
       "sfx": "sink"
     },
     {
-      "at": 56.667,
-      "sfx": "whoosh-short"
-    },
-    {
-      "at": 57.884,
-      "sfx": "cloth"
-    },
-    {
-      "at": 58.314,
-      "sfx": "ping"
-    },
-    {
-      "at": 58.564,
-      "sfx": "ticks"
-    },
-    {
-      "at": 59.404,
-      "sfx": "shimmer"
-    },
-    {
-      "at": 60.233,
-      "sfx": "shimmer"
-    },
-    {
-      "at": 60.971,
-      "sfx": "impact-bass-1"
-    },
-    {
-      "at": 60.971,
-      "sfx": "ticks"
-    },
-    {
-      "at": 61.291,
-      "sfx": "cloth"
-    },
-    {
-      "at": 62.651,
-      "sfx": "sparkle"
-    },
-    {
-      "at": 63.691,
-      "sfx": "whoosh-short"
-    },
-    {
-      "at": 64.1,
-      "sfx": "air"
-    },
-    {
-      "at": 64.98,
-      "sfx": "ping"
-    },
-    {
-      "at": 65.2,
-      "sfx": "ticks"
-    },
-    {
-      "at": 67.454,
+      "at": 26.812,
       "sfx": "hum"
     },
     {
-      "at": 68.334,
+      "at": 27.292,
+      "sfx": "cloth"
+    },
+    {
+      "at": 28.777,
+      "sfx": "whoosh"
+    },
+    {
+      "at": 29.817,
+      "sfx": "sink"
+    },
+    {
+      "at": 30.917,
+      "sfx": "cloth"
+    },
+    {
+      "at": 31.837,
+      "sfx": "ping"
+    },
+    {
+      "at": 31.917,
+      "sfx": "whoosh-short"
+    },
+    {
+      "at": 33.317,
       "sfx": "impact-bass-1"
     },
     {
-      "at": 68.974,
+      "at": 33.797,
+      "sfx": "pour"
+    },
+    {
+      "at": 35.557,
+      "sfx": "pour"
+    },
+    {
+      "at": 36.617,
+      "sfx": "chime"
+    },
+    {
+      "at": 37.645,
+      "sfx": "click-soft"
+    },
+    {
+      "at": 37.855,
+      "sfx": "pop"
+    },
+    {
+      "at": 37.905,
+      "sfx": "pour"
+    },
+    {
+      "at": 39.695,
+      "sfx": "sparkle"
+    },
+    {
+      "at": 41.135,
+      "sfx": "sink"
+    },
+    {
+      "at": 43.913,
+      "sfx": "sink"
+    },
+    {
+      "at": 44.713,
+      "sfx": "cloth"
+    },
+    {
+      "at": 45.333,
+      "sfx": "impact-bass-1"
+    },
+    {
+      "at": 46.737,
+      "sfx": "chime"
+    },
+    {
+      "at": 47.137,
+      "sfx": "pop"
+    },
+    {
+      "at": 47.697,
+      "sfx": "sink"
+    },
+    {
+      "at": 48.337,
+      "sfx": "ticks"
+    },
+    {
+      "at": 48.337,
+      "sfx": "whoosh-cinematic"
+    },
+    {
+      "at": 49.217,
+      "sfx": "impact-bass-2"
+    },
+    {
+      "at": 50.0,
+      "sfx": "whoosh-short"
+    },
+    {
+      "at": 51.581,
+      "sfx": "ticks"
+    },
+    {
+      "at": 52.761,
+      "sfx": "ping"
+    },
+    {
+      "at": 53.283,
+      "sfx": "whoosh"
+    },
+    {
+      "at": 54.076,
+      "sfx": "cloth"
+    },
+    {
+      "at": 56.196,
+      "sfx": "pop"
+    },
+    {
+      "at": 56.756,
+      "sfx": "pop"
+    },
+    {
+      "at": 57.156,
+      "sfx": "pop"
+    },
+    {
+      "at": 57.823,
       "sfx": "shimmer"
+    },
+    {
+      "at": 58.918,
+      "sfx": "impact-bass-1"
+    },
+    {
+      "at": 58.918,
+      "sfx": "chime"
+    },
+    {
+      "at": 59.558,
+      "sfx": "shimmer"
+    },
+    {
+      "at": 62.072,
+      "sfx": "pop"
+    },
+    {
+      "at": 62.272,
+      "sfx": "whoosh-cinematic"
+    },
+    {
+      "at": 63.312,
+      "sfx": "whoosh-short"
+    },
+    {
+      "at": 63.792,
+      "sfx": "whoosh-short"
+    },
+    {
+      "at": 64.272,
+      "sfx": "whoosh-short"
+    },
+    {
+      "at": 64.272,
+      "sfx": "riser"
+    },
+    {
+      "at": 65.298,
+      "sfx": "cloth"
+    },
+    {
+      "at": 65.808,
+      "sfx": "impact-bass-1"
+    },
+    {
+      "at": 64.767,
+      "sfx": "ticks"
+    },
+    {
+      "at": 67.036,
+      "sfx": "ticks"
+    },
+    {
+      "at": 68.876,
+      "sfx": "chime"
     }
   ],
   "music": "generata da mix_audio.py, nessuna licenza di terzi",

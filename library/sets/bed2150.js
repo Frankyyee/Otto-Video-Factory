@@ -1,21 +1,21 @@
-/* Il letto del 2150: base di grafite posata a terra, un migliaio di colonnine d'avorio, finestra con anelli d'oro, piastra ai piedi.
+/* Il letto del 2150: base di grafite posata a terra, un migliaio di colonnine d'avorio fino ai piedi (l'ultima fila più alta), finestra con anelli d'oro.
    Coordinate del letto = coordinate del mondo (pavimento a y -3.2). La testa sta a sinistra, chi guarda è a z positivo.
    bed.tilt inclina tutto verso la camera: è il "visto dall'alto" senza spostare il museo dipinto. */
 import { THREE, toon, ink, smoothNormals, light, glow, shadow, box, solid, rnd, smooth, lerp, clamp, E } from "../assets/js/otto-set.js";
-export const F = -3.2, RIM = -0.62, NX = 51, NZ = 33, STEP = 0.158, X0 = -4.58, Z0 = -2.528, PLATE = 3.42;
+export const F = -3.2, RIM = -0.62, NX = 59, NZ = 33, STEP = 0.158, X0 = -4.58, Z0 = -2.528;
 export const colX = (i) => X0 + i * STEP, colZ = (j) => Z0 + j * STEP;
 
 // ── l'impronta: una persona su un fianco, fatta di giunture ─────────────────
-/* Un solo giro per tutto il film. p 0 = rivolta verso di noi, 1 = rivolta dall'altra parte. Ordine: fianco, spalla, testa, ginocchia. */
-const DELAY = { hip: 0, shoulder: 0.13, head: 0.26, knee: 0.42, foot: 0.5 }, SPAN = 0.5;
-export function pose(p) {
-  const side = (k) => { const q = clamp((p - DELAY[k]) / SPAN); return 1 - 2 * E.io(q); };
-  const h = side("hip"), s = side("shoulder"), e = side("head"), k = side("knee"), f = side("foot"), flat = (v) => 1 - v * v;
+/* q 0..1 è il giro. from 1: parte rivolta verso di noi; -1: parte dall'altra parte. Ordine "shoulder": spalla, fianco, braccio (la strada di chi dorme); "hip": parte dal fianco (l'onda). */
+const ORDER = { shoulder: { shoulder: 0, head: 0.1, hip: 0.3, knee: 0.42, foot: 0.48, arm: 0.64 }, hip: { hip: 0, shoulder: 0.16, head: 0.3, knee: 0.42, foot: 0.5, arm: 0.6 } }, SPAN = 0.36;
+export function pose(p, { order = "shoulder", from = 1 } = {}) {
+  const DELAY = ORDER[order], side = (k) => { const q = clamp((p - DELAY[k]) / SPAN); return from * (1 - 2 * E.io(q)); };
+  const h = side("hip"), s = side("shoulder"), e = side("head"), k = side("knee"), f = side("foot"), m = side("arm"), flat = (v) => 1 - v * v;
   const hip = [0.35, -0.55 * h], kn = 1.62 * k, k2 = 0.72 * k;
   const K1 = [hip[0] + Math.sqrt(Math.max(0.2, 2.45 ** 2 - (kn - hip[1]) ** 2)), kn], K2 = [hip[0] + Math.sqrt(Math.max(0.2, 2.2 ** 2 - (k2 - hip[1]) ** 2)), k2 - 0.2 * k];
   const leg = (K, z, L) => [K[0] + Math.sqrt(Math.max(0.1, L * L - (z - K[1]) ** 2)), z];
   const A1 = leg(K1, 0.1 * f, 1.85), A2 = leg(K2, -0.85 * f, 1.5), w = 0.1 * flat(h), v = 0.12 * flat(s);
-  const S = [-1.95, -0.22 * s], EL = [-1.55 - 0.1 * flat(s), 1.42 * s + 0.02], HA = [-2.7 + 1.3 * flat(s), 1.5 * s];
+  const S = [-1.95, -0.22 * s], EL = [-1.55 - 0.1 * flat(m), 1.42 * m + 0.02], HA = [-2.7 + 1.3 * flat(m), 1.5 * m];
   // [a, b, raggio a, raggio b, profondità]
   return [
     [[-3.58, 0.3 * e], [-3.46, 0.28 * e], 0.8, 0.8, 0.5], [[-3.0, 0.1 * e], S, 0.3, 0.4, 0.4],
@@ -25,6 +25,8 @@ export function pose(p) {
     [S, EL, 0.36, 0.28, 0.46], [EL, HA, 0.27, 0.25, 0.44],
   ];
 }
+/** 1 sull'ultima fila tutto intorno, 0 altrove: lì le colonnine restano alte e fanno da sponda. */
+export const border = (x, z) => { const ax = Math.abs(x), az = Math.abs(z), qx = ax - 3.52, qz = az - 1.46; return smooth(0.30, 0.16, qx > 0 && qz > 0 ? 1.2 - Math.hypot(qx, qz) : Math.min(4.72 - ax, 2.66 - az)); };
 /** Profondità dello scavo in un punto, e quanto è vicino al bordo. */
 export function dent(P, x, z) {
   let d = 0, near = 9;
@@ -41,8 +43,8 @@ const CV = `attribute float aTop; attribute vec3 aSh; attribute vec3 aLit; unifo
 const CF = `uniform vec3 uKeyCol,uShade,uWarm; uniform float uAmb,uCut; varying vec3 vN,vV,vSh,vLit; varying float vD,vY,vX,vZ;
   void main(){ if(gl_FragCoord.x<uCut) discard; vec3 n=normalize(vN); float d=dot(n,normalize(vec3(-.55,.72,-.05)));
     float open=vSh.z; float k=(smoothstep(-.1,.25,d)*.55+smoothstep(.45,.8,d)*.45)*(1.-.92*vSh.x);
-    vec3 dark=vec3(.30,.165,.15), mid=vec3(.86,.72,.56), lit=vec3(1.,.935,.79);
-    vec3 c = k<.5 ? mix(vec3(.60,.43,.35),mid,k*2.) : mix(mid,lit,k*2.-1.);
+    vec3 dark=vec3(.23,.115,.125), mid=vec3(.93,.83,.72), lit=vec3(1.,.975,.90);
+    vec3 c = k<.5 ? mix(vec3(.62,.47,.44),mid,k*2.) : mix(mid,lit,k*2.-1.);
     c = mix(c, dark, vSh.y);                                      // dentro lo scavo
     c = mix(c, dark*.62, smoothstep(.02,.62,vD)*(1.-open*.72));    // fra una colonna e l'altra
     float f=pow(1.-max(dot(n,normalize(vV)),0.),2.); c = mix(c, vec3(.20,.115,.10), smoothstep(.55,.95,f)*.8);
@@ -71,9 +73,9 @@ export function makeBed2150() {
   const BV = "varying vec3 vL,vN,vV; uniform float uOut,uPx; void main(){ vL=position; vN=normal; vec4 w=modelMatrix*vec4(position,1.); vV=normalize(transpose(mat3(modelMatrix))*(cameraPosition-w.xyz)); vec4 mv=viewMatrix*w; if(uOut>0.){ vec3 n=normalize(mat3(viewMatrix)*mat3(modelMatrix)*normal); mv.xy+=normalize(n.xy+1e-5)*uOut*uPx*-mv.z; mv.z-=.02; } gl_Position=projectionMatrix*mv; }";
   const BF = `uniform vec4 uWin; uniform vec3 uKeyCol,uShade,uRim; uniform float uCut,uGlow,uAmb,uMir,uAlpha; varying vec3 vL,vN,vV;
     void main(){ if(gl_FragCoord.x<uCut) discard; float s=9.; if(vL.z>1.4){ vec2 q=abs(vL.xy-uWin.xy)-uWin.zw+min(uWin.w,.40); s=length(max(q,0.))+min(max(q.x,q.y),0.)-min(uWin.w,.40); } if(s<0.) { if(uMir<.5) discard; gl_FragColor=vec4(vec3(.62,.38,.18)*(.6+uGlow),uAlpha*.3); return; }
-      vec3 n=normalize(vN); float d=dot(n,normalize(vec3(-.5,.72,.42))); float k=smoothstep(-.12,.2,d)*.6+smoothstep(.55,.8,d)*.4; vec3 c=mix(vec3(.135,.125,.15),vec3(.33,.32,.36),k); c=mix(c,vec3(.50,.48,.52),smoothstep(.72,1.,n.y)*.75);
+      vec3 n=normalize(vN); float d=dot(n,normalize(vec3(-.5,.72,.42))); float k=smoothstep(-.12,.2,d)*.6+smoothstep(.55,.8,d)*.4; vec3 c=mix(vec3(.105,.098,.125),vec3(.27,.26,.31),k); c=mix(c,vec3(.50,.48,.52),smoothstep(.72,1.,n.y)*.75);
       c+=vec3(1.,.80,.52)*smoothstep(.86,.97,dot(reflect(-normalize(vec3(-.35,.8,.45)),n),normalize(vV)))*.42; c+=vec3(.55,.33,.18)*smoothstep(-2.2,-3.2,vL.y)*.28*max(0.,n.z); // il pavimento caldo si riflette sotto
-      if(n.y>.6&&vL.x<3.52&&vL.x>-4.72&&abs(vL.z)<2.62) c=vec3(.15,.085,.08);
+      if(n.y>.6&&abs(vL.x)<4.72&&abs(vL.z)<2.62) c=vec3(.15,.085,.08);
       float f=pow(1.-max(dot(n,normalize(vV)),0.),3.); c+=uRim*f*.22; c*=mix(uShade,uKeyCol,.55+.45*k)*uAmb*1.08;
       if(s<.15){ vec3 gold=mix(vec3(.52,.31,.11),vec3(1.,.83,.46),smoothstep(-.6,.5,sin(vL.x*.9+vL.y*2.)+n.y)); c=s<.028?vec3(.16,.10,.09):s<.10?gold*(1.+.5*uGlow):vec3(.16,.10,.09); }
       gl_FragColor=vec4(c, uAlpha*(uMir>.5?.85*smoothstep(-1.,-3.2,vL.y):1.)); }`;
@@ -84,18 +86,11 @@ export function makeBed2150() {
   const under = new THREE.Mesh(new THREE.PlaneGeometry(1, 1), shadow(1, 1, 0.75, "#2a1512").material); under.rotation.x = -Math.PI / 2; under.scale.set(14.5, 9.2, 1); under.position.set(0.25, F + 0.01, 0.25); under.renderOrder = 2; g.under = under;
   bed.add(line, base, mir, under);
 
-  // piastra ai piedi: lamina liscia incassata nella base
-  const plateU = { uHot: { value: 0 }, uCut: cut };
-  const psh = new THREE.Shape(), a = 3.56, b = 4.72, zz = 2.25, c = 0.75; psh.moveTo(a, -zz); psh.lineTo(b - c, -zz); psh.absarc(b - c, -zz + c, c, -Math.PI / 2, 0); psh.lineTo(b, zz - c); psh.absarc(b - c, zz - c, c, 0, Math.PI / 2); psh.lineTo(a, zz); psh.closePath();
-  const plateY = -0.98, pg = new THREE.ExtrudeGeometry(psh, { depth: 0.5, bevelThickness: 0.08, bevelSize: 0.08, bevelSegments: 4, curveSegments: 16 }).rotateX(-Math.PI / 2).translate(0, plateY - 0.58, 0);
-  const plate = new THREE.Mesh(smoothNormals(pg), new THREE.ShaderMaterial({ vertexShader: BV, uniforms: { ...light, ...plateU, uOut: { value: 0 }, uPx: px }, fragmentShader: `uniform vec3 uKeyCol,uShade; uniform float uHot,uCut,uAmb; varying vec3 vL,vN,vV; void main(){ if(gl_FragCoord.x<uCut) discard; vec3 n=normalize(vN); float k=smoothstep(-.1,.7,dot(n,normalize(vec3(-.5,.8,.2)))); vec3 c=mix(vec3(.42,.30,.22),vec3(.86,.66,.42),k); c+=.16*smoothstep(.96,1.,sin(vL.x*2.2+vL.z*.7))*n.y; c*=mix(uShade,uKeyCol,.4+.6*k)*uAmb; c=mix(c,vec3(1.,.66,.25),uHot*(.35+.4*n.y)); gl_FragColor=vec4(c,1.); }` }));
-  const pl = new THREE.Mesh(plate.geometry, ink(3.5)); bed.add(pl, plate); g.plate = plateU.uHot; g.plateLine = pl;
-
   // le colonnine
   const N = NX * NZ, [cg, { aTop, aSh, aLit }] = columnGeo(0.073, N);
   const cols = new THREE.InstancedMesh(cg, columnMat({ uBot: { value: F + 0.45 }, uCut: cut }), N); cols.frustumCulled = false; bed.add(cols); g.cols = cols;
   const M = new THREE.Matrix4(), dead = new Uint8Array(N), T = new Float32Array(N);
-  for (let j = 0; j < NZ; j++) for (let i = 0; i < NX; i++) { const x = colX(i), z = colZ(j), qx = -x - (4.72 - 1.2), qz = Math.abs(z) - (2.66 - 1.2); dead[j * NX + i] = qx > 0 && qz > 0 && Math.hypot(qx, qz) > 1.2 ? 1 : 0; M.setPosition(x, 0, z); cols.setMatrixAt(j * NX + i, M); }
+  for (let j = 0; j < NZ; j++) for (let i = 0; i < NX; i++) { const x = colX(i), z = colZ(j), qx = Math.abs(x) - (4.72 - 1.2), qz = Math.abs(z) - (2.66 - 1.2); dead[j * NX + i] = qx > 0 && qz > 0 && Math.hypot(qx, qz) > 1.2 ? 1 : 0; M.setPosition(x, 0, z); cols.setMatrixAt(j * NX + i, M); }
 
   // dietro la finestra: tubi di gel con l'anello d'oro, più grandi delle colonnine perché si leggano
   const NR = 19, ringX = (i) => g.win0 - 3.42 + i * 0.38, RZ = 2.7; g.win0 = win.uWin.value.x; g.NR = NR; g.ringX = ringX;
