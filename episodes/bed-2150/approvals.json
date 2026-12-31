@@ -1,0 +1,15 @@
+{
+  "decisions": [
+    {
+      "id": 1,
+      "question": "Guardato il video nuovo, che cosa facciamo?",
+      "options": [
+        "A Un ultimo giro gratuito sui tre punti deboli",
+        "B Tenerlo così come prova",
+        "C Cambiare ancora storia o ritmo"
+      ],
+      "advice": "A: i difetti sono concentrati in pochi secondi",
+      "opened": "2026-12-31"
+    }
+  ]
+}

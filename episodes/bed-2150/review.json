@@ -1,30 +1,53 @@
 {
-  "giro": 1,
+  "giro": 2,
   "fase": "prova",
-  "racconto_muto": "Versione nuova, giudicata sulle prove dell'editor prima del montaggio completo. Un letto vuoto si gira da solo. Una donna dorme male, il materasso diventa colonnine a motore comandate da una scatola, la stanza trema. Otto butta via i motori, poi la scatola: tutto si spegne e qualcosa si muove. Dentro il letto un peso schiaccia il gel, una tazza d'ambra si riempie, trabocca verso quella vuota, la colonnina cede e una palla viola rotola. Otto muove un braccio. Una strada d'oro si ingrossa, la seguiamo, la coperta cade e sotto non c'e' nessuno.",
+  "racconto_muto": "Un letto vuoto cambia impronta da solo davanti a Otto. Una donna dorme male sul letto piatto; il materasso diventa colonnine a motore comandate da una scatola. I motori cadono, poi Otto stacca la scatola: buio, e il letto la gira lo stesso. Dentro, il peso schiaccia il gel, un anello si riempie d'ambra e trabocca nel vicino, la colonnina cede, il corpo rotola. Un filo usato spesso si ingrossa come un sentiero. La coperta si affloscia: sotto non c'e' nessuno, il letto ripete la notte passata.",
   "fotogrammi": [
-    "18 s: i motori cadono e le colonnine restano su, chiaro e divertente",
-    "35-37 s: la tazza d'ambra sale piu' in fretta sotto il fianco, si capisce muta",
-    "39-41 s: l'ambra va dalla tazza piena a quella vuota, chiaro anche in piccolo",
-    "44,3 s: il corpo e' una palla viola con una toppa e un braccio grigio incollato",
-    "54-57 s: il museo ha un pavimento di assi di legno scuro",
-    "59,8 s: la carica nel filo e' una macchia frastagliata a strisce",
-    "65-68 s: il cartello 2150 AD copre il collo e il tentacolo di Otto"
+    "31,4 s: la testa e' girata dall'altra parte e la gobba si e' spostata; Otto molto scuro ma l'occhio acceso si legge",
+    "36,5 s: due colonnine a confronto, anello pieno e anello vuoto, il migliore del film; pero' tra il cappuccio e il gel c'e' una fessura e il cappuccio sembra sospeso",
+    "44,8 s: donna riconoscibile ma con viso da giocattolo, mano grigia, corpo che resta sopra la colonnina scesa",
+    "56,2 s: pavimento del museo giusto; alcune colonnine bucano il bordo destro della coperta, bordo a onde regolari, mano approssimativa",
+    "59,6 s: il filo ingrossato si legge subito come un sentiero; fondo vuoto",
+    "65,2 s: coperta che si affloscia sull'impronta, Otto e museo coerenti; una riga sottile nera attraversa la coperta"
   ],
   "voti": {
-    "apertura": {"voto": 4, "perche": "L'impronta si legge e il letto ora stacca dal fondo. La coperta a terra pero' e' una striscia turchese molto accesa che ruba lo sguardo."},
-    "chiarezza della catena": {"voto": 4, "perche": "Da 32 a 42 s si capisce muto che cosa sente, come conta e a chi passa la carica. Meno chiaro chi rotola a 43-50 s."},
-    "tensione": {"voto": 4, "perche": "Motori come grandine (18 s), spegnimento (30 s), corsa sul filo (62 s), coperta sul vuoto (65 s): sorprese diverse. Il giro al buio di 31 s si perde."},
-    "bellezza": {"voto": 3, "perche": "s05, s08, s09 e s12 sono i fotogrammi migliori fatti finora. La palla viola (43-50 s) e la macchia a strisce (59 s) sembrano provvisorie."},
-    "coerenza di stile": {"voto": 3, "perche": "A 54-57 s il museo ha un pavimento di legno che non e' quello di otto-reference.png. La palla con toppa sembra di un'altra serie rispetto alla dormiente."},
-    "sincronizzazione": {"voto": 4, "perche": "Guardata sulle prove, non ascoltata: 'fell', 'tightens', 'spills', 'sinks' cadono sull'azione."}
+    "apertura": {
+      "voto": 4,
+      "perche": "L'impronta che si muove da sola si capisce muta e incuriosisce. La coperta a terra e' ora quieta. Non 5: per cinque secondi l'inquadratura cambia poco."
+    },
+    "chiarezza della catena": {
+      "voto": 4,
+      "perche": "Pesa, si riempie, trabocca, cede, ricorda: ogni passo ha la sua immagine, 32-42 s e 58-64 s sono chiari anche senza voce. A 45 s pero' la voce dice che rotoli nell'avvallamento e il corpo quasi non si sposta: il giro vero si vede solo da 48 s."
+    },
+    "tensione": {
+      "voto": 4,
+      "perche": "Sorprese diverse a 18, 30, 62 e 65 s. Il tratto piu' lento e' 42,7-50 s: quasi la stessa inquadratura per sette secondi."
+    },
+    "bellezza": {
+      "voto": 3,
+      "perche": "Colonnine, anelli e luce sono belli. La donna in 3D no: mano grigia a 43-49 s, viso semplice, colonnine che bucano la coperta a 56 s."
+    },
+    "coerenza di stile": {
+      "voto": 3,
+      "perche": "Il museo ora e' quello di Otto. Ma la donna disegnata fino a 28 s e quella in 3D dopo sembrano due persone diverse, e la seconda non e' al livello di otto-reference.png."
+    },
+    "sincronizzazione": {
+      "voto": 4,
+      "perche": "Misure buone e azioni sulle parole nei fotogrammi guardati; i suoni non li ho potuti ascoltare. Accento debole a 38 s e 31 s."
+    }
   },
-  "non_toccare": ["s01-s06", "s08 e s09", "colonnine, anelli e onda di s10-s11", "s12", "s15", "impronta in apertura, s16 e chiusura"],
+  "non_toccare": [
+    "apertura",
+    "s04-s06",
+    "s08 e s09",
+    "s12",
+    "s14 e s15",
+    "s16 e chiusura"
+  ],
   "da_correggere": [
-    "s10-s11, 42,7-50,2 s: il corpo e' una palla viola con toppa e un braccio grigio attaccato. Risultato: si riconosce subito una persona che dorme e che rotola.",
-    "s13, 53,6-57,7 s: pavimento di assi di legno e corpo rigido come un sarcofago. Risultato: pavimento del museo di otto-reference.png, e una persona sotto la coperta che si rigira in tre spinte.",
-    "s14, 57,7-61,3 s: la carica e' una macchia frastagliata a strisce arancioni. Risultato: luce che scorre morbida dentro il filo, che si ingrossa a ogni passaggio.",
-    "s07, 30,5-32,3 s: al buio il giro si perde. Risultato: a 200 pixel si vede la gobba passare da un lato all'altro.",
-    "s16-closing e hook: il cartello 2150 AD copre collo e tentacolo di Otto; la coperta a terra e' un nastro acceso che ruba lo sguardo. Risultato: Otto libero, coperta riconoscibile e piu' quieta."
+    "43-50 s e 54-57 s: la donna in 3D sembra un giocattolo, diversa da quella disegnata, e la mano e' grigia fino alla parola 'arm'. Risultato: la stessa persona di 24 s, con pelle naturale.",
+    "44-46 s: il corpo resta sopra la colonnina che scende. Risultato: su 'roll into the dip' si vede il corpo scivolare nell'avvallamento, senza sette secondi di inquadratura ferma.",
+    "56 s: colonnine che bucano la coperta e bordo a onde regolari. Risultato: stoffa intera, che cade per il suo peso.",
+    "36 s: fessura tra cappuccio e gel. Risultato: il cappuccio poggia sul gel."
   ]
 }

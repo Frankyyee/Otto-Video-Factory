@@ -6,4 +6,4 @@ Una riga per episodio. Serve a non contraddirsi e a non ripetersi.
 |---|---|---|---|---|---|
 | bed | The bed of air | Assenza | This is where your story ends, and mine begins. | inquadratura balcony | It never let go of you. |
 | door | The door with a moving floor | Contraddizione | I know the next. | inquadratura awakening | Today, it still knows you. |
-| bed-2150 | The bed that sleeps without you | Presenza invisibile | At night, it turns toward me. | film | That was you, last night. |
+| bed-2150 | The bed that sleeps without you | Presenza invisibile | Not one column fell. | film | That was you, last night. |

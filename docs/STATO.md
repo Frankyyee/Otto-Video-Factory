@@ -3,7 +3,7 @@
 Aggiornato: 31 dicembre 2026
 
 ## Fatto
-- Tutti e sei gli agenti in `.claude/agents/` sono stati riscritti, con dodici skill `otto-*`. Provati insieme per la prima volta su `bed-2150`, dal director alla consegna (31 dicembre 2026), tranne `social-manager`. `story-writer` non è servito: la storia era già buona.
+- Tutti e sei gli agenti in `.claude/agents/` sono stati riscritti, con dodici skill `otto-*`. Provati insieme per la prima volta su `bed-2150`, dal director alla consegna (31 dicembre 2026), tranne `social-manager`. `story-writer` è entrato nella seconda versione, dopo i commenti di Francesco.
 - `story-writer`, con la skill `otto-story`. Provato su `umbrella-2150`, `shoe-2150`, `toilet-2150`, `glasses-2150`. Il controllo chiede anche curiosità, obiezione, stati dell'oggetto, prove e un perché per ogni forma.
 - `script-writer`, provato su tre storie. Copioni in `_archivio/prove-copioni/`, da approvare: sono precedenti alla regola del perché e della tecnologia, quindi valgono come esempi di tono.
 - `director`, con `otto-occhio` (giudicare). Il piano di dove spendere, con prompt e costi, è dentro `otto-clips`. Il gusto di Francesco è in `brand/gusto_francesco.md`. Il copione si approva solo con `production.md`. Un video con voti sotto 4 dopo due giri lo decide Francesco.
@@ -14,13 +14,13 @@ Aggiornato: 31 dicembre 2026
 - **I sì di Francesco stanno in un solo registro**, `approvals.json` di ogni episodio, e sono un blocco vero: senza, `spend.py guard` ferma le spese e `social.py begin` ferma gli invii. Se il video cambia, il sì decade.
 - Passaggi tra gli agenti allineati, con una prova automatica: `.claude/skills/otto-capo/scripts/prova_passaggi.py`.
 - `bed-2050`: video di prova gratuito fatto con il nuovo editor. Aspetta i commenti di Francesco. La sua storia è superata da `bed-2150`, e con la voce più veloce dura 57,6 s: non passa più il minimo di 60, quindi non va rifatto.
-- `bed-2150`: storia corretta e copione riscritto (31 dicembre 2026). Un letto vuoto che si gira da solo: ripete come ti sei mosso la notte prima. Scelto da Francesco il 31 dicembre 2026 rispetto a "il letto che ti aspetta" (`_archivio/bed-2150-letto-che-aspetta/`). Corretto con le note del director: il letto impara mentre ti giri ancora, poi ripete. **Prova gratuita finita il 31 dicembre 2026:** 70,8 secondi, 4 su 5 in tutti gli aspetti dopo un giro di correzioni, zero crediti. Aspetta il giudizio di Francesco. Il video non è su GitHub: non è ancora approvato e pesa 111 MB, troppo. Si rifà con `produce.py next`, in circa 25 minuti. Per farla girare davvero in s15 serve un secondo disegno della dormiente, di spalle.
+- `bed-2150`: storia corretta e copione riscritto (31 dicembre 2026). Un letto vuoto che si gira da solo: ripete come ti sei mosso la notte prima. Scelto da Francesco il 31 dicembre 2026 rispetto a "il letto che ti aspetta" (`_archivio/bed-2150-letto-che-aspetta/`). Corretto con le note del director: il letto impara mentre ti giri ancora, poi ripete. **Prima prova gratuita (31 dicembre 2026):** Francesco ha chiesto cambiamenti: più fluido, più intrattenente, più dettagli su come funziona. È archiviata in `_archivio/bed-2150-prima-versione/`. **Versione nuova finita il 31 dicembre 2026:** storia, copione, voce e film rifatti, 71,3 secondi, zero crediti. Voti: 4 su 5 in apertura, chiarezza, tensione e sincronizzazione; 3 su 5 in bellezza e coerenza di stile, dopo un giro di correzioni. Punto più debole: la donna in 3D (43-50 s e 54-57 s), diversa da quella disegnata. Aspetta il giudizio di Francesco. Il video non è su GitHub: non è approvato e pesa 126 MB. Si rifà con `produce.py next`, in circa 25 minuti.
 - `bed` e `door`: prove vecchie, che partivano dalla storia antica.
 - Immagine approvata: Otto senza oggetti sullo sfondo. Letto del 2150 (`brand/objects/letto-2150.jpg`): proposta, da confermare.
 
 ## Prossimi passi, in ordine
 1. Commenti di Francesco sul video di prova `bed-2050` e sui copioni di prova
-2. Commenti di Francesco sul video di prova di `bed-2150`
+2. Giudizio di Francesco sulla versione nuova di `bed-2150`: ultimo giro sui tre punti deboli, tenerla come prova o cambiare ancora
 3. Prima prova a pagamento, con preventivo: voce finale e 2-3 clip con Higgsfield
 4. Collegare i social
 

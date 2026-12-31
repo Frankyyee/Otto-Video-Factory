@@ -1,10 +1,10 @@
 # Who is turning over in this empty bed?
 
-An empty bed that turns over in its sleep. Follow it back to yours, one flaw at a time, and find out who is moving.
+No motors. No computer. Nobody in it. So who is turning over in this bed?
 
 The future shown here is imagined.
 
-#bed #sleep #future #octopus #storytelling
+#bed #sleep #future #octopus #howitworks
 
 ---
 

@@ -21,23 +21,22 @@
       "runs": 2
     },
     "voice": {
-      "state": "fallito",
-      "tries": 2,
-      "started": "2026-12-31T17:16:45+00:00",
-      "input": "e828608eaa30e6c6",
-      "seconds": 6.0,
-      "finished": "2026-12-31T16:22:24+00:00",
-      "runs": 3,
-      "error": "ERRORE: sounds.json: la parola 'pushed' non è in s01."
+      "state": "fatto",
+      "tries": 0,
+      "started": "2026-12-31T19:14:56+00:00",
+      "input": "c0ee96fa05b8962b",
+      "seconds": 24.2,
+      "finished": "2026-12-31T19:15:20+00:00",
+      "runs": 4
     },
     "art": {
       "state": "fatto",
       "tries": 0,
-      "started": "2026-12-31T16:22:24+00:00",
-      "seconds": 13.6,
-      "input": "1a3c6ce13d3277ae",
-      "finished": "2026-12-31T16:22:38+00:00",
-      "runs": 2
+      "started": "2026-12-31T19:15:20+00:00",
+      "seconds": 11.3,
+      "input": "1f67500bfe46f107",
+      "finished": "2026-12-31T19:15:32+00:00",
+      "runs": 3
     },
     "hook": {
       "state": "fatto",
@@ -51,30 +50,30 @@
     "animate": {
       "state": "fatto",
       "tries": 0,
-      "started": "2026-12-31T16:22:38+00:00",
-      "input": "6b9d29944b8302e1",
-      "seconds": 1473.1,
-      "finished": "2026-12-31T16:47:11+00:00",
-      "runs": 2
+      "started": "2026-12-31T19:15:32+00:00",
+      "input": "07e677f1cdb6094d",
+      "seconds": 1492.8,
+      "finished": "2026-12-31T19:40:25+00:00",
+      "runs": 3
     },
     "qc": {
       "state": "fatto",
       "tries": 0,
-      "started": "2026-12-31T16:48:50+00:00",
-      "seconds": 27.7,
-      "input": "fa36937c86450045",
-      "finished": "2026-12-31T16:49:17+00:00",
-      "runs": 1
+      "started": "2026-12-31T19:42:20+00:00",
+      "seconds": 28.5,
+      "input": "ac1227e8e29dcc8e",
+      "finished": "2026-12-31T19:42:49+00:00",
+      "runs": 2
     },
     "delivery": {
       "state": "fatto",
       "tries": 0,
-      "started": "2026-12-31T16:49:17+00:00",
-      "input": "75400b6076995350",
-      "seconds": 2.6,
-      "finished": "2026-12-31T16:49:20+00:00",
-      "runs": 1
+      "started": "2026-12-31T19:42:49+00:00",
+      "input": "2996594b5b07cd20",
+      "seconds": 2.7,
+      "finished": "2026-12-31T19:42:52+00:00",
+      "runs": 2
     }
   },
-  "updated": "2026-12-31T17:16:51+00:00"
+  "updated": "2026-12-31T19:42:52+00:00"
 }
