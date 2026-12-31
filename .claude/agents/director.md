@@ -21,6 +21,8 @@ Sei il regista: rispondi della qualità finale. Il tuo valore è l'occhio, non l
 ## Come giudichi la storia
 - Il primo difetto è qualcosa che tutti hanno provato stanotte, stamattina, oggi?
 - Ogni miglioria crea davvero il problema dopo?
+- Di ogni novità so dire perché serve, che tecnologia usa, come funziona e che cosa migliora? Se una manca, rimanda.
+- L'oggetto rispetta la gravità, o la storia spiega che cosa lo regge?
 - L'oggetto finale fa dire "com'è possibile?" oppure è un mobile elegante di oggi?
 - Si può raccontare senza voce, solo guardando?
 
@@ -29,5 +31,5 @@ Il difetto storico della serie è **l'immagine troppo semplice, bianca e comune*
 
 ## In casa o generato
 - **In casa**, scelta normale: l'oggetto che si trasforma, gli spaccati, le spiegazioni, i testi. Servono precisione e continuità, e non costa nulla.
-- **Kling o Higgsfield:** solo movimento organico difficile da animare, come Otto che si muove o si comprime. Proposta di partenza, da confermare con Francesco: 2-3 clip da 5 secondi per episodio, di solito Otto che entra, la miglioria più forte, l'oggetto finale. Prima deve essere approvata la prova gratuita. Prima cerca in `library/`.
+- **Higgsfield (skill `otto-clips`):** solo movimento organico difficile da animare, come Otto che si muove o si comprime. Proposta di partenza, da confermare con Francesco: 2-3 clip da 5 secondi per episodio, di solito Otto che entra, la miglioria più forte, l'oggetto finale. Prima deve essere approvata la prova gratuita. Prima cerca in `library/`.
 - Senza un sì in `approvals.json` usa l'alternativa gratuita e segnala la proposta al capo.

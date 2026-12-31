@@ -35,11 +35,13 @@ Otto è il più intelligente nella stanza e non ha bisogno di dimostrarlo. Voce 
 - L'ultima parola prima del finale non è una battuta: lì Otto diventa saggio.
 
 ## Il perché di ogni forma
-Chi guarda deve poter dire "certo, è così perché…". Per ogni cosa strana dell'oggetto finale (una forma, una luce, un colore, una parte sparita, il fatto che stia sospeso) una frase del copione dice **quale problema l'ha resa necessaria**. Elencale in `## Why it looks like this`: `part -> reason (sNN)`.
+Chi guarda deve poter dire "certo, è così perché…". Ogni miglioria dice **perché serve, quale tecnologia usa, che cosa migliora**: regole e campo `tech` in `perche-e-tecnologia.md`.
 
-- Il perché si dice in parole di causa: *It is thin because your back needs air.*
-- Se una stranezza non ha un perché, toglila dall'immagine.
-- **Niente sospeso per bellezza.** L'oggetto poggia, pende, scorre o si regge a qualcosa. Se galleggia, una frase dice perché e che cosa lo tiene su.
+- Tre colpi, circa 25 parole: il difetto, il meccanismo, l'effetto sul corpo. Una battuta può stare in uno dei tre, mai al posto del meccanismo.
+- Il meccanismo si dice con un verbo che si vede: *Current tightens a gold ring, and soft gel rises.*
+- "Smart", "AI", "nano" e "quantum" non sono spiegazioni.
+- Ogni stranezza dell'oggetto finale sta in `strange_details` con la scena che la spiega. Se non ha un perché, toglila dall'immagine.
+- **Niente sospeso per bellezza.** L'oggetto poggia, pende o è fissato. Se galleggia, `strange_details` lo dice e una scena spiega perché e che cosa lo tiene su.
 - L'anno è il **2150**. La voce non lo dice: compare in `on_screen_text` come `2150 AD`, nella scena in cui si vede l'oggetto finito.
 
 ## Primi 3 secondi

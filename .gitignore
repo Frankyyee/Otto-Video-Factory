@@ -18,3 +18,5 @@ ledger/board.html
 .claude/settings.local.json
 .claude/worktrees/
 .DS_Store
+episodes/*/clips/*.originale.mp4
+episodes/*/clips/*.preview.png

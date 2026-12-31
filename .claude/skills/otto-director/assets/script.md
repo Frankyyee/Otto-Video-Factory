@@ -1,6 +1,6 @@
 # Script: {{TOPIC}}
 
-## 2050 object
+## 2150 object
 Vedi `story.md`.
 
 ## Chain
@@ -22,10 +22,6 @@ Doubt left: TODO la domanda che resta aperta
 ## Tension
 TODO una riga per ogni problema, nell'ordine in cui arriva. Livello da 1 a 5, non scende mai, solo l'ultimo è 5:
 1. [2] s02 what it does to you
-
-## Why it looks like this
-TODO una riga per ogni cosa strana dell'oggetto finale, con la scena che dice il perché:
-- part -> the problem that made it necessary (s09)
 
 ## Wit
 TODO da tre a cinque battute, con la scena:

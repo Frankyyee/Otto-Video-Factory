@@ -86,23 +86,25 @@ Immenso, bianco, tranquillo e pulito. Deve sembrare un luogo dove si respira ben
 3. *Lontano:* museo con linee sottili o assenti e colori più chiari
 
 **Gli oggetti nelle teche**
-**La regola dell'oggetto del 2150: reinventato, non ridisegnato.** Non basta la forma moderna di un oggetto di oggi. È lo stesso bisogno risolto da un'ingegneria così avanzata che alcune parti di oggi non servono più.
+**La regola dell'oggetto del 2150: reinventato, non ridisegnato.** È lo stesso bisogno risolto da un'ingegneria così avanzata che alcune parti di oggi non servono più.
 1. **Funzione intatta:** si capisce in un secondo a cosa serve.
 2. **Una parte sparita:** qualcosa che oggi sembra indispensabile non c'è più.
 3. **Una super-funzione visibile:** ciò che l'ha sostituita si vede lavorare, senza schermi né scritte.
-4. **Un perché:** la super-funzione risolve un problema reale di oggi. Ogni forma, luce o colore insolito ha una causa che il video racconta.
-5. **La gravità vale.** L'oggetto poggia, pende, scorre o si regge a qualcosa. Sta sospeso solo se il video spiega perché e che cosa lo tiene su.
+4. **Ogni pezzo ha un perché e una tecnologia.** Prova: indica un pezzo qualsiasi. Sai dire perché c'è, come funziona e che cosa migliora? Se no, toglilo.
+5. **Rispetta la gravità.** L'oggetto poggia, pende o è fissato. Sospeso solo se serve a qualcosa e se si spiega che cosa lo regge.
+6. **Il meccanismo si intravede:** una finestra, una fessura o uno spaccato mostrano la tecnologia al lavoro.
 
-**Il riferimento per l'aspetto è `objects/letto-2050-vuoto.jpg`:** ceramica chiara e luce, sottili anelli d'oro, azzurro e ambra che significano qualcosa, linee curve, stanza grigio-azzurra con lucernario.
+**Esempio approvato come metodo: il letto** (`brand/objects/letto-2150.jpg`)
 
-| Oggetto | Cosa è sparito | Cosa lo sostituisce, e si vede |
-|---|---|---|
-| Letto (approvato) | Coperte, cuscino, materasso, struttura | Un'onda di colonnine separate che fluttuano, ognuna alla sua altezza, e seguono lo scheletro. Azzurre e fresche alla testa, ambra e calde ai piedi |
-| Sedia | Gambe e imbottitura | Un nastro sottile in equilibrio su un punto, con lamelle che seguono la schiena |
-| Bollitore | Il contenitore e la fiamma | Manico e beccuccio intorno a un anello aperto: l'acqua bolle sospesa al centro, in una sfera |
-| Tazza | Le pareti | Restano manico e bordo: la bevanda sta in piedi da sola, sempre alla temperatura giusta |
+| Pezzo | Perché c'è | Tecnologia | Che cosa migliora |
+|---|---|---|---|
+| Mille colonnine morbide | Il corpo ha curve, il materasso è piatto | Ogni colonnina si alza da sola | Fianchi e vita sono sostenuti insieme |
+| Anelli d'oro nella finestra | I motori ronzano e svegliano | Muscoli artificiali: la corrente stringe l'anello e il gel si allunga | Si muove in silenzio |
+| Aria azzurra in alto, ambra ai piedi | Il calore resta intrappolato sotto il corpo | Pompa di calore: lo prende dalla schiena e lo porta ai piedi | La coperta non serve più |
+| Impronta che resta | Il corpo cambia ogni anno | Sensori di pressione che ricordano ogni notte | Il letto è già pronto prima di te |
+| Base a terra | Contiene muscoli e pompa di calore | Struttura portante | È stabile e silenzioso |
 
-Sono esempi: ogni episodio inventa il suo oggetto con la stessa regola.
+Ogni episodio inventa il suo oggetto con lo stesso metodo.
 
 **Come disegnarli**
 - Forme semplici e morbide, ceramica bianca, vetro, luce calda. Un solo accento d'oro.

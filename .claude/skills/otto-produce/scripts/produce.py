@@ -7,6 +7,7 @@
   produce.py batch <n>             prepara i prossimi n argomenti di topics.md
   produce.py retry <episodio>      azzera i tentativi di un passaggio fermo, dopo aver corretto la causa
   produce.py quote <episodio>      preventivo della modalità final
+  produce.py final <episodio>      passa alla versione finale, solo dopo il sì di Francesco in approvals.json
   produce.py approve <episodio> story|script --note "…"   il director approva, e la produzione va avanti
   produce.py reject  <episodio> story|script --note "…"   il director rimanda, dicendo che cosa cambiare
   produce.py board                 riscrive la lavagna ledger/board.html
@@ -29,6 +30,7 @@ SK = HERE.parents[2]
 sys.path.insert(0, str(HERE.parent))
 import ottolib as o
 import board
+import spend
 import story_check
 
 STEPS = ["story", "director", "voice", "art", "hook", "animate", "qc", "delivery"]
@@ -90,7 +92,7 @@ def content(ep, gate):
         return o.file_hash([d / "story.md", d / "facts.md"])
     if not (d / "scenes.json").is_file():
         return None
-    return text_hash(story(o.load_scenes(ep), "variant"), o.file_hash([d / "script.md"]))
+    return text_hash(story(o.load_scenes(ep), "variant", "mode"), o.file_hash([d / "script.md"]))
 
 
 def gate(ep, name, writer):
@@ -146,7 +148,7 @@ def fingerprint(ep, step):
     if step == "hook":
         return text_hash(timing[:2], sc["hook"]["variant"], sc["scenes"][0], o.file_hash(art + look + [SK / "otto-hook/assets", S["hook"], SK / "otto-animate/assets", S["animate"] / "compose.py"]))
     if step == "animate":
-        return text_hash(timing, story(sc), cfg["captions"], cfg["video"], o.file_hash(art + look + [d / "audio/mix.wav", d / "hook/hook.html", SK / "otto-animate/assets", SK / "otto-hook/assets", *(S["animate"] / x for x in ("compose.py", "build.py", "render.py"))]))
+        return text_hash(timing, story(sc), cfg["captions"], cfg["video"], o.file_hash(art + look + [d / "audio/mix.wav", d / "hook/hook.html", SK / "otto-animate/assets", SK / "otto-hook/assets", *(S["animate"] / x for x in ("compose.py", "build.py", "render.py")), *sorted((d / "clips").glob("s??.mp4"))]))
     if step == "qc":
         return text_hash(o.file_hash([d / "composition/renders/video.mp4", d / "review.json"]), cfg["safe_area"], cfg["audio"])
     return text_hash(o.file_hash([d / "composition/renders/video.mp4", d / "qc.md", d / "script.md"]), sc["title"])
@@ -259,7 +261,7 @@ def lost(ep, step):
 def steps(ep, stop_after=None):
     st = load(ep)
     if o.episode_dir(ep).joinpath("scenes.json").is_file() and o.load_scenes(ep)["mode"] == "final":
-        raise o.OttoError("L'episodio è in modalità final: mostra prima il preventivo (produce.py quote) e aspetta il sì dell'utente.")
+        ready(ep)
     for step in STEPS:
         x = st["steps"].setdefault(step, {"state": "da fare", "tries": 0})
         fp = fingerprint(ep, step)
@@ -301,6 +303,26 @@ def steps(ep, stop_after=None):
     return 0
 
 
+def ready(ep):
+    """La versione finale parte solo con interruttore acceso, voce scelta e il sì di Francesco."""
+    cfg = o.config()
+    if not cfg["spend"]["final_enabled"]:
+        raise o.OttoError("Versione finale spenta (spend.final_enabled in config.json). Mostra il preventivo con produce.py quote e aspetta il sì di Francesco.")
+    if not cfg["voice"]["final"]["voice"]:
+        raise o.OttoError("Manca la voce definitiva di Otto: voice.final.voice in config.json.")
+    if not spend.approved(ep, "elevenlabs"):
+        raise o.OttoError(f"Manca il sì di Francesco in episodes/{ep}/approvals.json, con i crediti ElevenLabs approvati e la sua frase.")
+
+
+def final(ep):
+    sc = o.load_scenes(ep)
+    ready(ep)
+    sc["mode"] = "final"
+    o.write_json(o.episode_dir(ep) / "scenes.json", sc)
+    print("Versione finale attiva: la voce verrà rifatta con ElevenLabs.")
+    return advance(ep)
+
+
 def slug(topic):
     s = re.sub(r"[^a-z0-9]+", "-", topic.lower()).strip("-")
     if not s:
@@ -330,7 +352,7 @@ def status(ep):
 
 def run():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    ap.add_argument("cmd", choices=["start", "next", "resume", "status", "batch", "retry", "quote", "approve", "reject", "board"])
+    ap.add_argument("cmd", choices=["start", "next", "resume", "status", "batch", "retry", "quote", "final", "approve", "reject", "board"])
     ap.add_argument("arg", nargs="?")
     ap.add_argument("what", nargs="?", help="per approve e reject: story oppure script")
     ap.add_argument("--note", help="per approve e reject: il motivo")
@@ -375,6 +397,8 @@ def run():
         return status(a.arg)
     if a.cmd == "quote":
         return py(S["produce"] / "spend.py", "quote", a.arg)
+    if a.cmd == "final":
+        return final(a.arg)
     if a.cmd == "retry":
         st = load(a.arg)
         for x in st["steps"].values():

@@ -101,7 +101,7 @@ def check(ep):
         if re.search(r"\d", t):
             bad.append(f"{uid}: numero nella voce. Mettilo in on_screen_text")
 
-    for name in ("Last lines", "Facts to check", "Why it looks like this", "Wit"):
+    for name in ("Last lines", "Facts to check", "Wit"):
         if not section(script, name) or "TODO" in section(script, name):
             bad.append(f"script.md: la sezione '## {name}' è vuota")
 
@@ -125,11 +125,11 @@ def check(ep):
 
     # Perché e battute
     ids = [s["id"] for s in body]
-    why = re.findall(r"(?m)^- (.+?) -> .+\((s\d\d)\)\s*$", section(script, "Why it looks like this"))
-    if len(why) < 3 or any(s not in ids for _, s in why):
-        bad.append("'## Why it looks like this': almeno 3 righe '- part -> reason (sNN)', con scene esistenti")
-    if any(re.search(r"(?i)\b(float|hover|mid-air|suspend)", u["visual"]) for _, u, _ in U) and not any(re.search(r"(?i)float|hover|air|suspend", p) for p, _ in why):
-        bad.append("qualcosa sta sospeso in visual, ma '## Why it looks like this' non ha una riga che dice perché e che cosa lo tiene su")
+    AIR = r"(?i)\b(float|hover|mid-air|suspend)"
+    if any(re.search(AIR, u["visual"]) for _, u, _ in U) and not any(re.search(AIR, x["detail"]) for x in sc["future_object"]["strange_details"]):
+        bad.append("qualcosa sta sospeso in visual, ma strange_details non dice perché e che cosa lo tiene su")
+    if not o.explained(sc):
+        bad.append('structure deve essere "today-to-2150": ogni miglioria spiega perché, tecnologia e vantaggio')
     wit = re.findall(r"(?m)^- (s\d\d|hook)\s", section(script, "Wit"))
     first_future = next((i for i, s in enumerate(body) if s["period"] == "future"), len(body))
     if not 3 <= len(wit) <= 5 or not any(w == "hook" or (w in ids and ids.index(w) < first_future) for w in wit):

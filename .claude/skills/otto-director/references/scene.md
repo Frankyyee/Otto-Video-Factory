@@ -49,7 +49,7 @@ Alterna: mai più di due scene di fila con lo stesso modello. La sequenza deve e
 - `key_word`: la parola su cui cade l'azione. Una sola, presente nella narrazione, meglio un verbo o la parola che si vede. Evita le prime due parole della frase: serve almeno mezzo secondo per preparare il gesto.
 - `on_screen_text`: una data o una parola, massimo 18 caratteri, solo quando aggiunge qualcosa. Nella prima scena immaginata scrivi `IMAGINED`; dove l'oggetto è finito, `2150 AD`.
 - `sfx`: massimo uno, solo su un movimento visibile. Nomi: `python3 .claude/skills/otto-art/scripts/library.py search sfx`.
-- `structure`: sempre `today-to-2050`.
+- `structure`: sempre `today-to-2150`. Le scene che presentano una miglioria hanno il campo `tech`, spiegato in `perche-e-tecnologia.md`.
 - `period`: `present` per l'oggetto di oggi e per ciò che esiste o è stato provato, `future` per ciò che è immaginato. Al massimo una scena `past`. Ogni scena `present` ha almeno un `fact_refs`, tranne il `time-jump`.
 - Il `time-jump` che passa al futuro ha `period: present`: è l'ultima scena di oggi.
 - `hold`: `true` solo se la scena deve restare quasi ferma di proposito, come il silenzio.
