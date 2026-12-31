@@ -1,0 +1,265 @@
+{
+  "lufs": -14.1,
+  "true_peak_db": -2.0,
+  "seconds": 70.8,
+  "sfx": [
+    {
+      "at": 0.0,
+      "sfx": "hum"
+    },
+    {
+      "at": 1.199,
+      "sfx": "ticks"
+    },
+    {
+      "at": 2.759,
+      "sfx": "shimmer"
+    },
+    {
+      "at": 4.4,
+      "sfx": "whoosh-cinematic"
+    },
+    {
+      "at": 5.767,
+      "sfx": "cloth"
+    },
+    {
+      "at": 6.267,
+      "sfx": "impact-bass-2"
+    },
+    {
+      "at": 8.687,
+      "sfx": "sink"
+    },
+    {
+      "at": 9.625,
+      "sfx": "impact-bass-1"
+    },
+    {
+      "at": 10.505,
+      "sfx": "ping"
+    },
+    {
+      "at": 11.38,
+      "sfx": "cloth"
+    },
+    {
+      "at": 12.36,
+      "sfx": "air"
+    },
+    {
+      "at": 13.6,
+      "sfx": "pour"
+    },
+    {
+      "at": 15.207,
+      "sfx": "sink"
+    },
+    {
+      "at": 17.107,
+      "sfx": "shimmer"
+    },
+    {
+      "at": 19.384,
+      "sfx": "cloth"
+    },
+    {
+      "at": 19.584,
+      "sfx": "ticks"
+    },
+    {
+      "at": 21.584,
+      "sfx": "hum"
+    },
+    {
+      "at": 22.864,
+      "sfx": "click-soft"
+    },
+    {
+      "at": 24.038,
+      "sfx": "cloth"
+    },
+    {
+      "at": 26.178,
+      "sfx": "hum"
+    },
+    {
+      "at": 27.138,
+      "sfx": "impact-bass-1"
+    },
+    {
+      "at": 28.294,
+      "sfx": "whoosh-cinematic"
+    },
+    {
+      "at": 29.974,
+      "sfx": "ticks"
+    },
+    {
+      "at": 30.95,
+      "sfx": "whoosh-short"
+    },
+    {
+      "at": 32.263,
+      "sfx": "whoosh-short"
+    },
+    {
+      "at": 32.663,
+      "sfx": "pour"
+    },
+    {
+      "at": 33.023,
+      "sfx": "ticks"
+    },
+    {
+      "at": 33.663,
+      "sfx": "impact-bass-2"
+    },
+    {
+      "at": 34.453,
+      "sfx": "click-soft"
+    },
+    {
+      "at": 35.263,
+      "sfx": "click-soft"
+    },
+    {
+      "at": 35.583,
+      "sfx": "riser"
+    },
+    {
+      "at": 36.1,
+      "sfx": "whoosh-short"
+    },
+    {
+      "at": 38.236,
+      "sfx": "pop"
+    },
+    {
+      "at": 39.116,
+      "sfx": "shimmer"
+    },
+    {
+      "at": 39.6,
+      "sfx": "whoosh-short"
+    },
+    {
+      "at": 40.955,
+      "sfx": "cloth"
+    },
+    {
+      "at": 41.055,
+      "sfx": "ticks"
+    },
+    {
+      "at": 43.035,
+      "sfx": "riser"
+    },
+    {
+      "at": 44.875,
+      "sfx": "sink"
+    },
+    {
+      "at": 46.033,
+      "sfx": "click-soft"
+    },
+    {
+      "at": 46.133,
+      "sfx": "hum"
+    },
+    {
+      "at": 47.233,
+      "sfx": "pour"
+    },
+    {
+      "at": 48.673,
+      "sfx": "chime"
+    },
+    {
+      "at": 49.32,
+      "sfx": "air"
+    },
+    {
+      "at": 50.84,
+      "sfx": "cloth"
+    },
+    {
+      "at": 51.32,
+      "sfx": "impact-bass-2"
+    },
+    {
+      "at": 52.411,
+      "sfx": "air"
+    },
+    {
+      "at": 56.061,
+      "sfx": "sink"
+    },
+    {
+      "at": 56.667,
+      "sfx": "whoosh-short"
+    },
+    {
+      "at": 57.884,
+      "sfx": "cloth"
+    },
+    {
+      "at": 58.314,
+      "sfx": "ping"
+    },
+    {
+      "at": 58.564,
+      "sfx": "ticks"
+    },
+    {
+      "at": 59.404,
+      "sfx": "shimmer"
+    },
+    {
+      "at": 60.233,
+      "sfx": "shimmer"
+    },
+    {
+      "at": 60.971,
+      "sfx": "impact-bass-1"
+    },
+    {
+      "at": 60.971,
+      "sfx": "ticks"
+    },
+    {
+      "at": 62.651,
+      "sfx": "sparkle"
+    },
+    {
+      "at": 63.271,
+      "sfx": "whoosh-cinematic"
+    },
+    {
+      "at": 64.1,
+      "sfx": "air"
+    },
+    {
+      "at": 64.98,
+      "sfx": "ping"
+    },
+    {
+      "at": 65.2,
+      "sfx": "ticks"
+    },
+    {
+      "at": 67.454,
+      "sfx": "hum"
+    },
+    {
+      "at": 68.334,
+      "sfx": "impact-bass-1"
+    },
+    {
+      "at": 68.974,
+      "sfx": "shimmer"
+    }
+  ],
+  "music": "generata da mix_audio.py, nessuna licenza di terzi",
+  "seed": 2018511150
+}

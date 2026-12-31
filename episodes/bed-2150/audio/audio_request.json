@@ -1,0 +1,83 @@
+{
+  "provider": "kokoro",
+  "voice": "am_onyx",
+  "lang": "en",
+  "speed": 0.95,
+  "lines": [
+    {
+      "id": "hook",
+      "text": "Nobody is in this bed. Watch it turn over."
+    },
+    {
+      "id": "s01",
+      "text": "Last night, you pushed a pillow under your waist. Your bed needed help."
+    },
+    {
+      "id": "s02",
+      "text": "It is flat. You are not."
+    },
+    {
+      "id": "s03",
+      "text": "Memory foam softens where you are warm, and fills the gap."
+    },
+    {
+      "id": "s04",
+      "text": "You sink, and it never pushes back. Perfect for me. I have no bones."
+    },
+    {
+      "id": "s05",
+      "text": "So foam became columns. A motor lifts each one until it meets you."
+    },
+    {
+      "id": "s06",
+      "text": "Now nothing hangs, and nobody sleeps. A thousand motors hum."
+    },
+    {
+      "id": "s07",
+      "text": "I guard the next bed. At night, it turns toward me."
+    },
+    {
+      "id": "s08",
+      "text": "Motors became muscles. Electricity tightens a ring, and gel must rise."
+    },
+    {
+      "id": "s09",
+      "text": "My arms work this way. Squeezed thin, they grow long."
+    },
+    {
+      "id": "s10",
+      "text": "Silent columns follow every turn so closely, your back boils. Your feet never got the news."
+    },
+    {
+      "id": "s11",
+      "text": "A heat pump, like your fridge, carries that warmth to your feet."
+    },
+    {
+      "id": "s12",
+      "text": "Cool back. Warm feet. Your blanket retires."
+    },
+    {
+      "id": "s13",
+      "text": "Nothing bothers you, so you stop turning. By morning, your arm is numb."
+    },
+    {
+      "id": "s14",
+      "text": "While you still turned, each ring felt it. The bed remembers."
+    },
+    {
+      "id": "s15",
+      "text": "A wave rolls you over again, and only your arm wakes."
+    },
+    {
+      "id": "s16",
+      "text": "You get up. The bed keeps turning."
+    },
+    {
+      "id": "closing",
+      "text": "Nobody is in this bed. That was you, last night."
+    }
+  ],
+  "bgm": {
+    "mode": "none"
+  }
+}
