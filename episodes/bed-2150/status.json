@@ -23,20 +23,20 @@
     "voice": {
       "state": "fatto",
       "tries": 0,
-      "started": "2026-12-31T19:14:56+00:00",
-      "input": "c0ee96fa05b8962b",
-      "seconds": 24.2,
-      "finished": "2026-12-31T19:15:20+00:00",
-      "runs": 4
+      "started": "2027-01-01T15:25:57+00:00",
+      "input": "76d3c1b841105c80",
+      "seconds": 22.2,
+      "finished": "2027-01-01T15:26:19+00:00",
+      "runs": 5
     },
     "art": {
       "state": "fatto",
       "tries": 0,
-      "started": "2026-12-31T19:15:20+00:00",
-      "seconds": 11.3,
-      "input": "1f67500bfe46f107",
-      "finished": "2026-12-31T19:15:32+00:00",
-      "runs": 3
+      "started": "2027-01-01T15:26:19+00:00",
+      "seconds": 11.0,
+      "input": "f2c58db65103a8f2",
+      "finished": "2027-01-01T15:26:30+00:00",
+      "runs": 4
     },
     "hook": {
       "state": "fatto",
@@ -50,30 +50,30 @@
     "animate": {
       "state": "fatto",
       "tries": 0,
-      "started": "2026-12-31T19:15:32+00:00",
-      "input": "07e677f1cdb6094d",
-      "seconds": 1492.8,
-      "finished": "2026-12-31T19:40:25+00:00",
-      "runs": 3
+      "started": "2027-01-01T15:26:30+00:00",
+      "input": "68b687af2d23409a",
+      "seconds": 1363.2,
+      "finished": "2027-01-01T15:49:13+00:00",
+      "runs": 4
     },
     "qc": {
       "state": "fatto",
       "tries": 0,
-      "started": "2026-12-31T19:42:20+00:00",
-      "seconds": 28.5,
-      "input": "ac1227e8e29dcc8e",
-      "finished": "2026-12-31T19:42:49+00:00",
-      "runs": 2
+      "started": "2027-01-01T15:51:28+00:00",
+      "seconds": 26.8,
+      "input": "7503407f2b574022",
+      "finished": "2027-01-01T15:51:55+00:00",
+      "runs": 3
     },
     "delivery": {
       "state": "fatto",
       "tries": 0,
-      "started": "2026-12-31T19:42:49+00:00",
-      "input": "2996594b5b07cd20",
-      "seconds": 2.7,
-      "finished": "2026-12-31T19:42:52+00:00",
-      "runs": 2
+      "started": "2027-01-01T15:51:55+00:00",
+      "input": "9f32a76ea96024b5",
+      "seconds": 2.4,
+      "finished": "2027-01-01T15:51:58+00:00",
+      "runs": 3
     }
   },
-  "updated": "2026-12-31T19:42:52+00:00"
+  "updated": "2027-01-01T15:51:58+00:00"
 }

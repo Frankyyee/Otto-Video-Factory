@@ -1,53 +1,51 @@
 {
   "giro": 2,
   "fase": "prova",
-  "racconto_muto": "Un letto vuoto cambia impronta da solo davanti a Otto. Una donna dorme male sul letto piatto; il materasso diventa colonnine a motore comandate da una scatola. I motori cadono, poi Otto stacca la scatola: buio, e il letto la gira lo stesso. Dentro, il peso schiaccia il gel, un anello si riempie d'ambra e trabocca nel vicino, la colonnina cede, il corpo rotola. Un filo usato spesso si ingrossa come un sentiero. La coperta si affloscia: sotto non c'e' nessuno, il letto ripete la notte passata.",
+  "racconto_muto": "Un letto vuoto cambia impronta da solo davanti a Otto. Una donna dorme male sul letto piatto; il materasso diventa colonnine a motore comandate da una scatola. I motori cadono, poi Otto stacca la scatola: buio, e il letto la gira lo stesso. Dentro, il peso schiaccia il gel, un anello si riempie d'ambra e trabocca nel vicino, la colonnina cede e la donna ci scivola dentro; un'onda la porta sull'altro fianco. Un filo usato spesso si ingrossa come un sentiero. La coperta si affloscia: sotto non c'e' nessuno, il letto ripete la notte passata.",
   "fotogrammi": [
-    "31,4 s: la testa e' girata dall'altra parte e la gobba si e' spostata; Otto molto scuro ma l'occhio acceso si legge",
-    "36,5 s: due colonnine a confronto, anello pieno e anello vuoto, il migliore del film; pero' tra il cappuccio e il gel c'e' una fessura e il cappuccio sembra sospeso",
-    "44,8 s: donna riconoscibile ma con viso da giocattolo, mano grigia, corpo che resta sopra la colonnina scesa",
-    "56,2 s: pavimento del museo giusto; alcune colonnine bucano il bordo destro della coperta, bordo a onde regolari, mano approssimativa",
-    "59,6 s: il filo ingrossato si legge subito come un sentiero; fondo vuoto",
-    "65,2 s: coperta che si affloscia sull'impronta, Otto e museo coerenti; una riga sottile nera attraversa la coperta"
+    "0,1 s: impronta e Otto chiari, museo caldo, coperta quieta a terra",
+    "22 s: il gel cresce, il cappuccio poggia sul collare dorato, luce bella",
+    "45,4 s: la donna poggia sulla colonnina scesa, stessa persona del disegno; viso capovolto, serve un istante",
+    "48,6 s: due colonnine cedute e la prossima accesa, onda chiara; fondo in alto vuoto",
+    "56,2 s: coperta intera e bordo naturale; accanto al viso una macchia di pelle rosa che lo deforma, dita da manichino",
+    "62,3 s: cappucci ora appoggiati; strada d'oro con un'estremita' aperta e anelli vicini spigolosi"
   ],
   "voti": {
     "apertura": {
       "voto": 4,
-      "perche": "L'impronta che si muove da sola si capisce muta e incuriosisce. La coperta a terra e' ora quieta. Non 5: per cinque secondi l'inquadratura cambia poco."
+      "perche": "L'impronta che si muove da sola si capisce muta. Non 5: per cinque secondi l'inquadratura cambia poco."
     },
     "chiarezza della catena": {
       "voto": 4,
-      "perche": "Pesa, si riempie, trabocca, cede, ricorda: ogni passo ha la sua immagine, 32-42 s e 58-64 s sono chiari anche senza voce. A 45 s pero' la voce dice che rotoli nell'avvallamento e il corpo quasi non si sposta: il giro vero si vede solo da 48 s."
+      "perche": "Pesa, si riempie, trabocca, cede, rotola, ricorda: da 32 a 64 s ogni passo ha la sua immagine e ora a 45 s il corpo scivola davvero. Non 5: il viso capovolto a 43-50 s rallenta la lettura."
     },
     "tensione": {
       "voto": 4,
-      "perche": "Sorprese diverse a 18, 30, 62 e 65 s. Il tratto piu' lento e' 42,7-50 s: quasi la stessa inquadratura per sette secondi."
+      "perche": "Sorprese diverse a 18, 30, 62 e 65 s, e il tratto 43-50 s ora si muove e finisce con l'onda. Restano piu' lenti 45,4-46 s e 54,5-55,7 s."
     },
     "bellezza": {
       "voto": 3,
-      "perche": "Colonnine, anelli e luce sono belli. La donna in 3D no: mano grigia a 43-49 s, viso semplice, colonnine che bucano la coperta a 56 s."
+      "perche": "Gel, anelli, luce e museo sono belli. Ma a 56 s il viso e' deformato da una macchia di pelle, le dita sembrano di un manichino, e a 62 s la strada d'oro mostra un'estremita' aperta."
     },
     "coerenza di stile": {
-      "voto": 3,
-      "perche": "Il museo ora e' quello di Otto. Ma la donna disegnata fino a 28 s e quella in 3D dopo sembrano due persone diverse, e la seconda non e' al livello di otto-reference.png."
+      "voto": 4,
+      "perche": "La donna e' la stessa da 24 a 57 s, museo e Otto sono quelli del riferimento. Resta piu' rigida del disegno quando e' vista dall'alto."
     },
     "sincronizzazione": {
       "voto": 4,
-      "perche": "Misure buone e azioni sulle parole nei fotogrammi guardati; i suoni non li ho potuti ascoltare. Accento debole a 38 s e 31 s."
+      "perche": "Misure buone, azioni sulle parole nei fotogrammi guardati. Suoni non ascoltati; accento debole a 31 e 36 s."
     }
   },
   "non_toccare": [
     "apertura",
-    "s04-s06",
-    "s08 e s09",
-    "s12",
-    "s14 e s15",
+    "s01-s06",
+    "s08-s12",
+    "s14",
     "s16 e chiusura"
   ],
   "da_correggere": [
-    "43-50 s e 54-57 s: la donna in 3D sembra un giocattolo, diversa da quella disegnata, e la mano e' grigia fino alla parola 'arm'. Risultato: la stessa persona di 24 s, con pelle naturale.",
-    "44-46 s: il corpo resta sopra la colonnina che scende. Risultato: su 'roll into the dip' si vede il corpo scivolare nell'avvallamento, senza sette secondi di inquadratura ferma.",
-    "56 s: colonnine che bucano la coperta e bordo a onde regolari. Risultato: stoffa intera, che cade per il suo peso.",
-    "36 s: fessura tra cappuccio e gel. Risultato: il cappuccio poggia sul gel."
+    "s13, 55-57 s: macchia di pelle rosa accanto al viso e dita da manichino. Risultato: viso e collo puliti, mano naturale.",
+    "s10-s11, 43-50 s: viso capovolto verso chi guarda. Risultato: la posa si capisce al primo sguardo.",
+    "s15, 62-63 s: estremita' aperta della strada d'oro e anelli spigolosi in primo piano. Risultato: strada chiusa e bordi tondi."
   ]
 }
