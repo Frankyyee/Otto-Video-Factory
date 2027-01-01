@@ -10,7 +10,7 @@ const GEL = HEAD + `float rad(float y){ float d=y-.5*iA.x, u=clamp(y/iA.x,0.,1.)
   void main(){ float y=position.y*iA.x, r=rad(y), dr=(rad(y+.03)-rad(y-.03))/.06; vec3 n=normalize(vec3(normal.x,-dr,normal.z)); vQ=vec3(position.x,y,position.z); vU=y-.5*iA.x; put(vec3(position.x*r,y,position.z*r),n); }`;
 const CUP = HEAD + `void main(){ float k=cupR(); vQ=position; vU=0.; vec3 p=position; p.xz*=k; p.y+=.5*iA.x; put(p,normal); }`;
 const LID = HEAD + `void main(){ float k=cupR(); vQ=position; vU=0.; vec3 p=position; p.xz*=k; p.y=.5*iA.x+mix(-.84,.86,iA.w)-.02*(1.-iA.w)+.03*sin(atan(position.z,position.x)*2.+uT*4.); put(p,vec3(0.,1.,0.)); }`;
-const COL = HEAD + `void main(){ vQ=position; vU=position.y; vec3 p=position; p.y=iA.x+${SEAT}+(position.y>.5?iB.z+(position.y-1.):position.y); if(iB.z<.01) p=vec3(0.); put(p,normal); }`;
+const COL = HEAD + `uniform float uSeat; void main(){ vQ=position; vU=position.y; vec3 p=position; p.y=iA.x+${SEAT}+(position.y>.5?iB.z+(position.y-1.):position.y*(position.y<0.?uSeat:1.)); if(iB.z<.01) p=vec3(0.); put(p,normal); }`;
 const CAP = HEAD + `void main(){ vQ=position; vU=9.; vec3 p=position; float r=.80; p.xz*=r; p.y=iA.x+.06*(1.-dot(position.xz,position.xz)); put(p,normalize(vec3(position.x*.5,1.,position.z*.5))); }`;
 const F0 = `uniform vec3 uKeyCol,uShade,uFogCol; uniform vec2 uFog; uniform vec3 uK; uniform float uAmb,uT; varying vec3 vN,vV,vQ; varying vec4 vA,vB; varying float vD,vU;
   float h(vec2 q){return fract(sin(dot(q,vec2(127.1,311.7)))*43758.5);} float kl(vec3 n){ float d=dot(n,normalize(uK)); return smoothstep(-.25,.15,d)*.55+smoothstep(.42,.80,d)*.45; }
@@ -33,7 +33,7 @@ const inst = (g, N, A) => { const q = new THREE.InstancedBufferGeometry(); q.ind
 const join = (...L) => { const pos = [], nor = [], idx = []; for (const g0 of L) { const g = g0.index ? g0 : g0, o = pos.length / 3; pos.push(...g.attributes.position.array); nor.push(...g.attributes.normal.array); for (const i of g.index.array) idx.push(i + o); } const g = new THREE.BufferGeometry(); g.setAttribute("position", new THREE.Float32BufferAttribute(pos, 3)); g.setAttribute("normal", new THREE.Float32BufferAttribute(nor, 3)); g.setIndex(idx); return g; };
 
 /** Nebbia, luce e tempo in comune per tutti i pezzi di una stessa sala. */
-export const hallUniforms = () => ({ ...light, uK: { value: new THREE.Vector3(-0.5, 0.62, 0.62) }, uFogCol: { value: new THREE.Color("#1a1216") }, uFog: { value: new THREE.Vector2(34, 62) }, uT: { value: 0 }, uPx: { value: (2 * 9.6) / 30 / 1920 }, uOut: { value: 0 } });
+export const hallUniforms = () => ({ ...light, uK: { value: new THREE.Vector3(-0.5, 0.62, 0.62) }, uFogCol: { value: new THREE.Color("#1a1216") }, uFog: { value: new THREE.Vector2(34, 62) }, uT: { value: 0 }, uPx: { value: (2 * 9.6) / 30 / 1920 }, uOut: { value: 0 }, uSeat: { value: 0 } }); // uSeat 1: la sede entra nel gel (per chi guarda di lato, da vicino)
 
 /** N muscoli. fine: tante facce e contorno; altrimenti leggeri, per il fondo. set(i,{x,y,z,H,k,bul,lvl,glow,dim,col,s}), poi commit(t). */
 export function makeMuscles(N, U, { fine = true, line = 5 } = {}) {
@@ -42,7 +42,8 @@ export function makeMuscles(N, U, { fine = true, line = 5 } = {}) {
   const cup = new THREE.LatheGeometry(Array.from({ length: fine ? 9 : 4 }, (_, i, a = fine ? 8 : 3) => { const y = -0.92 + (1.84 * i) / a; return V2(1.44 + 0.12 * (1 - y * y), y); }), sg);
   const rim = join(new THREE.TorusGeometry(1.45, 0.115, fine ? 12 : 6, sg).rotateX(Math.PI / 2).translate(0, 0.95, 0), new THREE.TorusGeometry(1.43, 0.135, fine ? 12 : 6, sg).rotateX(Math.PI / 2).translate(0, -0.95, 0));
   const lid = new THREE.RingGeometry(0.62, 1.46, sg, 1).rotateX(-Math.PI / 2);
-  const col = new THREE.LatheGeometry([V2(0.001, 0), V2(1.16, 0), V2(1.2, 0.04), V2(1.2, 0.1), V2(1.1, 0.14), V2(1.08, 0.18), V2(1.08, 0.72), ...Array.from({ length: fine ? 8 : 4 }, (_, i, a = fine ? 7 : 3) => V2(Math.max(0.001, 1.08 * Math.cos((i / a) * Math.PI / 2)), 0.72 + 0.28 * Math.sin((i / a) * Math.PI / 2)))], sg);
+  // la sede è un tappo: scende dentro il gel, così fra gel e colonnina non c'è mai aria
+  const col = new THREE.LatheGeometry([V2(0.001, -0.5), V2(0.95, -0.5), V2(1.0, -0.42), V2(1.0, 0), V2(1.16, 0), V2(1.2, 0.04), V2(1.2, 0.1), V2(1.1, 0.14), V2(1.08, 0.18), V2(1.08, 0.72), ...Array.from({ length: fine ? 8 : 4 }, (_, i, a = fine ? 7 : 3) => V2(Math.max(0.001, 1.08 * Math.cos((i / a) * Math.PI / 2)), 0.72 + 0.28 * Math.sin((i / a) * Math.PI / 2)))], sg);
   const put = (g, v, f, o = {}) => { const m = new THREE.Mesh(inst(g, N, A), new THREE.ShaderMaterial({ vertexShader: v, fragmentShader: f, uniforms: U, ...o })); m.frustumCulled = false; G.add(m); return m; };
   if (fine) for (const [g, v, w] of [[gel, GEL, line], [cup, CUP, line], [rim, CUP, line], [col, COL, line]]) put(g, v, fInk, { side: THREE.BackSide, uniforms: { ...U, uOut: { value: w } } });
   put(gel, GEL, fGel); put(new THREE.CircleGeometry(1.14, sg).rotateX(-Math.PI / 2), CAP, fGel); put(cup, CUP, fCup, { side: THREE.DoubleSide }); put(rim, CUP, fRim); put(lid, LID, fLid, { side: THREE.DoubleSide }); G.col = put(col, COL, fCol);
