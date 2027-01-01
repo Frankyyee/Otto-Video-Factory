@@ -2,42 +2,53 @@
 
 Le regole con un numero sono controllate da `script_check.py`. Le fonti sono in `ritenzione.md`: non serve leggerle per scrivere.
 
+## Prima regola: ogni frase ha un compito
+Direttiva di Francesco del 1° gennaio 2027: chiaro, incalzante, **nessuna frase messa a caso**. Ogni frase fa avanzare la spiegazione. In `script.md`, sezione `## Line jobs`, ogni scena dichiara a quale invenzione serve e che cosa fa:
+
+| Compito | Che cosa dice | Esempio |
+|---|---|---|
+| `problem` | che cosa ti succede, e perché | You wake up hot. Foam traps the heat your back gives off. |
+| `invention` | che cosa è stato inventato per quel motivo, con il suo nome | So the bed got a heat pump. |
+| `how` | i pezzi che si muovono, in ordine | A thin tube takes the heat from your back and pushes it to your feet. |
+| `result` | il problema sparito, nello stesso punto | Cool back. Warm feet. |
+
+Formato: `- s04: 2 problem`, oppure `- s05: 2 invention + how` se una scena ne fa due. Ogni invenzione ha tutti e quattro i compiti, in quest'ordine, poi si passa alla successiva. `hook` e `closing` non si elencano.
+
+Per incalzare, una scena può chiudere un'invenzione e aprire la successiva: `- s03: 1 result + 2 problem`, *You are cool, but crooked. The flat bed lets your waist hang.* In `## Chain` la stessa scena può stare in due anelli.
+
+- **Prova del taglio:** leggi tutto senza quella frase. Se si capisce lo stesso, toglila, anche se è bella.
+- **Prova dello sconosciuto:** chi sente una volta sola sa dire che problema c'era, che cosa è stato inventato e come funziona.
+- **Niente frasi ponte**, confidenze o enigmi. Il passaggio al futuro lo dice la scritta `IMAGINED`: la voce è già sul problema dopo.
+- Le parole di `how` vengono dalla riga `How` di `story.md`: stessi pezzi, stesso ordine.
+
 ## La voce
-Otto è il più intelligente nella stanza e non ha bisogno di dimostrarlo. Voce profonda e sicura, ritmo svelto, battute dette senza ridere. Custodisce un segreto e ne dà un pezzo alla volta. Parla a una persona sola.
+Otto è un vecchio saggio, profondo e sicuro, che spiega un'invenzione come se l'avesse smontata lui. Parla **svelto e senza esitare**: la saggezza sta nella precisione, non nelle pause. Parla a una persona sola.
 
 | Otto fa | Esempio | Otto non fa |
 |---|---|---|
-| constata una cosa inquietante come se fosse normale | *The chair is still warm.* | "Amazingly, it senses your body heat" |
+| dice il meccanismo in parole che si vedono | *The ring squeezes. The gel rises.* | "Amazingly, it senses your body heat" |
 | nomina la cosa e tace | *One ribbon. No legs.* | "leaving a minimal, elegant design" |
 | lascia capire di esserci stato | *I was there when the legs came off.* | "Scientists have developed" |
 | sa qualcosa di te | *You felt it this morning.* | "Many people experience" |
 
-- **Dice "I" da due a cinque volte**, mai zero: senza, la voce potrebbe essere di chiunque. Il punto migliore è la soglia verso il futuro.
+- **Dice "I" da una a quattro volte**, sempre dentro una frase che spiega: *I took the motors out.*
 - Al massimo una domanda in tutto il copione, e mai nel finale: lì suona come una richiesta di commenti. Mai esclamazioni.
 - Gli esempi di questa guida mostrano il meccanismo. Non riusarne le parole.
-- Il mistero sta in ciò che non dice, mai in parole misteriose: niente "ancient secret", "whisper", "destiny".
+- Niente parole misteriose: "ancient secret", "whisper", "destiny".
 
 ## Le battute
-**Da tre a cinque per copione**, elencate in `## Wit` con la scena. Almeno una prima della soglia: è lì che si scorre via. Una battuta è buona se, tolta la risata, resta una cosa vera sull'oggetto o su di noi.
-
-| Tipo | Come funziona | Esempio |
-|---|---|---|
-| Lo sguardo del polpo | Otto giudica un'abitudine umana dal suo corpo: senza ossa, otto braccia, tre cuori | You sit all day to rest your legs. I have eight. I have never needed a chair. |
-| Understatement | una cosa enorme detta come un dettaglio | The chair remembers everyone. It has opinions. |
-| Logica portata in fondo | la soluzione umana, presa sul serio, è assurda | Your back hurt, so you bought a cushion for the chair that hurt it. |
-| Colpo in coda | la frase sembra finita, l'ultima parola la gira | It holds you perfectly. Like a grudge. |
+**Facoltative, al massimo due.** Una battuta passa solo se è *anche* la frase che spiega il problema o il risultato. *Your blanket retires* dice che la coperta non serve più: resta. *Offices should try it* non dice nulla del letto: via. Elencale in `## Wit` con la scena; se non ce ne sono, scrivi `none`.
 
 - La battuta **fa avanzare la storia**: dice il difetto o la soluzione. Se si può togliere senza perdere un passaggio, è un inciso: riscrivila.
 - Breve: preparazione, colpo, avanti. Mai spiegarla, mai due di fila.
 - Prende in giro le abitudini, mai il corpo, il dolore o le persone. Chi guarda deve sentirsi complice.
 - Niente giochi di parole deboli, riferimenti di moda, "folks", "spoiler".
 - Un fatto sui polpi deve essere vero, come il resto: scrivilo in `## Facts to check`.
-- L'ultima parola prima del finale non è una battuta: lì Otto diventa saggio.
 
 ## Il perché di ogni forma
 Chi guarda deve poter dire "certo, è così perché…". Ogni miglioria dice **perché serve, quale tecnologia usa, che cosa migliora**: regole e campo `tech` in `perche-e-tecnologia.md`.
 
-- Tre colpi, circa 25 parole: il difetto, il meccanismo, l'effetto sul corpo. Una battuta può stare in uno dei tre, mai al posto del meccanismo.
+- Circa 35 parole per invenzione, nei quattro compiti. Mai una battuta al posto del meccanismo.
 - Il meccanismo si dice con un verbo che si vede: *Current tightens a gold ring, and soft gel rises.*
 - "Smart", "AI", "nano" e "quantum" non sono spiegazioni.
 - Ogni stranezza dell'oggetto finale sta in `strange_details` con la scena che la spiega. Se non ha un perché, toglila dall'immagine.
@@ -47,7 +58,7 @@ Chi guarda deve poter dire "certo, è così perché…". Ogni miglioria dice **p
 ## Primi 3 secondi
 1. **La prima frase ha al massimo 7 parole** e si capisce da sola. Tutta l'apertura, al massimo 12.
 2. Contiene **una cosa concreta e una impossibile**. Solo concreta è ovvia, solo misteriosa è vaga: in entrambi i casi si scorre via.
-3. Apre **una domanda che trova risposta solo nel finale**. Se la risposta arriva a metà video, chi guarda se ne va lì.
+3. Mostra **la versione finale al lavoro** e fa chiedere "come fa?". La risposta è tutto il video, e si chiude quando l'oggetto è completo.
 4. Dice ciò che l'immagine da sola non dice. L'immagine mostra una sedia senza gambe; la voce dice *Someone just stood up.*
 5. Niente presentazioni: né "This is", né "Meet", né il nome del museo.
 
@@ -65,23 +76,13 @@ Scrivi cinque aperture con almeno quattro meccanismi diversi. La tabella non è 
 ## Tensione
 La tensione viene da **ciò che sta per succedere a te**, non da parole forti.
 
-**La scala.** In `script.md`, sezione `## Tension`, dai a ogni problema un livello. Può restare uguale, non scende mai; il primo è 1 o 2, **solo l'ultimo è 5**. Se l'ultimo limite della storia è già una vittoria ("non serve più"), il livello 5 è ciò che quella vittoria toglie a chi guarda.
+**I problemi sono veri.** Ognuno è qualcosa che succede al corpo o alla vita di chi guarda, già scelto nella storia. Non renderlo più cupo o più strano di com'è: la tensione viene da quanto è riconoscibile e da quanto in fretta arriva la soluzione.
 
-| Livello | Il problema tocca | Esempio |
-|---|---|---|
-| 1 | un fastidio | the seat is hard |
-| 2 | il corpo | your back begins to bend |
-| 3 | la sicurezza, il controllo | nothing holds you from behind |
-| 4 | l'intimità | it moves when you breathe |
-| 5 | chi sei, che cosa perdi o nascondi | it no longer lets you leave |
+**Chiaro al primo ascolto.** Chi ascolta sente ogni frase una volta sola: per ogni problema, il difetto in parole comuni e la sua causa.
 
-Il livello 5 non può essere sempre "it knows you": dopo tre episodi è una formula. Può toccare il tempo, la memoria, la solitudine, la libertà, il bisogno degli altri. Controlla l'ultima frase degli episodi recenti in `brand/continuity.md`.
+**Dai un nome alle cose.** La prima volta che compare una parte nuova, dilla con un nome comune e di' che cosa fa: *One ribbon of steel holds you.* Dopo puoi dire solo *the ribbon*. Nelle scene `how` ripeti il nome del pezzo: *a plate turns the air upward*, non *turns it up*. *It* e *they* solo se la cosa è stata nominata nella stessa scena o in quella prima: chi ascolta non può tornare indietro.
 
-**Prima chiaro, poi inquietante.** Chi ascolta sente ogni frase una volta sola. Per ogni problema, una frase dice il difetto in parole comuni; la seconda lo fa sentire. *The seat is still a board. Your bones know it by noon.* Se c'è solo la seconda, il nesso si perde.
-
-**Dai un nome alle cose.** La prima volta che compare una parte nuova, dilla con un nome comune e di' che cosa fa: *One ribbon of steel holds you.* Dopo puoi dire solo *the ribbon*. *It* e *they* solo se la cosa è stata nominata nella stessa scena o in quella prima: chi ascolta non può tornare indietro.
-
-**Ogni frase lascia qualcosa in sospeso.** La soluzione contiene già il seme del problema dopo: *So it learns your weight.* Chi ascolta sente arrivare il guaio prima del "but".
+**Incalza.** Appena un problema è risolto arriva il successivo, senza respiro. Problema e soluzione stanno nella stessa scena o in due scene vicine.
 
 **Fai sentire il nesso senza dirlo.** "But" e "So" sono il motore, ma sentiti dieci volte diventano un metronomo. Al massimo **tre scene iniziano con "But" e tre con "So"**. Negli altri casi:
 
@@ -91,15 +92,12 @@ Il livello 5 non può essere sempre "it knows you": dopo tre episodi è una form
 | So the legs disappear. | The legs go, one by one, until you stop counting. |
 | But now nobody holds you. | Reach behind you. Nobody is there. |
 
-**Uno strappo a metà.** Tra i 25 e i 38 secondi si passa a ciò che è immaginato. È il punto in cui si perde più attenzione, quindi vale una seconda apertura: massimo 12 parole e un nuovo motivo per restare. Che cosa è immaginato lo dichiara la scritta `IMAGINED`. **La voce non fa avvisi**: "This is real", "nobody has built the next one" spezzano l'incanto, ed erano le frasi peggiori in tutti i copioni di prova. Qui Otto parla di sé e confida qualcosa che solo lui può sapere: *You will meet the next chair. I already have.* Deve essere chiara al primo ascolto: nomina l'oggetto e un dettaglio concreto, mai "the next one" da solo se si può dire "the next chair". Parole nuove ogni volta: controlla la colonna "Come si passa al futuro" in `brand/continuity.md`.
-
-**Un silenzio.** Una sola volta, prima o dopo il colpo più forte, una frase di 1-3 parole occupa una scena intera, con `hold: true`; se le scene sono già 16, chiude la sua scena. Altre frasi brevissime possono stare dentro le scene.
-
-**La minaccia arriva presto.** Prima della soglia, almeno una frase fa sentire che l'oggetto ti riguarda di persona, non solo che è scomodo.
+**Il passaggio al futuro** non ha una frase sua. La prima scena `invention` immaginata porta la scritta `IMAGINED`, e la voce continua. Il problema che la precede resta `present`.
 
 **La parte vera non è una lezione.** Le migliorie che esistono già sono il punto dove si scorre via. Dille con ciò che fanno al corpo, in una o due scene ciascuna, senza "some", "in one test" e altri termini da verificatore.
 
 ## Frasi da ascoltare
+- **Ritmo incalzante:** 180-195 parole e mai più di 14 per scena. Il video resta tra 60 e 75 secondi perché la voce va più veloce, non perché si dice meno.
 - Una frase, un'idea. **4-12 parole**, mai oltre 14. Mescola: almeno una di 1-3 parole e **almeno quattro di 8 o più**, di cui una lunga e lenta, da 11 a 14. Mai più di quattro frasi di fila sotto le 6 parole: a raffica, sembrano slogan.
 - **La parola che colpisce sta in fondo.** *Under you there is only air*, non *There is only air under you*.
 - Verbi che fanno qualcosa: pull, fold, sink, lean. Un aggettivo resta solo se si può disegnare.
@@ -110,34 +108,23 @@ Il livello 5 non può essere sempre "it knows you": dopo tre episodi è una form
 - Evita suoni che inciampano: *its ceaseless motion's cost*. Se non riesci a dirla in un respiro, spezzala.
 
 ## Finale
-Il finale non riassume e non dà la morale: **fa capire che avevi frainteso l'inizio**. È il punto in cui Otto smette di scherzare: una frase semplice e saggia, che si ricorda il giorno dopo.
+Il finale mostra **la versione finale intera**, con tutte le invenzioni che lavorano insieme, e chiude la domanda dell'apertura. Una frase semplice e saggia, sull'oggetto o su chi guarda.
 
-1. In `script.md`, sezione `## Turn`, completa le tre righe prima di scrivere la narrazione:
-   - `Heard first:` come si intende l'apertura al primo ascolto
-   - `Heard last:` che cosa significa dopo il finale
-   - `Doubt left:` la domanda che resta aperta
-   Se le prime due dicono la stessa cosa, cambia apertura o ultima frase.
+1. L'apertura, riascoltata dopo il finale, ora si capisce. In `## Turn` scrivi `Heard first:`, `Heard last:` e `Doubt left:`; se non resta nessun dubbio, scrivi `none`.
 2. **Al massimo 18 parole.** L'ultima frase ne ha **al massimo 8** ed è la più semplice del copione.
 3. Riprende almeno una parola dell'apertura, così l'orecchio la riconosce.
 4. Non nomina l'anno: "In 2150…" chiude già tutti i primi episodi ed è diventato una formula.
 5. **Prova del taglio:** togli l'ultima frase. Se il colpo è già arrivato, era una spiegazione: lasciala fuori.
 6. Il video finisce sull'ultima parola: niente dopo.
 
-| Debole | Perché | Più forte |
-|---|---|---|
-| All your life, you shaped yourself to the bed. In 2150, it shapes itself to you. | spiega la morale, e lo schema "Once… In 2150…" è in tutti i vecchi episodi | mostra l'oggetto che fa ancora la cosa inquietante, senza nessuno |
-| In 2150, nobody asks. | commenta il futuro | una frase su chi guarda, adesso |
-
 ## Struttura
 
-| Secondi | Contenuto | Parole circa |
+| Secondi circa | Contenuto | Parole circa |
 |---|---|---|
-| 0-5 | Apertura | 8-12 |
-| 5-11 | Il gesto che hai fatto oggi con l'oggetto, e dove ti tradisce | 15-25 |
-| 11-28 | Migliorie che esistono o sono state provate | 40-50 |
-| 25-35 | Soglia: seconda apertura | 6-12 |
-| 30-60 | Migliorie immaginate, sempre più intime | 65-85 |
-| ultimi 5-7 | Finale | 10-18 |
+| 0-4 | Apertura: la versione finale al lavoro | 7-12 |
+| 4-15 | Oggetto di oggi, primo problema e prima invenzione | 35 |
+| 15-55 | Le altre invenzioni, una dopo l'altra: problema, invenzione, come funziona, risultato | 35 ciascuna (30 se sono cinque) |
+| ultimi 5 | Versione finale completa | 10-18 |
 
 La prima scena parte da un gesto, non da una presentazione: *You press it again, knowing it does nothing*, non *This is your elevator*.
 

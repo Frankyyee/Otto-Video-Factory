@@ -19,13 +19,14 @@ Heard first: TODO come si intende l'apertura al primo ascolto
 Heard last: TODO che cosa significa dopo il finale
 Doubt left: TODO la domanda che resta aperta
 
-## Tension
-TODO una riga per ogni problema, nell'ordine in cui arriva. Livello da 1 a 5, non scende mai, solo l'ultimo è 5:
-1. [2] s02 what it does to you
+## Line jobs
+TODO una riga per scena. Compiti: problem, invention, how, result. Il numero è quello dell'invenzione:
+- s01: 1 problem
+- s02: 1 invention + how
+- s03: 1 result
 
 ## Wit
-TODO da tre a cinque battute, con la scena:
-- s02 "la frase"
+TODO al massimo due, solo se spiegano anche qualcosa: - s02 "la frase". Altrimenti scrivi: none
 
 ## Narration
 Versione finale in `scenes.json`.

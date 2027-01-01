@@ -1,0 +1,462 @@
+{
+  "id": "bed-9999",
+  "structure": "today-to-2150",
+  "title": "The bed that warms your feet with your own back",
+  "mode": "draft",
+  "future_object": {
+    "name": "The bed that carries your heat",
+    "description": "A long, low bed. A wide graphite base stands on the floor, with a side window where gold rings tighten and loosen. On top, a thousand soft pearl-ivory columns at different heights, higher along one side behind the sleeper's back. No pillow. A light blanket stops at the ankles. A smooth plate without columns closes the foot of the bed. Between the columns the air is pale blue at the shoulders and amber at the bare feet.",
+    "strange_details": [
+      {
+        "detail": "Separate columns of different heights, one side higher, and no pillow",
+        "explained_by": [
+          "s02",
+          "s04",
+          "s05",
+          "s11"
+        ]
+      },
+      {
+        "detail": "Gold rings at work in the side window",
+        "explained_by": [
+          "s07",
+          "s08",
+          "s10"
+        ]
+      },
+      {
+        "detail": "Air blue at the back and amber at the bare feet, turned upward by a smooth plate",
+        "explained_by": [
+          "s13",
+          "s14",
+          "s15",
+          "s16"
+        ]
+      }
+    ]
+  },
+  "hook": {
+    "line": "Bare feet, outside the blanket. What keeps them warm?",
+    "visual": "The warm sand and peach museum. The finished bed stands on the polished floor, Otto behind it. A person sleeps on one side; the blanket ends at the ankles and the bare pink feet, large in the foreground, are wrapped in amber air, the brightest thing in the picture.",
+    "motion": "From the first frame a slow swell travels through the columns toward the feet, and the amber air curls around the toes.",
+    "pace": "fast",
+    "importance": "alta",
+    "variant": "auto",
+    "clip": null,
+    "start": null,
+    "end": null,
+    "words": [],
+    "audio": null
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "template": "problem-hit",
+      "period": "present",
+      "narration": "You flip the pillow, sweating. Foam is trapping your back's heat.",
+      "key_word": "trapping",
+      "visual": "Side view of today's bed: wooden frame with footboard, thick flat foam mattress, sheet, pillow, blanket. A person on their back. The mattress is open along its side: an amber stain of heat sits under the back.",
+      "motion": "One hand flips the pillow. On 'trapping' the amber stain spreads under the back and stops, with no way out.",
+      "pace": "fast",
+      "importance": "media",
+      "on_screen_text": "TODAY",
+      "fact_refs": [
+        "F1"
+      ],
+      "assets": [],
+      "sfx": null,
+      "hold": false,
+      "start": null,
+      "end": null,
+      "words": [],
+      "audio": null
+    },
+    {
+      "id": "s02",
+      "template": "fix-snap",
+      "period": "present",
+      "narration": "A thousand soft columns replace it. Heat escapes through the gaps.",
+      "key_word": "escapes",
+      "visual": "Same bed, same side view. The foam block is now a field of separate ivory columns, all the same height, inside the old wooden frame.",
+      "motion": "The block splits into columns from head to foot. On 'escapes' the amber slides down into the gaps and leaves at the sides.",
+      "pace": "steady",
+      "importance": "media",
+      "on_screen_text": null,
+      "fact_refs": [
+        "F2"
+      ],
+      "assets": [],
+      "sfx": "sfx/whoosh-short",
+      "hold": false,
+      "start": null,
+      "end": null,
+      "words": [],
+      "audio": null,
+      "tech": {
+        "why": "foam traps the heat your back gives off",
+        "name": "open columns",
+        "how": "heat enters the gaps between the columns, runs to the sides and leaves the bed",
+        "better": "your back stays cool",
+        "word": "gaps",
+        "status": "exists"
+      }
+    },
+    {
+      "id": "s03",
+      "template": "problem-hit",
+      "period": "present",
+      "narration": "You are cool, but crooked. The flat bed lets your waist hang.",
+      "key_word": "hang",
+      "visual": "Same side view. The back is a clean pale shape, no amber left. The column tops form one flat line; under the waist there is an empty gap marked in blue. The spine is drawn as a bent line.",
+      "motion": "The hips settle into the columns. On 'hang' the blue gap opens under the waist and the spine line bends.",
+      "pace": "fast",
+      "importance": "bassa",
+      "on_screen_text": null,
+      "fact_refs": [
+        "F3"
+      ],
+      "assets": [],
+      "sfx": null,
+      "hold": false,
+      "start": null,
+      "end": null,
+      "words": [],
+      "audio": null
+    },
+    {
+      "id": "s04",
+      "template": "cutaway",
+      "period": "present",
+      "narration": "So each column got a motor. A screw lifts it until it touches you.",
+      "key_word": "lifts",
+      "visual": "Close view inside a new graphite base standing on the floor. One motor and one upright screw under each column. Above them, the gap under the waist.",
+      "motion": "The screws turn. On 'lifts' the columns under the waist climb, then each one stops as soon as it touches the body.",
+      "pace": "steady",
+      "importance": "media",
+      "on_screen_text": null,
+      "fact_refs": [
+        "F4"
+      ],
+      "assets": [],
+      "sfx": null,
+      "hold": false,
+      "start": null,
+      "end": null,
+      "words": [],
+      "audio": null,
+      "tech": {
+        "why": "the bed is flat and your body is not",
+        "name": "linear motor",
+        "how": "a motor turns a screw, the screw pushes the column up, and it stops when it carries you",
+        "better": "your back lies straight",
+        "word": "motor",
+        "status": "prototype"
+      }
+    },
+    {
+      "id": "s05",
+      "template": "object-build",
+      "period": "present",
+      "narration": "Your neck and spine lie straight. The pillow retires.",
+      "key_word": "pillow",
+      "visual": "Whole bed from the side: graphite base on the floor with a side window, smooth plate where the footboard was. The spine is one straight line. The columns under the neck stand as high as the neck needs.",
+      "motion": "The last columns rise under the neck. On 'pillow' the pillow, holding nothing, slides off the bed and drops to the floor.",
+      "pace": "fast",
+      "importance": "bassa",
+      "on_screen_text": null,
+      "fact_refs": [
+        "F3"
+      ],
+      "assets": [],
+      "sfx": "sfx/pop",
+      "hold": false,
+      "start": null,
+      "end": null,
+      "words": [],
+      "audio": null
+    },
+    {
+      "id": "s06",
+      "template": "problem-hit",
+      "period": "present",
+      "narration": "Now a thousand motors rattle under your ear.",
+      "key_word": "rattle",
+      "visual": "Close view: the ear of the sleeper on the columns, and right below it the side window full of turning screws.",
+      "motion": "On 'rattle' every screw in the window shakes, and the sleeper's eyes snap open.",
+      "pace": "fast",
+      "importance": "bassa",
+      "on_screen_text": null,
+      "fact_refs": [
+        "F4"
+      ],
+      "assets": [],
+      "sfx": null,
+      "hold": false,
+      "start": null,
+      "end": null,
+      "words": [],
+      "audio": null
+    },
+    {
+      "id": "s07",
+      "template": "fix-snap",
+      "period": "future",
+      "narration": "I took them out. A gold ring squeezes each column.",
+      "key_word": "ring",
+      "visual": "The same base and side window. Behind the window the screws are gone: each soft ivory column wears one gold ring.",
+      "motion": "One of Otto's skin tentacles pulls the last motor out through the window. On 'ring' the gold rings close around the columns, one after another.",
+      "pace": "fast",
+      "importance": "media",
+      "on_screen_text": "IMAGINED",
+      "fact_refs": [
+        "F5"
+      ],
+      "assets": [],
+      "sfx": "sfx/click-soft",
+      "hold": false,
+      "start": null,
+      "end": null,
+      "words": [],
+      "audio": null,
+      "tech": {
+        "why": "a thousand motors rattle under your ear",
+        "name": "artificial muscle",
+        "how": "current tightens a ring, the soft column gets thinner and grows taller",
+        "better": "the bed moves in silence",
+        "word": "ring",
+        "status": "imagined"
+      }
+    },
+    {
+      "id": "s08",
+      "template": "cutaway",
+      "period": "future",
+      "narration": "Electricity tightens it. The column gets thinner, and can only grow taller.",
+      "key_word": "thinner",
+      "visual": "One single column, very large, with its gold ring around the middle. The top of the column stands just below the curve of the waist.",
+      "motion": "A glow runs into the ring and it tightens. On 'thinner' the waist of the column narrows, then its top climbs until it meets the body.",
+      "pace": "steady",
+      "importance": "alta",
+      "on_screen_text": "ARTIFICIAL MUSCLE",
+      "fact_refs": [
+        "F5"
+      ],
+      "assets": [],
+      "sfx": null,
+      "hold": false,
+      "start": null,
+      "end": null,
+      "words": [],
+      "audio": null
+    },
+    {
+      "id": "s09",
+      "template": "problem-hit",
+      "period": "future",
+      "narration": "Silence. Now everyone hears you snore. On your back, your throat narrows.",
+      "key_word": "snore",
+      "visual": "Whole bed from the side, perfectly still. The sleeper lies on their back, light blanket on the chest, throat seen from inside as a narrow blue passage. Beside the bed, a second person, awake.",
+      "motion": "For a beat nothing moves. On 'snore' the blanket trembles on the chest and the narrow throat shakes.",
+      "pace": "fast",
+      "importance": "media",
+      "on_screen_text": null,
+      "fact_refs": [
+        "F6"
+      ],
+      "assets": [],
+      "sfx": null,
+      "hold": false,
+      "start": null,
+      "end": null,
+      "words": [],
+      "audio": null
+    },
+    {
+      "id": "s10",
+      "template": "cutaway",
+      "period": "future",
+      "narration": "So the bed turns you. Its rings feel each snore.",
+      "key_word": "feel",
+      "visual": "Close view inside the base, under the chest: columns and gold rings. The sleeper's chest rests on top.",
+      "motion": "Each snore sends a shake down the columns. On 'feel' the rings around those columns light up, one by one.",
+      "pace": "steady",
+      "importance": "media",
+      "on_screen_text": null,
+      "fact_refs": [
+        "F5",
+        "F7"
+      ],
+      "assets": [],
+      "sfx": null,
+      "hold": false,
+      "start": null,
+      "end": null,
+      "words": [],
+      "audio": null,
+      "tech": {
+        "why": "on your back the throat narrows and you snore",
+        "name": "sensing rings",
+        "how": "the rings feel the shaking, columns on one side rise and the body rolls",
+        "better": "the snoring stops and nobody wakes",
+        "word": "rings",
+        "status": "imagined"
+      }
+    },
+    {
+      "id": "s11",
+      "template": "future-2050",
+      "period": "future",
+      "narration": "One side becomes a ramp, and you roll over.",
+      "key_word": "roll",
+      "visual": "Seen from the foot of the bed: the body on its back, columns level on both sides, rings visible in the window.",
+      "motion": "Columns along one side climb, row after row, into a slope. On 'roll' the body turns gently onto its side and the slope stays high behind the back.",
+      "pace": "steady",
+      "importance": "media",
+      "on_screen_text": null,
+      "fact_refs": [
+        "F4",
+        "F7"
+      ],
+      "assets": [],
+      "sfx": null,
+      "hold": false,
+      "start": null,
+      "end": null,
+      "words": [],
+      "audio": null
+    },
+    {
+      "id": "s12",
+      "template": "future-2050",
+      "period": "future",
+      "narration": "Your throat opens. No snoring, no elbow in the ribs.",
+      "key_word": "elbow",
+      "visual": "The sleeper on one side, back straight against the ramp, throat now wide and clear. Behind, the second person with one elbow already raised.",
+      "motion": "The blanket stops trembling. On 'elbow' the second person lowers the elbow and falls asleep.",
+      "pace": "fast",
+      "importance": "bassa",
+      "on_screen_text": null,
+      "fact_refs": [
+        "F6"
+      ],
+      "assets": [],
+      "sfx": null,
+      "hold": false,
+      "start": null,
+      "end": null,
+      "words": [],
+      "audio": null
+    },
+    {
+      "id": "s13",
+      "template": "problem-hit",
+      "period": "future",
+      "narration": "But your feet are ice. A blanket holds heat, but never carries it.",
+      "key_word": "ice",
+      "visual": "Whole bed from the side. A light blanket covers the sleeper from shoulders to ankles. The bare feet stick out, blue with cold. Amber heat sits behind the back, far from them.",
+      "motion": "On 'ice' the toes curl and turn blue. Then the amber under the blanket swells a little and stays where it is.",
+      "pace": "fast",
+      "importance": "media",
+      "on_screen_text": null,
+      "fact_refs": [
+        "F9"
+      ],
+      "assets": [],
+      "sfx": null,
+      "hold": false,
+      "start": null,
+      "end": null,
+      "words": [],
+      "audio": null
+    },
+    {
+      "id": "s14",
+      "template": "fix-snap",
+      "period": "future",
+      "narration": "So the columns pump heat from your back.",
+      "key_word": "pump",
+      "visual": "The field of columns from above and slightly to the side, the sleeper on one side. Warm amber air fills the gaps behind the back; the gaps near the feet are blue.",
+      "motion": "On 'pump' a first swell rises at the shoulders and the amber air starts to move.",
+      "pace": "fast",
+      "importance": "media",
+      "on_screen_text": null,
+      "fact_refs": [
+        "F10",
+        "F11"
+      ],
+      "assets": [],
+      "sfx": "sfx/whoosh",
+      "hold": false,
+      "start": null,
+      "end": null,
+      "words": [],
+      "audio": null,
+      "tech": {
+        "why": "your feet freeze while your back gives heat away",
+        "name": "peristaltic pump",
+        "how": "rings loosen row by row, each row swells and pushes the warm air along",
+        "better": "the heat of your back warms your feet",
+        "word": "pump",
+        "status": "imagined"
+      }
+    },
+    {
+      "id": "s15",
+      "template": "cutaway",
+      "period": "future",
+      "narration": "Row by row, rings loosen, and swelling columns push warm air along.",
+      "key_word": "push",
+      "visual": "Long side view inside the bed, from shoulders on the left to feet on the right: columns, gold rings, and the gaps between them filled with air.",
+      "motion": "The rings open in order from left to right and each row grows fat. On 'push' the swelling drives the amber air ahead of it, toward the feet.",
+      "pace": "steady",
+      "importance": "alta",
+      "on_screen_text": null,
+      "fact_refs": [
+        "F11"
+      ],
+      "assets": [],
+      "sfx": null,
+      "hold": false,
+      "start": null,
+      "end": null,
+      "words": [],
+      "audio": null
+    },
+    {
+      "id": "s16",
+      "template": "future-2050",
+      "period": "future",
+      "narration": "At your feet, a plate turns the air upward. Your toes go pink.",
+      "key_word": "pink",
+      "visual": "Close view of the foot of the bed: the smooth plate without columns, and the bare feet just beyond the blanket.",
+      "motion": "The amber air reaches the plate, bends upward and wraps the feet. On 'pink' the toes change from blue to pink and uncurl.",
+      "pace": "fast",
+      "importance": "media",
+      "on_screen_text": "2150 AD",
+      "fact_refs": [
+        "F9",
+        "F10"
+      ],
+      "assets": [],
+      "sfx": "sfx/chime",
+      "hold": false,
+      "start": null,
+      "end": null,
+      "words": [],
+      "audio": null
+    }
+  ],
+  "closing": {
+    "line": "Your back's heat used to wake you. Now it warms your feet.",
+    "visual": "Back in the same warm museum: the whole bed on the floor, the sleeper on one side against the ramp, rings at work in the window, air blue at the shoulders and amber at the bare feet. Otto behind, still.",
+    "motion": "One complete swell crosses the bed from shoulders to feet, and the amber reaches the toes on the last word.",
+    "pace": "slow",
+    "importance": "alta",
+    "template": "end-loop",
+    "assets": [],
+    "start": null,
+    "end": null,
+    "words": [],
+    "audio": null
+  }
+}

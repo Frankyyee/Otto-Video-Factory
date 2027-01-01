@@ -12,7 +12,9 @@
         "ogni fatto di facts.md ha almeno due siti diversi",
         "script.md contiene cinque aperture e tre oggetti votati",
         "hook.line ha al massimo 12 parole",
-        "start, end, words e audio sono null o vuoti in ogni scena"
+        "start, end, words e audio sono null o vuoti in ogni scena",
+        "ogni scena ha un compito in '## Line jobs' e ogni invenzione ha problem, invention, how, result",
+        "nessuna scena supera 14 parole"
       ]
     },
     {
