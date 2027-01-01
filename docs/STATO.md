@@ -1,6 +1,6 @@
 # Stato del progetto
 
-Aggiornato: 31 dicembre 2026
+Aggiornato: 1 gennaio 2027
 
 ## Fatto
 - Tutti e sei gli agenti in `.claude/agents/` sono stati riscritti, con dodici skill `otto-*`. Provati insieme per la prima volta su `bed-2150`, dal director alla consegna (31 dicembre 2026), tranne `social-manager`. `story-writer` è entrato nella seconda versione, dopo i commenti di Francesco.
@@ -15,13 +15,13 @@ Aggiornato: 31 dicembre 2026
 - **I sì di Francesco stanno in un solo registro**, `approvals.json` di ogni episodio, e sono un blocco vero: senza, `spend.py guard` ferma le spese e `social.py begin` ferma gli invii. Se il video cambia, il sì decade.
 - Passaggi tra gli agenti allineati, con una prova automatica: `.claude/skills/otto-capo/scripts/prova_passaggi.py`.
 - `bed-2050`: video di prova gratuito fatto con il nuovo editor. Aspetta i commenti di Francesco. La sua storia è superata da `bed-2150`, e con la voce più veloce dura 57,6 s: non passa più il minimo di 60, quindi non va rifatto.
-- `bed-2150`: storia corretta e copione riscritto (31 dicembre 2026). Un letto vuoto che si gira da solo: ripete come ti sei mosso la notte prima. Scelto da Francesco il 31 dicembre 2026 rispetto a "il letto che ti aspetta" (`_archivio/bed-2150-letto-che-aspetta/`). Corretto con le note del director: il letto impara mentre ti giri ancora, poi ripete. **Prima prova gratuita (31 dicembre 2026):** Francesco ha chiesto cambiamenti: più fluido, più intrattenente, più dettagli su come funziona. È archiviata in `_archivio/bed-2150-prima-versione/`. **Versione nuova finita il 31 dicembre 2026:** storia, copione, voce e film rifatti, 71,3 secondi, zero crediti. Voti: 4 su 5 in apertura, chiarezza, tensione e sincronizzazione; 3 su 5 in bellezza e coerenza di stile, dopo un giro di correzioni. Punto più debole: la donna in 3D (43-50 s e 54-57 s), diversa da quella disegnata. Aspetta il giudizio di Francesco. Il video non è su GitHub: non è approvato e pesa 126 MB. Si rifà con `produce.py next`, in circa 25 minuti.
+- `bed-2150`: storia corretta e copione riscritto (31 dicembre 2026). Un letto vuoto che si gira da solo: ripete come ti sei mosso la notte prima. Scelto da Francesco il 31 dicembre 2026 rispetto a "il letto che ti aspetta" (`_archivio/bed-2150-letto-che-aspetta/`). Corretto con le note del director: il letto impara mentre ti giri ancora, poi ripete. **Prima prova gratuita (31 dicembre 2026):** Francesco ha chiesto cambiamenti: più fluido, più intrattenente, più dettagli su come funziona. È archiviata in `_archivio/bed-2150-prima-versione/`. **Seconda versione finita il 1 gennaio 2027,** dopo due giri di correzioni: storia, copione, voce e film rifatti, 71,3 secondi, zero crediti. Voti: 4 su 5 in tutto, 3 su 5 in bellezza. Punto più debole: viso della donna deformato a 55-57 s. È nata prima del metodo nuovo per storie e copioni del 1 gennaio 2027, quindi non lo segue. Aspetta la scelta di Francesco: rifarla con il metodo nuovo (prova in `_archivio/prove-storie/letto-metodo-nuovo/`) o tenerla. Il video non è su GitHub: non è approvato e pesa 127 MB. Si rifà con `produce.py next`, in circa 25 minuti.
 - `bed` e `door`: prove vecchie, che partivano dalla storia antica.
 - Immagine approvata: Otto senza oggetti sullo sfondo. Letto del 2150 (`brand/objects/letto-2150.jpg`): proposta, da confermare.
 
 ## Prossimi passi, in ordine
 1. Commenti di Francesco sul video di prova `bed-2050` e sui copioni di prova
-2. Giudizio di Francesco sulla versione nuova di `bed-2150`: ultimo giro sui tre punti deboli, tenerla come prova o cambiare ancora
+2. Scelta di Francesco su `bed-2150`: rifarlo con il metodo nuovo o tenere la seconda versione
 3. Prima prova a pagamento, con preventivo: voce finale e 2-3 clip con Higgsfield
 4. Collegare i social
 

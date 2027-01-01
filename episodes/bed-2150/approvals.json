@@ -12,6 +12,16 @@
       "opened": "2026-12-31",
       "words": "Fai un ultimo giro",
       "date": "2027-01-01"
+    },
+    {
+      "id": 2,
+      "question": "Come andiamo avanti con il letto?",
+      "options": [
+        "A Rifarlo con il metodo nuovo di storia e copione, in prova gratuita",
+        "B Tenere questo video e correggere solo i difetti rimasti"
+      ],
+      "advice": "A: il video attuale è nato prima delle regole del 1 gennaio e non le segue",
+      "opened": "2027-01-01"
     }
   ]
 }
