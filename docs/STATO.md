@@ -5,6 +5,7 @@ Aggiornato: 31 dicembre 2026
 ## Fatto
 - Tutti e sei gli agenti in `.claude/agents/` sono stati riscritti, con dodici skill `otto-*`. Provati insieme per la prima volta su `bed-2150`, dal director alla consegna (31 dicembre 2026), tranne `social-manager`. `story-writer` è entrato nella seconda versione, dopo i commenti di Francesco.
 - `story-writer`, con la skill `otto-story`. Provato su `umbrella-2150`, `shoe-2150`, `toilet-2150`, `glasses-2150`. Il controllo chiede anche curiosità, obiezione, stati dell'oggetto, prove e un perché per ogni forma.
+- **Metodo nuovo per `story-writer` e `script-writer`** (1 gennaio 2027), dopo i commenti di Francesco sul secondo video del letto. Vale per gli episodi nuovi e per le storie che hanno la sezione `## Needs`; gli otto episodi già fatti restano con i controlli di prima.
 - `script-writer`, provato su tre storie. Copioni in `_archivio/prove-copioni/`, da approvare: sono precedenti alla regola del perché e della tecnologia, quindi valgono come esempi di tono.
 - `director`, con `otto-occhio` (giudicare). Il piano di dove spendere, con prompt e costi, è dentro `otto-clips`. Il gusto di Francesco è in `brand/gusto_francesco.md`. Il copione si approva solo con `production.md`. Un video con voti sotto 4 dopo due giri lo decide Francesco.
 - `editor`. Ogni episodio nuovo è un solo film dentro HyperFrames: Otto approvato ritagliato e animato, oggetti 3D disegnati come il cartone, ogni azione agganciata a una parola. La stessa `otto-clips` mette nel film le clip di Higgsfield; `otto-voice` ha i suoni di scena e può importare una voce fatta altrove.
@@ -30,7 +31,8 @@ Aggiornato: 31 dicembre 2026
 - Otto resta com'è in `brand/otto-reference.png`.
 - **Un solo museo, quello caldo di Otto**, per tutta la serie. L'immagine del letto 2150 va rifatta lì.
 - L'anno è il **2150**.
-- Otto è brillante e saggio: voce profonda e sicura da ElevenLabs, ritmo veloce, battute intelligenti.
+- **Ogni video è una catena di invenzioni** (1 gennaio 2027): oggetto di oggi, primo problema vero, causa, invenzione mostrata mentre funziona, problema dopo, fino alla versione finale. Chiaro, incalzante, nessuna frase a caso.
+- Otto è saggio: voce molto profonda da ElevenLabs, più veloce di quella di prova. Battute rare, solo se spiegano.
 - Ogni novità dell'oggetto spiega nel video perché serve, quale tecnologia usa e come funziona, che cosa migliora.
 - Gli oggetti non devono stare sospesi contro la gravità senza motivo.
 - **Aspetto degli oggetti:** futuristico come l'immagine del letto. Ogni forma ha un perché nella storia.

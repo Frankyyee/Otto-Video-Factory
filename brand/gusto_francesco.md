@@ -19,6 +19,10 @@ Registro dei suoi giudizi. Serve al director per decidere come deciderebbe lui, 
 | G9 | L'ingegneria si spiega nel dettaglio: "come davvero funziona in modo smart" | per la tecnologia principale si vedono in fila: che cosa sente, come decide, che cosa muove, che effetto fa sul corpo. Almeno 30 secondi su 70 mostrano i meccanismi del 2150 al lavoro | commento su `bed-2150` |
 | G10 | Il video è fluido e intrattiene | ogni scena nasce dal movimento di quella prima; nessuna inquadratura simile per più di due scene di fila; ogni 5-7 secondi una sorpresa che si vede | commento su `bed-2150` |
 | G7 | "Museo caldo di Otto": un solo museo per tutta la serie | l'ambiente è quello di `otto-reference.png`: sabbia, archi, luce dorata | risposta del 31 dicembre 2026 |
+| G11 | Il video è una catena di invenzioni: "trovi la prima parte che non funziona", "che invenzione e che cambiamento è stato fatto nell'oggetto in modo proprio pratico", "poi la miglioria dopo", fino alla versione finale | per ogni passo sai dire problema della persona, causa, invenzione, pezzi che si muovono, problema sparito | commento del 1 gennaio 2027 sul secondo video di `bed-2150` |
+| G12 | "Deve essere chiaro, non ci devono essere frasi messe a caso" | togli una frase alla volta: se si capisce lo stesso, era di troppo | commento del 1 gennaio 2027 |
+| G13 | Ritmo "molto più veloce, incalzante" | nessuna scena oltre 14 parole, nessuna pausa tra un problema risolto e il successivo | commento del 1 gennaio 2027 |
+| G14 | Voce da ElevenLabs, "perfetta", "più profonda, più saggia" e più veloce | la voce gratuita va bene solo per le prove | commento del 1 gennaio 2027 |
 
 ## Immagini approvate: il metro
 - `brand/otto-reference.png`: volume, pieghe, luce calda, riflessi sul pavimento, sfondo profondo ma calmo.
