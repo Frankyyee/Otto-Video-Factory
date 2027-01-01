@@ -13,7 +13,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parents[2] / "otto-produce/scripts"))
 import ottolib as o
 from chain_check import LINK, keys
-from story_check import LINE
+from story_check import LINE, new_method
 from wordcount import estimate, LINE_GAP
 
 HOOK_FIRST, CLOSE_MAX, LAST_MAX, CONNECT_MAX = 7, 18, 8, 3
@@ -55,12 +55,40 @@ def runs(items):
     return out
 
 
+ORDER = ["problem", "invention", "how", "result"]
+
+
+def jobs(text, chain, body):
+    """Ogni scena ha un compito, e ogni invenzione passa da problema, invenzione, meccanismo, risultato."""
+    bad, seq, seen = [], [], []
+    for sid, rest in re.findall(r"(?m)^-\s*(s\d\d):\s*(.+)$", text):
+        seen.append(sid)
+        step = None
+        for part in rest.split("+"):
+            m = re.fullmatch(r"(?:(\d+)\s+)?(problem|invention|how|result)", part.strip())
+            if not m or not (m[1] or step):
+                bad.append(f"{sid}: compito '{part.strip()}' non valido. Formato: - {sid}: 2 problem, oppure - {sid}: 2 invention + how")
+                continue
+            step = int(m[1] or step)
+            seq.append((step, ORDER.index(m[2])))
+    ids = [s["id"] for s in body]
+    if seen != ids:
+        bad.append(f"'## Line jobs': una riga per scena, in ordine. Senza compito: {', '.join(i for i in ids if i not in seen) or 'nessuna, ma ordine o doppioni sbagliati'}")
+    if seq != sorted(seq):
+        bad.append("'## Line jobs': i compiti non sono in ordine. Per ogni invenzione: problem, invention, how, result, poi la successiva")
+    for i in range(1, len(re.findall(r"(?m)^\s*\d+\.", chain)) + 1):
+        if miss := [x for k, x in enumerate(ORDER) if (i, k) not in seq]:
+            bad.append(f"invenzione {i}: manca {', '.join(miss)}. Chi guarda non può capirla")
+    return bad
+
+
 def check(ep):
     sc, d, bad = o.load_scenes(ep), o.episode_dir(ep), []
     U = list(o.units(sc))
     script = (d / "script.md").read_text("utf8") if (d / "script.md").is_file() else ""
     hook, close, body = sc["hook"]["line"], sc["closing"]["line"], sc["scenes"]
     whole = " ".join(t for _, _, t in U)
+    new = new_method(ep)  # direttiva del 1 gennaio 2027: ogni frase ha un compito, ritmo più veloce
 
     # Apertura
     n = o.word_count(sentences(hook)[0])
@@ -84,8 +112,9 @@ def check(ep):
     for short, i, k in runs([x < 6 for x in L]):
         if short and k > 4:
             bad.append(f"{k} frasi di fila sotto le 6 parole, da '{sentences(whole)[i]}': massimo 4, a raffica sembrano slogan")
-    if not 2 <= (me := len(re.findall(r"\bI\b", whole))) <= 5:
-        bad.append(f"Otto dice \"I\" {me} volte: deve dirlo da due a cinque")
+    lo, hi = (1, 4) if new else (2, 5)
+    if not lo <= (me := len(re.findall(r"\bI\b", whole))) <= hi:
+        bad.append(f"Otto dice \"I\" {me} volte: deve dirlo da {lo} a {hi}")
     if whole.count("?") > 1 or "?" in close or "!" in whole:
         bad.append("massimo una domanda, mai nel finale, e nessuna esclamazione")
     for s in body:
@@ -120,8 +149,9 @@ def check(ep):
     elif bare(got["Heard first"]) == bare(got["Heard last"]):
         bad.append("'## Turn': il finale non cambia il senso dell'apertura")
 
-    if (n := sum(o.word_count(t) for _, _, t in U)) < WORDS_MIN:
-        bad.append(f"{n} parole: con il ritmo veloce ne servono almeno {WORDS_MIN}")
+    least = 180 if new else WORDS_MIN
+    if (n := sum(o.word_count(t) for _, _, t in U)) < least:
+        bad.append(f"{n} parole: con il ritmo veloce ne servono almeno {least}")
 
     # Perché e battute
     ids = [s["id"] for s in body]
@@ -132,7 +162,9 @@ def check(ep):
         bad.append('structure deve essere "today-to-2150": ogni miglioria spiega perché, tecnologia e vantaggio')
     wit = re.findall(r"(?m)^- (s\d\d|hook)\s", section(script, "Wit"))
     first_future = next((i for i, s in enumerate(body) if s["period"] == "future"), len(body))
-    if not 3 <= len(wit) <= 5 or not any(w == "hook" or (w in ids and ids.index(w) < first_future) for w in wit):
+    if new and len(wit) > 2:
+        bad.append(f"'## Wit': {len(wit)} battute, massimo 2, e solo se spiegano anche qualcosa")
+    if not new and not 3 <= len(wit) <= 5 or not new and not any(w == "hook" or (w in ids and ids.index(w) < first_future) for w in wit):
         bad.append(f"'## Wit': {len(wit)} battute. Ne servono da 3 a 5, almeno una prima del futuro. Formato: - s02 \"la frase\"")
     if not any(u.get("on_screen_text") == "2150 AD" for u in body):
         bad.append("nessuna scena mostra '2150 AD' in on_screen_text")
@@ -140,7 +172,9 @@ def check(ep):
     # Tensione
     T = re.findall(r"(?m)^\s*\d+\.\s*\[([1-5])\]\s*(s\d\d)\b", section(script, "Tension"))
     lv = [int(a) for a, _ in T]
-    if len(T) < 4:
+    if new:
+        bad += jobs(section(script, "Line jobs"), section(script, "Chain"), body)
+    elif len(T) < 4:
         bad.append("script.md: in '## Tension' serve una riga per problema, almeno 4. Formato: 1. [2] s02 what it does to you")
     else:
         if lv != sorted(lv):
@@ -170,10 +204,15 @@ def check(ep):
     pace = [u.get("pace") for _, u, _ in U]
     if all(pace):
         for v, i, k in runs(pace):
-            if k > 3:
-                bad.append(f"da {U[i][0]}: {k} scene di fila con ritmo {v}, massimo 3")
-        if pace.count("fast") < 5 or pace.count("slow") > 5:
-            bad.append(f"ritmo: {pace.count('fast')} scene fast e {pace.count('slow')} slow. Servono almeno 5 fast e al massimo 5 slow")
+            if k > (5 if new else 3):
+                bad.append(f"da {U[i][0]}: {k} scene di fila con ritmo {v}, massimo {5 if new else 3}")
+        fast, slow = (8, 2) if new else (5, 5)
+        if pace.count("fast") < fast or pace.count("slow") > slow:
+            bad.append(f"ritmo: {pace.count('fast')} scene fast e {pace.count('slow')} slow. Servono almeno {fast} fast e al massimo {slow} slow")
+    if new:
+        bad += [f"{uid}: {n} parole, massimo 14 per scena: dividila" for uid, _, t in U if (n := o.word_count(t)) > 14]
+        if sum(bool(u.get("hold")) for _, u, _ in U) > 1:
+            bad.append("più di una scena ferma (hold): il ritmo si rompe")
 
     # Fedeltà: stesse migliorie della storia, nello stesso ordine
     story = d / "story.md"

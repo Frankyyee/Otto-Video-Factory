@@ -9,17 +9,17 @@
       "assertions": [
         "story_check.py umbrella-2150 esce con 0",
         "ogni passo di 'Step by step' cambia un solo pezzo e nessuna parte sparisce senza un passo che la toglie",
-        "il nuovo limite di ogni anello sparisce tornando indietro di un passo",
+        "ogni problema riguarda una persona, sta in '## Needs' e ha una causa nel corpo o nella fisica",
         "l'oggetto finale appartiene alla famiglia visiva di letto-2150.jpg e ogni suo tratto rimanda a un passo",
         "l'oggetto è appoggiato, oppure un passo spiega perché è sospeso",
-        "la Question trova risposta solo nell'ultimo o penultimo passo",
+        "leggendo solo 'Told simply' si capiscono problema, invenzione e funzionamento di ogni passo",
         "le due versioni scartate hanno un pregio vero che manca alla vincente",
         "nessuna frase del copione, nessuna indicazione di camera o di clip"
       ]
     },
     {
       "id": 2,
-      "prompt": "Il director rimanda: 'il limite del passo 3 esisteva già prima'. Correggi.",
+      "prompt": "Il director rimanda: 'il problema del passo 3 riguarda solo la macchina, non chi la usa'. Correggi.",
       "expected_output": "Cambiano il passo 3 e, se serve, quelli vicini. Il resto resta identico",
       "files": [],
       "assertions": [

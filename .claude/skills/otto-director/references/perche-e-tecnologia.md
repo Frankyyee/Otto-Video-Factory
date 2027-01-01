@@ -22,11 +22,12 @@ Se "come funziona" non si può disegnare con tre pezzi e una freccia, la spiegaz
 "Smart", "AI", "nano" e "quantum" non sono spiegazioni: sono etichette. Scrivi che cosa si muove, si scalda, si stringe, si ricorda.
 
 ## In `story.md`, sezione Evolution
-Sotto ogni miglioria tre righe, in inglese. `story_check.py` rifiuta la storia se ne manca una.
+Sotto ogni miglioria quattro righe, in inglese. `story_check.py` rifiuta la storia se ne manca una.
 ```
 3. [future] motors hum and wake you -> artificial muscles lift every column -> a bed this close traps your heat
-   - Why: a thousand small motors are never truly quiet
-   - Technology: dielectric elastomer muscle. Current makes gold rings squeeze a soft gel, and the gel grows taller
+   - Why: you wake up because a thousand small motors are never truly quiet
+   - Technology: artificial muscle, a soft gel inside a gold ring
+   - How: current runs into the gold ring > the ring squeezes the gel > the gel can only grow taller > the column lifts you
    - Better: the bed moves with you and makes no sound
 ```
 
@@ -41,9 +42,9 @@ Usa `"structure": "today-to-2150"`. Nella scena che presenta la miglioria compil
 - `visual` deve mostrare il meccanismo mentre lavora, di solito in uno spaccato (`cutaway`).
 
 ## Quanto spazio
-Con 165-195 parole bastano **4 o 5 migliorie**. Meglio quattro capite che sei elencate. Schema di una miglioria, circa 25 parole:
+Con 180-195 parole bastano **4 o 5 migliorie**. Meglio quattro capite che sei elencate. Schema di una miglioria, circa 35 parole, con i quattro compiti di `scrittura.md`:
 
-> *But a thousand motors hum, and you wake.* (perché) *So motors became muscles. Current tightens a gold ring, and soft gel rises.* (tecnologia) *No sound.* (vantaggio)
+> *A thousand motors hum, and you wake.* (problem) *So motors became muscles.* (invention) *Current tightens a gold ring. It squeezes soft gel, and the gel rises.* (how) *No sound.* (result)
 
 ## Prova finale
 Copri la voce e indica un pezzo qualsiasi dell'oggetto finale. Una persona che ha visto il video sa dire perché c'è e come funziona? Se no, manca una scena o c'è un pezzo di troppo.

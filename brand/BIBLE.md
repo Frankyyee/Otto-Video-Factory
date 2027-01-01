@@ -22,7 +22,7 @@ Una presenza mistica e severa in un luogo sereno: il contrasto crea la tensione.
 **La sua storia.** La sua specie viveva pochi anni. Lui è l'unico che ha smesso di morire: ogni volta che una parte cedeva, il museo l'ha sostituita. Nessuno sa quanta parte di lui sia ancora viva. Ogni tentacolo custodisce ricordi diversi, e uno si rifiuta di raccontare i suoi.
 
 ## La voce
-Profonda, sicura, brillante. Ritmo svelto, con poche pause scelte bene. È un vecchio saggio che si diverte: osserva gli umani da fuori, con gli occhi di un polpo, e dice con calma cose acute. L'ironia è regolare, secca, detta senza ridere. Non spiega come un insegnante: fa capire.
+Molto profonda, saggia, sicura. Ritmo veloce e incalzante, quasi senza pause: la saggezza sta nella precisione. Spiega un'invenzione come chi l'ha smontata e sa perché ogni pezzo è lì. Ogni frase serve a capire; un'ironia secca è ammessa, rara, solo se spiega anche qualcosa.
 
 ## Misteri di lunga durata
 - Una vetrina vuota con la targhetta "2051".

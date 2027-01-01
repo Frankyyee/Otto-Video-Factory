@@ -17,6 +17,10 @@ Registro dei suoi giudizi. Serve al director per decidere come deciderebbe lui, 
 | G8 | "non farli sospesi contro la gravita per forza" | l'oggetto poggia, pende o è fissato; se è sospeso, la storia dice che cosa lo regge | commento del 31 dicembre 2026 |
 | G6 | Il video parte dall'oggetto di oggi, non dalla storia antica | la prima scena mostra ciò che lo spettatore ha in casa | decisione, `STATO.md` |
 | G7 | "Museo caldo di Otto": un solo museo per tutta la serie | l'ambiente è quello di `otto-reference.png`: sabbia, archi, luce dorata | risposta del 31 dicembre 2026 |
+| G11 | Il video è una catena di invenzioni: "trovi la prima parte che non funziona", "che invenzione e che cambiamento è stato fatto nell'oggetto in modo proprio pratico", "poi la miglioria dopo", fino alla versione finale | per ogni passo sai dire problema della persona, causa, invenzione, pezzi che si muovono, problema sparito | commento del 1 gennaio 2027 sul secondo video di `bed-2150` |
+| G12 | "Deve essere chiaro, non ci devono essere frasi messe a caso" | togli una frase alla volta: se si capisce lo stesso, era di troppo | commento del 1 gennaio 2027 |
+| G13 | Ritmo "molto più veloce, incalzante" | nessuna scena oltre 14 parole, nessuna pausa tra un problema risolto e il successivo | commento del 1 gennaio 2027 |
+| G14 | Voce da ElevenLabs, "perfetta", "più profonda, più saggia" e più veloce | la voce gratuita va bene solo per le prove | commento del 1 gennaio 2027 |
 
 ## Immagini approvate: il metro
 - `brand/otto-reference.png`: volume, pieghe, luce calda, riflessi sul pavimento, sfondo profondo ma calmo.

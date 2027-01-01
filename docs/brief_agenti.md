@@ -9,7 +9,7 @@ Per Claude Code, dentro il repository `Otto-Video-Factory`. Ogni chat lavora su 
 ## Dove siamo (31 dicembre 2026)
 
 - Serie *The Museum of Ordinary Things*: video verticali in inglese di 60-75 secondi, cartone 2D di qualità. Custode: Otto, polpo cyborg serio e mistico.
-- Ogni video parte dall'**oggetto di oggi**, ne mostra i difetti e lo migliora pezzo per pezzo fino al 2150. Ogni soluzione crea il problema dopo.
+- Ogni video parte dall'**oggetto di oggi**, ne mostra i difetti e lo migliora pezzo per pezzo fino al 2150. Ogni invenzione risolve un problema vero di chi lo usa, poi si passa al successivo.
 - Esistono sei agenti in `.claude/agents/`, le skill `otto-*`, due video vecchi (`bed`, `door`) e la storia con copione di `bed-2150`. Gli agenti non hanno ancora mai lavorato insieme.
 - Il difetto più grande finora: immagini troppo semplici, bianche e comuni.
 
@@ -48,18 +48,18 @@ Istruzioni brevi e concrete: ogni regola si deve poter verificare. Parla con Fra
 
 # PARTE 2. Un agente per volta
 
-## STORY-WRITER (rifatto il 29 dicembre 2026)
+## STORY-WRITER (metodo nuovo dal 1 gennaio 2027)
 
 **Che cosa fa:** riceve un oggetto dal director e inventa la storia. Consegna `story.md` e `facts.md`, che dopo l'ok del director passano allo script-writer. Il metodo è nella skill `otto-story`.
 
-**Come deve essere:** un inventore curioso che nota i difetti che nessuno vede più.
-- Parte dai piccoli gesti che facciamo per rimediare a un difetto, non da dati tecnici.
-- Confronta da solo tre versioni dell'oggetto finale e ne sviluppa una. Non propone idee a Francesco: passa dal director.
-- La soluzione stessa crea il problema dopo. Un passo cambia un solo pezzo.
-- Tiene una domanda aperta fino alla fine e risponde all'obiezione più ovvia.
+**Come deve essere:** un ingegnere che parte dalla persona.
+- Cerca che cosa serve davvero a chi usa l'oggetto (corpo, fisica), poi la prima parte di oggi che non funziona e perché.
+- Per ogni problema: causa, invenzione, come funziona pezzo per pezzo, problema risolto. Poi il problema dopo, fino alla versione finale.
+- Il problema dopo può nascere dall'invenzione, oppure esserci già. Deve sempre riguardare una persona.
+- Un passo cambia un solo pezzo. Nessun passo riapre un problema già risolto.
 - Separa ciò che esiste da ciò che è immaginato, con due fonti per fatto.
 
-**Errori da evitare:** migliorie scollegate, elenchi di funzioni, "smart" e "AI" come spiegazione, mobili eleganti. Non scrive il copione, non decide le clip, non monta.
+**Errori da evitare:** problemi che riguardano solo la macchina, misteri che costringono a inventare passi, metafore al posto del meccanismo, "smart" e "AI" come spiegazione. Non scrive il copione, non decide le clip, non monta.
 
 **Finito quando:** Francesco dice "questo lo guarderei" e `story_check.py` passa.
 
@@ -67,13 +67,13 @@ Istruzioni brevi e concrete: ogni regola si deve poter verificare. Parla con Fra
 
 **Che cosa fa:** trasforma la storia approvata in `script.md` e `scenes.json`.
 
-**Come deve essere:** uno sceneggiatore che scrive per l'orecchio.
-- I primi 3 secondi creano una domanda. L'ultima frase ne cambia il significato.
-- Frasi corte, parole concrete, pause. Otto rivela, non insegna.
-- Non descrive ciò che si vede già.
+**Come deve essere:** uno sceneggiatore che scrive per l'orecchio. Metodo nuovo dal 1 gennaio 2027.
+- Ogni frase ha un compito: problema, invenzione, come funziona, risultato. Le altre si tolgono.
+- Ritmo incalzante: al massimo 14 parole per scena, nessuna frase ponte, al massimo due battute.
+- I primi 3 secondi mostrano la versione finale al lavoro. L'ultima frase chiude quella domanda.
 - Per ogni scena scrive che cosa si vede, che cosa si muove e quanto è importante: `alta`, `media`, `bassa`. Aiuta il director a decidere dove spendere.
 
-**Errori da evitare:** tono da documentario, "but" ripetuto senza tensione, aperture simili tra episodi, chiusure morali.
+**Errori da evitare:** tono da documentario, "but" ripetuto, frasi messe a caso, aperture simili tra episodi, chiusure morali.
 
 **Prova:** cinque aperture per `bed-2150` e per la storia scelta con lo story-writer. Poi un copione completo.
 
