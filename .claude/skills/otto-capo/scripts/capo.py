@@ -76,7 +76,7 @@ def video_check(ep):
     if not r.is_file():
         bad.append("il director non ha ancora dato i voti (review.json)")
     render = d / "composition/renders/video.mp4"
-    if render.is_file() and o.file_hash([render]) != c.video_hash(ep):
+    if render.is_file() and render.read_bytes() != v.read_bytes():
         bad.append("esiste un montaggio più nuovo di quello consegnato")
     return bad, dur
 

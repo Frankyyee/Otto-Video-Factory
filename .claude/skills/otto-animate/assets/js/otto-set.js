@@ -235,27 +235,29 @@ export function plate(tex, w, { z = -20, y = 0, order = -100 } = {}) {
 
 // ── film: inquadrature, transizioni, camera ─────────────────────────────────
 const MIX = `
-  uniform sampler2D A,B; uniform float k,asp; uniform vec2 o; uniform int kind; uniform vec3 gold; varying vec2 v;
+  uniform sampler2D A,B; uniform float k,asp,soft; uniform vec2 o; uniform int kind; uniform vec3 gold; varying vec2 v;
   vec3 smear(sampler2D m, vec2 u, vec2 d){ vec3 c=vec3(0.); for(int i=0;i<14;i++) c+=texture2D(m, clamp(u+d*(float(i)/13.-.5),0.,1.)).rgb; return c/14.; }
   void main(){
     vec2 q=vec2((v.x-o.x),(v.y-o.y)*asp); float r=length(q); vec3 c;
     if(kind==0){ // iride: si apre dal punto d'interesse, con orlo d'oro disegnato
       float a=atan(q.y,q.x); float R=k*k*2.35*(1.+.012*sin(a*7.)); float w=.012+.03*k; vec2 l=v+normalize(q+1e-5)*vec2(1.,1./asp)*.03*smoothstep(R,R+.25,r)*(1.-k);
       vec3 a0=texture2D(A,l).rgb; a0*=1.-.35*smoothstep(R+.3,R,r); vec3 b0=texture2D(B,v+(v-o)*-.10*(1.-k)).rgb; c=mix(b0,a0,smoothstep(R-.002,R+.002,r)); float e=smoothstep(w,0.,abs(r-R-w)); c=mix(c,gold,step(abs(r-R-w*.5),w*.5)*(1.-k*.4)); c+=gold*.35*exp(-abs(r-R)*16.)*(1.-k);
-    } else if(kind==1||kind==2){ // spinta con scia: 1 orizzontale, 2 verticale
-      float e=k<.5?16.*k*k*k*k*k:1.-pow(-2.*k+2.,5.)/2.; float s=sin(k*3.14159); vec2 d=kind==1?vec2(1.,0.):vec2(0.,1.); vec2 u=v+d*e; vec2 bl=d*.16*s*s; float pos=kind==1?u.x:u.y; c=pos<1.?smear(A,u,bl):smear(B,u-d,bl);
+    } else if(kind==1||kind==2||kind==5||kind==6){ // spinta con scia: 1 la camera va a destra, 5 a sinistra, 2 sale, 6 cade
+      float e=k<.5?16.*k*k*k*k*k:1.-pow(-2.*k+2.,5.)/2.; float s=sin(k*3.14159); vec2 d=kind==1?vec2(1.,0.):kind==5?vec2(-1.,0.):kind==2?vec2(0.,1.):vec2(0.,-1.); vec2 u=v+d*e; vec2 bl=d*.16*s*s; float pos=kind==1?u.x:kind==5?1.-u.x:kind==2?u.y:1.-u.y, w=soft*s; if(w<.002) c=pos<1.?smear(A,u,bl):smear(B,u-d,bl); else { float m=smoothstep(1.-w,1.+w,pos); c=mix(m<1.?smear(A,u,bl):vec3(0.),m>0.?smear(B,u-d,bl):vec3(0.),m); } // soft: i due mondi si fondono nella scia, senza riga
     } else if(kind==3){ // la luce attraversa e lascia il nuovo mondo
       float y=v.y+.10*sin(v.x*5.+1.)-.0; float R=k*1.5-.2; float m=smoothstep(R-.16,R+.01,y); c=mix(texture2D(B,v).rgb,texture2D(A,v).rgb,m); c+=gold*.55*exp(-pow((y-R+.05)*9.,2.))*sin(clamp(k,0.,1.)*3.14159);
+    } else if(kind==7){ // tuffo: si entra nel punto d'interesse e il mondo nuovo viene incontro da lì dentro
+      float a=k*k, za=mix(1.,.10,a), zb=mix(1.9,1.,1.-pow(1.-k,3.)), s=sin(k*3.14159); vec3 x=vec3(0.), y=vec3(0.); for(int i=0;i<12;i++){ float j=1.+(float(i)/11.-.5)*.34*s; x+=texture2D(A,clamp(o+(v-o)*za*j,0.,1.)).rgb; vec2 h=vec2(.5)+(v-.5)*zb*j; h=1.-abs(1.-mod(h,2.)); y+=texture2D(B,h).rgb; } x/=12.; y/=12.; float R=smoothstep(.30,.95,k)*1.6; c=mix(y,x,smoothstep(R-.45,R+.02,r+.0)*step(k,.999)); 
     } else { c=mix(texture2D(A,v).rgb,texture2D(B,v).rgb,k*k*(3.-2.*k)); }
     gl_FragColor=vec4(c,1.);
   }`;
-const KIND = { iris: 0, left: 1, up: 2, light: 3, blend: 4 };
+const KIND = { iris: 0, left: 1, up: 2, light: 3, blend: 4, right: 5, down: 6, zoom: 7 };
 /** def: { shots:[{from,scene,draw(t),cam(t)}], cuts:[{at,d,kind,origin(t)}] } */
 export function makeFilm(canvas, W, H, def, { samples = 4 } = {}) {
   const R = new THREE.WebGLRenderer({ canvas, antialias: true, alpha: false, preserveDrawingBuffer: true });
   R.outputColorSpace = THREE.LinearSRGBColorSpace; R.setPixelRatio(1); R.setSize(W, H, false); R.autoClear = true;
   const cam = new THREE.PerspectiveCamera((2 * Math.atan(9.6 / 30) * 180) / Math.PI, W / H, 1, 200), rt = () => new THREE.WebGLRenderTarget(W, H, { samples });
-  let A, B; const quad = new THREE.Mesh(new THREE.PlaneGeometry(2, 2), new THREE.ShaderMaterial({ depthTest: false, uniforms: { A: { value: null }, B: { value: null }, k: { value: 0 }, asp: { value: H / W }, o: { value: new THREE.Vector2(0.5, 0.5) }, kind: { value: 0 }, gold: { value: new THREE.Color("#F2C766") } }, vertexShader: "varying vec2 v; void main(){ v=uv; gl_Position=vec4(position.xy,0.,1.);}", fragmentShader: MIX }));
+  let A, B; const quad = new THREE.Mesh(new THREE.PlaneGeometry(2, 2), new THREE.ShaderMaterial({ depthTest: false, uniforms: { A: { value: null }, B: { value: null }, k: { value: 0 }, soft: { value: 0 }, asp: { value: H / W }, o: { value: new THREE.Vector2(0.5, 0.5) }, kind: { value: 0 }, gold: { value: new THREE.Color("#F2C766") } }, vertexShader: "varying vec2 v; void main(){ v=uv; gl_Position=vec4(position.xy,0.,1.);}", fragmentShader: MIX }));
   const flat = new THREE.Scene(); flat.add(quad); const oc = new THREE.OrthographicCamera(-1, 1, 1, -1, 0, 1), v3 = new THREE.Vector3();
   px.value = (2 * Math.tan((cam.fov * Math.PI) / 360)) / 1920;
   const shotAt = (t) => { let s = def.shots[0]; for (const x of def.shots) if (t >= x.from - 1e-6) s = x; return s; };
@@ -271,7 +273,7 @@ export function makeFilm(canvas, W, H, def, { samples = 4 } = {}) {
     if (!c) { one(shotAt(t), t, null); return; }
     const a = shotAt(c.at - 0.01), b = shotAt(c.at + 0.001); A ??= rt(); B ??= rt();
     let o = [0.5, 0.5]; if (c.origin) { aim(a, t); v3.set(...c.origin).project(cam); o = [v3.x / 2 + 0.5, v3.y / 2 + 0.5]; }
-    one(a, t, A); one(b, t, B); const u = quad.material.uniforms; u.A.value = A.texture; u.B.value = B.texture; u.k.value = clamp((t - (c.at - c.d * (c.pre ?? 0.5))) / c.d); u.o.value.set(...o); u.kind.value = KIND[c.kind];
+    one(a, t, A); one(b, t, B); const u = quad.material.uniforms; u.A.value = A.texture; u.B.value = B.texture; u.k.value = clamp((t - (c.at - c.d * (c.pre ?? 0.5))) / c.d); u.o.value.set(...o); u.kind.value = KIND[c.kind]; u.soft.value = c.soft ?? 0;
     R.setRenderTarget(null); R.render(flat, oc);
   } };
 }

@@ -1,9 +1,9 @@
 # Stato del progetto
 
-Aggiornato: 31 dicembre 2026
+Aggiornato: 1 gennaio 2027
 
 ## Fatto
-- Tutti e sei gli agenti in `.claude/agents/` sono stati riscritti, con dodici skill `otto-*`. Ognuno è stato provato da solo, non ancora insieme agli altri.
+- Tutti e sei gli agenti in `.claude/agents/` sono stati riscritti, con dodici skill `otto-*`. Provati insieme per la prima volta su `bed-2150`, dal director alla consegna (31 dicembre 2026), tranne `social-manager`. `story-writer` è entrato nella seconda versione, dopo i commenti di Francesco.
 - `story-writer`, con la skill `otto-story`. Provato su `umbrella-2150`, `shoe-2150`, `toilet-2150`, `glasses-2150`. Il controllo chiede anche curiosità, obiezione, stati dell'oggetto, prove e un perché per ogni forma.
 - **Metodo nuovo per `story-writer` e `script-writer`** (1 gennaio 2027), dopo i commenti di Francesco sul secondo video del letto. Vale per gli episodi nuovi e per le storie che hanno la sezione `## Needs`; gli otto episodi già fatti restano con i controlli di prima.
 - `script-writer`, provato su tre storie. Copioni in `_archivio/prove-copioni/`, da approvare: sono precedenti alla regola del perché e della tecnologia, quindi valgono come esempi di tono.
@@ -15,16 +15,15 @@ Aggiornato: 31 dicembre 2026
 - **I sì di Francesco stanno in un solo registro**, `approvals.json` di ogni episodio, e sono un blocco vero: senza, `spend.py guard` ferma le spese e `social.py begin` ferma gli invii. Se il video cambia, il sì decade.
 - Passaggi tra gli agenti allineati, con una prova automatica: `.claude/skills/otto-capo/scripts/prova_passaggi.py`.
 - `bed-2050`: video di prova gratuito fatto con il nuovo editor. Aspetta i commenti di Francesco. La sua storia è superata da `bed-2150`, e con la voce più veloce dura 57,6 s: non passa più il minimo di 60, quindi non va rifatto.
-- `bed-2150`: storia corretta e copione riscritto (31 dicembre 2026). Un letto vuoto che si gira da solo: ripete come ti sei mosso la notte prima. Scelto da Francesco il 31 dicembre 2026 rispetto a "il letto che ti aspetta" (`_archivio/bed-2150-letto-che-aspetta/`). Corretto con le note del director: il letto impara mentre ti giri ancora, poi ripete. Passa tutti i controlli di testo. Manca il giudizio del director, con `production.md`.
+- `bed-2150`: storia corretta e copione riscritto (31 dicembre 2026). Un letto vuoto che si gira da solo: ripete come ti sei mosso la notte prima. Scelto da Francesco il 31 dicembre 2026 rispetto a "il letto che ti aspetta" (`_archivio/bed-2150-letto-che-aspetta/`). Corretto con le note del director: il letto impara mentre ti giri ancora, poi ripete. **Prima prova gratuita (31 dicembre 2026):** Francesco ha chiesto cambiamenti: più fluido, più intrattenente, più dettagli su come funziona. È archiviata in `_archivio/bed-2150-prima-versione/`. **Seconda versione finita il 1 gennaio 2027,** dopo due giri di correzioni: storia, copione, voce e film rifatti, 71,3 secondi, zero crediti. Voti: 4 su 5 in tutto, 3 su 5 in bellezza. Punto più debole: viso della donna deformato a 55-57 s. È nata prima del metodo nuovo per storie e copioni del 1 gennaio 2027, quindi non lo segue. Aspetta la scelta di Francesco: rifarla con il metodo nuovo (prova in `_archivio/prove-storie/letto-metodo-nuovo/`) o tenerla. Il video non è su GitHub: non è approvato e pesa 127 MB. Si rifà con `produce.py next`, in circa 25 minuti.
 - `bed` e `door`: prove vecchie, che partivano dalla storia antica.
 - Immagine approvata: Otto senza oggetti sullo sfondo. Letto del 2150 (`brand/objects/letto-2150.jpg`): proposta, da confermare.
 
 ## Prossimi passi, in ordine
 1. Commenti di Francesco sul video di prova `bed-2050` e sui copioni di prova
-2. Piano di produzione di `bed-2150` (`production.md`), poi approvazione del director
-3. Prova gratuita completa di `bed-2150`: è la prima volta che gli agenti lavorano insieme
-4. Prima prova a pagamento, con preventivo: voce finale e 2-3 clip con Higgsfield
-5. Collegare i social
+2. Scelta di Francesco su `bed-2150`: rifarlo con il metodo nuovo o tenere la seconda versione
+3. Prima prova a pagamento, con preventivo: voce finale e 2-3 clip con Higgsfield
+4. Collegare i social
 
 ## Decisioni di Francesco
 - Un agente per chat.
@@ -50,7 +49,7 @@ Aggiornato: 31 dicembre 2026
 - Profili social e strumento per pubblicare.
 
 ## Limiti conosciuti
-- Il director è stato provato su immagini, storie, copioni e un piano, mai su un video finale né su una clip vera.
+- Il director è stato provato su immagini, storie, copioni e un piano, e sul video di `bed-2150`, mai su una clip vera.
 - `brand/stile_otto.md` chiede un museo chiaro, ma le immagini approvate hanno toni medi: da chiarire con Francesco.
 - Nel cloud gli agenti non possono avviarne altri: il director lo chiede al capo con `AFFIDA:`. Funziona, ma il capo deve restare aperto finché il video non è finito.
 - Il blocco delle spese vale se l'agente lancia `spend.py guard`. In più ogni strumento a pagamento chiede conferma a Francesco.

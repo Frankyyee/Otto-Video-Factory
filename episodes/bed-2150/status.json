@@ -1,0 +1,79 @@
+{
+  "episode": "bed-2150",
+  "created": "2026-12-31T11:50:54+00:00",
+  "steps": {
+    "story": {
+      "state": "fatto",
+      "tries": 0,
+      "started": "2026-12-31T17:10:04+00:00",
+      "seconds": 0.0,
+      "input": "1bb545f1cfd940f1",
+      "finished": "2026-12-31T17:10:04+00:00",
+      "runs": 2
+    },
+    "director": {
+      "state": "fatto",
+      "tries": 0,
+      "started": "2026-12-31T17:15:45+00:00",
+      "seconds": 0.2,
+      "input": "c25f71a66e98e2fa",
+      "finished": "2026-12-31T17:15:45+00:00",
+      "runs": 2
+    },
+    "voice": {
+      "state": "fatto",
+      "tries": 0,
+      "started": "2027-01-01T15:25:57+00:00",
+      "input": "76d3c1b841105c80",
+      "seconds": 22.2,
+      "finished": "2027-01-01T15:26:19+00:00",
+      "runs": 5
+    },
+    "art": {
+      "state": "fatto",
+      "tries": 0,
+      "started": "2027-01-01T15:26:19+00:00",
+      "seconds": 11.0,
+      "input": "f2c58db65103a8f2",
+      "finished": "2027-01-01T15:26:30+00:00",
+      "runs": 4
+    },
+    "hook": {
+      "state": "fatto",
+      "tries": 0,
+      "started": "2026-12-31T15:23:06+00:00",
+      "input": "7989e585a0623a4c",
+      "seconds": 0.0,
+      "finished": "2026-12-31T15:23:06+00:00",
+      "runs": 1
+    },
+    "animate": {
+      "state": "fatto",
+      "tries": 0,
+      "started": "2027-01-01T15:26:30+00:00",
+      "input": "68b687af2d23409a",
+      "seconds": 1363.2,
+      "finished": "2027-01-01T15:49:13+00:00",
+      "runs": 4
+    },
+    "qc": {
+      "state": "fatto",
+      "tries": 0,
+      "started": "2027-01-01T15:51:28+00:00",
+      "seconds": 26.8,
+      "input": "7503407f2b574022",
+      "finished": "2027-01-01T15:51:55+00:00",
+      "runs": 3
+    },
+    "delivery": {
+      "state": "fatto",
+      "tries": 0,
+      "started": "2027-01-01T15:51:55+00:00",
+      "input": "9f32a76ea96024b5",
+      "seconds": 2.4,
+      "finished": "2027-01-01T15:51:58+00:00",
+      "runs": 3
+    }
+  },
+  "updated": "2027-01-01T15:51:58+00:00"
+}

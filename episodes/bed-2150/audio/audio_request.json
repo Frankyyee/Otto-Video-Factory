@@ -1,0 +1,75 @@
+{
+  "provider": "kokoro",
+  "voice": "am_onyx",
+  "lang": "en",
+  "speed": 0.95,
+  "lines": [
+    {
+      "id": "s01",
+      "text": "Last night, your flat bed needed a pillow under your waist."
+    },
+    {
+      "id": "s02",
+      "text": "Now a thousand columns fit you, on motors run by one computer."
+    },
+    {
+      "id": "s03",
+      "text": "Mystery solved. Now try sleeping through the hum."
+    },
+    {
+      "id": "s04",
+      "text": "I pulled out the motors. Not one column fell."
+    },
+    {
+      "id": "s05",
+      "text": "Muscles now. Charge tightens a gold ring, and gel grows tall."
+    },
+    {
+      "id": "s06",
+      "text": "Silent, they fit so closely, your arm goes numb. The computer approves."
+    },
+    {
+      "id": "s07",
+      "text": "I took the computer. Everything stopped. Then the bed rolled you over."
+    },
+    {
+      "id": "s08",
+      "text": "Each ring feels your weight, and fills with charge like a cup. Faster under your hip."
+    },
+    {
+      "id": "s09",
+      "text": "Full, it spills down a gold thread, to whichever neighbor carries least. Offices should try it."
+    },
+    {
+      "id": "s10",
+      "text": "Empty, its column sinks, and you roll into the dip."
+    },
+    {
+      "id": "s11",
+      "text": "That neighbor fills, spills, sinks. The wave rolls you off your arm."
+    },
+    {
+      "id": "s12",
+      "text": "Nobody is in charge. My arms rarely ask me."
+    },
+    {
+      "id": "s13",
+      "text": "The wave can pick the wrong side. You turn back: shoulder, hip, arm."
+    },
+    {
+      "id": "s14",
+      "text": "Every thread you cross thickens, like a path through grass."
+    },
+    {
+      "id": "s15",
+      "text": "Now the wave comes early, your way: shoulder, hip, arm."
+    },
+    {
+      "id": "s16",
+      "text": "You got up hours ago."
+    }
+  ],
+  "bgm": {
+    "mode": "none"
+  }
+}
